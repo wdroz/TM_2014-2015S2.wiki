@@ -12,6 +12,9 @@ Quels sources de données utiliser
 
 Création d'une page : [[Format des données]]
 
+Pour Spark - Python ou Scala ? lien intéressant : http://emptypipes.org/2015/01/17/python-vs-scala-vs-spark/
+* Pour notre projet, pas de différences significatives
+
 TODO
 * Premier draft du cahier des charges pour le 23.02.2015
 * Analyser différentes sources de données
