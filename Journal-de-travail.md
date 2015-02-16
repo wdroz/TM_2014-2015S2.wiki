@@ -3,7 +3,7 @@
 ## 16.02.2015
 
 Réunion avec Prof. Hatem Ghorbel
-* Disussion sur le début du projet
+* Discussion sur le début du projet
 * Source de données
     * Idée : utiliser plusieurs news de sujets différents
 
