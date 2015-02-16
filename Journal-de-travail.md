@@ -17,7 +17,4 @@ Pour Spark - Python ou Scala ? lien intéressant : http://emptypipes.org/2015/01
 
 Installation de vmware workstation 11
 
-TODO
-* Premier draft du cahier des charges pour le 23.02.2015
-* Analyser différentes sources de données
-* Lire les vidéos sur http://spark-summit.org/2014/training
+Installation d'une nouvelle machine virtuelle pour utiliser Spark
