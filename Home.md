@@ -2,6 +2,8 @@
 
 [[Format des données]]
 
+[[Informations utiles]]
+
 TODO
 * Premier draft du cahier des charges pour le 23.02.2015
 * Analyser différentes sources de données
