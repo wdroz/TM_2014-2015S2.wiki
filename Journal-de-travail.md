@@ -18,3 +18,5 @@ Pour Spark - Python ou Scala ? lien intéressant : http://emptypipes.org/2015/01
 Installation de vmware workstation 11
 
 Installation d'une nouvelle machine virtuelle pour utiliser Spark
+* Avec Wing Ide 5
+* Prêt pour suivre le tutoriel vidéo : http://spark-summit.org/2014/training
