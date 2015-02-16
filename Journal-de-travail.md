@@ -4,6 +4,12 @@
 
 Réunion avec Prof. Hatem Ghorbel
 * Disussion sur le début du projet
+* Source de données
+** Idée : utiliser plusieurs news de sujets différents
 
 Quels sources de données utiliser
-* Sur Google finance, nous pouvons extraire des news "à la main" sans trop de difficultées
+* Sur Google finance, nous pouvons extraire des news "à la main" sans trop de difficultées.
+
+TODO
+* Premier draft du cahier des charges pour le 23.02.2015
+* Analyse différentes sources de données
