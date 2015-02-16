@@ -19,5 +19,7 @@ Installation de vmware workstation 11
 
 Installation d'une nouvelle machine virtuelle pour utiliser Spark
 * Avec Wing Ide 5
-* Début de suivi du tutoriel vidéo : http://spark-summit.org/2014/training
+
+Début de suivi du tutoriel vidéo : http://spark-summit.org/2014/training
 ** Nous en sommes à 2h05
+** Nous pouvons créer et exécuter des tâches en local.
