@@ -10,6 +10,8 @@ Réunion avec Prof. Hatem Ghorbel
 Quels sources de données utiliser
 * Sur Google finance, nous pouvons extraire des news "à la main" sans trop de difficultées.
 
+Création d'une page : [[Format des données]]
+
 TODO
 * Premier draft du cahier des charges pour le 23.02.2015
 * Analyse différentes sources de données
