@@ -8,7 +8,7 @@ Réunion avec Prof. Hatem Ghorbel
     * Idée : utiliser plusieurs news de sujets différents
 
 Quels sources de données utiliser
-* Sur Google finance, nous pouvons extraire des news "à la main" sans trop de difficultées.
+* Sur Google finance, nous pouvons extraire des news "à la main" sans trop de difficultés.
 
 Création d'une page : [[Format des données]]
 
