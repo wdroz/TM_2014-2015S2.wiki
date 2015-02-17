@@ -5,6 +5,7 @@
 Vidéos sur http://spark-summit.org/2014/training
 * Fin de la partie 1, 2, 3 et 4 de la première série de vidéos
 * Pour l'autre série de vidéo, nous allons regarder uniquement les sujets "Spark Streaming" et "MLib".
+    * Cela fait environ 2x25 minutes, nous allons voir ça demain.
 
 Evaluation de solution temps-réel pour les données
 * Il existe pleins de solutions et certaines sont payantes
