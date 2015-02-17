@@ -1,5 +1,11 @@
 # Journal de travail
 
+## 17.02.2015
+
+Vidéos sur http://spark-summit.org/2014/training
+* Fin de la partie 1, 2 et 3
+* Reste la partie 4 pour demain
+
 ## 16.02.2015
 
 Réunion avec Prof. Hatem Ghorbel
