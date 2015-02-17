@@ -6,6 +6,12 @@ Vidéos sur http://spark-summit.org/2014/training
 * Fin de la partie 1, 2 et 3
 * Reste la partie 4 pour demain/cet après-midi
 
+Evaluation de solution temps-réel pour les données
+* Il existe pleins de solutions et certaines sont payantes
+
+Exemple de new par esignal:
+![news par eSignal](http://www.esignal.com/images/screenshots/livecharts_vr3-news.gif)
+
 ## 16.02.2015
 
 Réunion avec Prof. Hatem Ghorbel
