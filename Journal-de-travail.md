@@ -22,6 +22,19 @@ export PYTHONPATH=$SPARK_HOME/python/:$PYTHONPATH
 export PYTHONPATH=$SPARK_HOME/python/build/:$PYTHONPATH
 ```
 
+exemple d'une utilisation simple:
+```Python
+from pyspark import SparkContext
+from socket import gethostbyname
+sc = SparkContext()
+urls = ['www.developpez.com',
+        'www.he-arc.ch',
+        'www.hes-so.ch',
+        'www.google.ch',
+        'stackoverflow.com']
+print(sc.parallelize(urls).map(lambda x: (x, gethostbyname(x))).collect())
+```
+
 ## 16.02.2015
 
 Réunion avec Prof. Hatem Ghorbel
