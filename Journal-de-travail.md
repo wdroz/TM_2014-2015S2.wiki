@@ -23,7 +23,7 @@ export PYTHONPATH=$SPARK_HOME/python/build/:$PYTHONPATH
 ```
 
 exemple d'une utilisation simple:
-```Python
+```python
 from pyspark import SparkContext
 from socket import gethostbyname
 sc = SparkContext()
