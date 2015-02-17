@@ -34,6 +34,8 @@ urls = ['www.developpez.com',
         'stackoverflow.com']
 print(sc.parallelize(urls).map(lambda x: (x, gethostbyname(x))).collect())
 ```
+en sortie (sans les messages d'audits)
+
 > [('www.developpez.com', '87.98.130.52'), ('www.he-arc.ch', '157.26.64.14'), ('www.hes-so.ch', '84.16.89.24'), ('www.google.ch', '173.194.116.87'), ('stackoverflow.com', '198.252.206.140')]
 
 ## 16.02.2015
