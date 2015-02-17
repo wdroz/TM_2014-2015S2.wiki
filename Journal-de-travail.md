@@ -12,6 +12,8 @@ Evaluation de solution temps-réel pour les données
 Exemple de new par esignal:
 ![news par eSignal](http://www.esignal.com/images/screenshots/livecharts_vr3-news.gif)
 
+Pour Google finance, il y a parfois des délais : voici les délais en fonction des marchés : http://www.google.com/intl/en/googlefinance/disclaimer/?ei=mBTjVLKWHZSTwQOv-IGQAw
+
 ## 16.02.2015
 
 Réunion avec Prof. Hatem Ghorbel
