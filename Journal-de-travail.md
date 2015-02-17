@@ -7,10 +7,10 @@ Vidéos sur http://spark-summit.org/2014/training
 * Pour l'autre série de vidéo, nous allons regarder uniquement les sujets "Spark Streaming" et "MLib".
     * Cela fait environ 2x25 minutes, nous allons voir ça demain.
 
-Evaluation de solution temps-réel pour les données
+Évaluation de solution temps-réel pour les données
 * Il existe pleins de solutions et certaines sont payantes
 
-Exemple de new par esignal:
+Exemple de news par eSignal:
 ![news par eSignal](http://www.esignal.com/images/screenshots/livecharts_vr3-news.gif)
 
 Pour Google finance, il y a parfois des délais : voici les délais en fonction des marchés : http://www.google.com/intl/en/googlefinance/disclaimer/?ei=mBTjVLKWHZSTwQOv-IGQAw
