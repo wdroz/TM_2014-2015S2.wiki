@@ -4,7 +4,7 @@
 
 Vidéos sur http://spark-summit.org/2014/training
 * Fin de la partie 1, 2 et 3
-* Reste la partie 4 pour demain
+* Reste la partie 4 pour demain/cet après-midi
 
 ## 16.02.2015
 
