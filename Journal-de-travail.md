@@ -15,6 +15,13 @@ Exemple de new par esignal:
 
 Pour Google finance, il y a parfois des délais : voici les délais en fonction des marchés : http://www.google.com/intl/en/googlefinance/disclaimer/?ei=mBTjVLKWHZSTwQOv-IGQAw
 
+Pour utiliser pySpark sans utiliser le shell special, ces trois lignes sont necessaire (dans ~.bashrc)
+```bash
+export SPARK_HOME=/home/droz/spark-1.2.1-bin-hadoop2.4
+export PYTHONPATH=$SPARK_HOME/python/:$PYTHONPATH
+export PYTHONPATH=$SPARK_HOME/python/build/:$PYTHONPATH
+```
+
 ## 16.02.2015
 
 Réunion avec Prof. Hatem Ghorbel
