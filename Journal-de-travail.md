@@ -15,7 +15,7 @@ Analyse de sentiment
     * Il est possible de contacter les auteurs pour avoir un dataset annoter (297 exemples). Ce dataset est lié à la finance
 
 Corpus
-* Pleins de corpus intéressant ici : http://nlp.stanford.edu/links/statnlp.html
+* Pleins de corpus intéressant ici : http://nlp.stanford.edu/links/statnlp.html mais malheureusement rien dédié à la finance.
 
 
 
