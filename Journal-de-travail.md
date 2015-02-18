@@ -14,6 +14,8 @@ Analyse de sentiment
 * Paper intéressant : http://www.lrec-conf.org/proceedings/lrec2014/pdf/1021_Paper.pdf
     * Il est possible de contacter les auteurs pour avoir un dataset annoter (297 exemples). Ce dataset est lié à la finance
 
+Creuser "sentiwordnet"
+
 Corpus
 * Pleins de corpus intéressant ici : http://nlp.stanford.edu/links/statnlp.html mais malheureusement rien dédié à la finance.
 
@@ -112,5 +114,5 @@ Installation d'une nouvelle machine virtuelle pour utiliser Spark
 * Avec Wing Ide 5
 
 Début de suivi du tutoriel vidéo : http://spark-summit.org/2014/training
-** Nous en sommes à 2h05
-** Nous pouvons créer et exécuter des tâches en local.
+* Nous en sommes à 2h05
+* Nous pouvons créer et exécuter des tâches en local.
