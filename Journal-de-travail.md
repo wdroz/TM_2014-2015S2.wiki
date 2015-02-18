@@ -1,5 +1,10 @@
 # Journal de travail
 
+## 18.02.2015
+
+Vidéos sur http://spark-summit.org/2014/training
+* Sujets "Spark Streaming" et "MLib"
+
 ## 17.02.2015
 
 Vidéos sur http://spark-summit.org/2014/training
