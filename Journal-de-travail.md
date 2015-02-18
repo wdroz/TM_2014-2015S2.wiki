@@ -11,6 +11,7 @@ Spark Streaming
 Analyse de sentiment
 * Est-ce qu'on ne risque pas d'avoir des phrases neutres en permanence ? Les messages pris sur Google finance et testé sur le site : http://text-processing.com/demo/sentiment/ donnent une polarité neutre systématiquement. 
 * Il est nécessaire d'avoir un dataset spécifique au milieu de la finance et annoter {Pos, Neg, Neutre}
+* Paper intéressant : http://www.lrec-conf.org/proceedings/lrec2014/pdf/1021_Paper.pdf
 
 ## 17.02.2015
 
