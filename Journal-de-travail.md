@@ -8,6 +8,9 @@ Vidéos sur http://spark-summit.org/2014/training
 Spark Streaming
 * exemple : https://github.com/apache/spark/blob/master/examples/src/main/python/streaming/stateful_network_wordcount.py
 
+Analyse de sentiment
+* Est-ce qu'on ne risque pas d'avoir des phrases neutres en permanence ? Les messages pris sur Google finance et testé sur le site : http://text-processing.com/demo/sentiment/ donnent une polarité neutre systématiquement. 
+
 ## 17.02.2015
 
 Vidéos sur http://spark-summit.org/2014/training
