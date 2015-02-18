@@ -14,6 +14,9 @@ Analyse de sentiment
 * Paper intéressant : http://www.lrec-conf.org/proceedings/lrec2014/pdf/1021_Paper.pdf
     * Il est possible de contacter les auteurs pour avoir un dataset annoter (297 exemples). Ce dataset est lié à la finance
 
+Corpus
+* Pleins de corpus intéressant ici : http://nlp.stanford.edu/links/statnlp.html
+
 
 
 ## 17.02.2015
