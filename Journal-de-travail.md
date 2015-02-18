@@ -17,7 +17,9 @@ Analyse de sentiment
 Corpus
 * Pleins de corpus intéressant ici : http://nlp.stanford.edu/links/statnlp.html mais malheureusement rien dédié à la finance.
 
-
+Récupération de news sur Google finance
+* Cela n'est pas difficile en python
+* Création d'un petit exemple qui récupère les news sur Swissquote puis qui utilise Spark pour faire un comptage des mots
 
 ## 17.02.2015
 
