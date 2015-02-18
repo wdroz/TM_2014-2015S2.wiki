@@ -20,6 +20,35 @@ Corpus
 Récupération de news sur Google finance
 * Cela n'est pas difficile en python
 * Création d'un petit exemple qui récupère toutes les news sur Swissquote puis qui utilise Spark pour faire un comptage des mots. Tout ça pour moins de 30 lignes de codes.
+```python
+# coding=utf-8
+import urllib
+import re
+
+exp = '<div style="width:100%;">([^/]+)</div>'
+url = 'https://www.google.com/finance/company_news?%s'
+
+def getNQuotes(exp, url, start, num):
+    params = urllib.urlencode({'q': 'SWX:SQN', 'start': start, 'num': num})
+    f = urllib.urlopen(url % params)
+    quotes = re.findall(exp, f.read())
+    if(len(quotes) < num):
+        return quotes
+    else:
+        return quotes+getNQuotes(exp, url, start+num, num)
+    
+quotes = getNQuotes(exp, url, 0, 20)
+for quote in quotes:
+    print('\n' + quote + '\n')
+    
+from pyspark import SparkContext
+sc = SparkContext()
+data = sc.parallelize(quotes).flatMap(lambda x: x.split(' ')).map(lambda y: (y, 1)).reduceByKey(lambda a,b: a+b)
+sortedWC = sorted(data.collect(), reverse=True, key=lambda x:x[1])
+for wc in sortedWC:
+    print(wc)
+
+```
 
 ## 17.02.2015
 
