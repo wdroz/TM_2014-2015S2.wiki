@@ -19,7 +19,7 @@ Corpus
 
 Récupération de news sur Google finance
 * Cela n'est pas difficile en python
-* Création d'un petit exemple qui récupère les news sur Swissquote puis qui utilise Spark pour faire un comptage des mots
+* Création d'un petit exemple qui récupère toutes les news sur Swissquote puis qui utilise Spark pour faire un comptage des mots. Tout ça pour moins de 30 lignes de codes.
 
 ## 17.02.2015
 
