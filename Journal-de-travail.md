@@ -5,6 +5,9 @@
 Vidéos sur http://spark-summit.org/2014/training
 * Sujets "Spark Streaming" et "MLib"
 
+Spark Streaming
+* exemple : https://github.com/apache/spark/blob/master/examples/src/main/python/streaming/stateful_network_wordcount.py
+
 ## 17.02.2015
 
 Vidéos sur http://spark-summit.org/2014/training
