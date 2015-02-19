@@ -2,7 +2,7 @@
 
 ## 19.02.2015
 
-Spark avec analyse de sentiment sur les news avec la library textblob:
+Spark avec analyse de sentiment sur les news avec la library [textblob](http://textblob.readthedocs.org/en/dev/):
 ```python
 # coding=utf-8
 import urllib
