@@ -5,6 +5,7 @@
 Réflexions
 * Est-ce que les sujets doivent être mélangés pour le ML ?
 * Est-ce qu'un entrainement spécialisé par sujets peut améliorer les performances ?
+* Est-ce que cela est vraiment de l'analyse de sentiments ? Pas trop de sentiments dans les messages informatifs
 
 Réflexion sur la manière "Général" du projet
 
