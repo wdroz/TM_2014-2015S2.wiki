@@ -2,6 +2,68 @@
 
 ## 19.02.2015
 
+Spark avec analyse de sentiment sur les news avec la library textblob:
+```python
+# coding=utf-8
+import urllib
+import re
+from textblob import TextBlob
+
+exp = '<div style="width:100%;">([^/]+)</div>'
+url = 'https://www.google.com/finance/company_news?%s'
+
+def getNQuotes(exp, url, start, num):
+    params = urllib.urlencode({'q': 'SWX:SQN', 'start': start, 'num': num})
+    f = urllib.urlopen(url % params)
+    quotes = re.findall(exp, f.read().decode('utf-8'))
+    if(len(quotes) < num):
+        return quotes
+    else:
+        return quotes+getNQuotes(exp, url, start+num, num)
+
+quotes = getNQuotes(exp, url, 0, 20)
+for quote in quotes:
+    print('\n' + quote + '\n')
+
+from pyspark import SparkContext
+sc = SparkContext()
+dataSentencesPolarity = sc.parallelize(quotes).map(lambda x: TextBlob(re.sub('[^A-Za-z0-9 \.]+', '',x))).map(lambda y: (str(y.upper())[:20], y.sentiment.polarity))
+for k,v in sorted(dataSentencesPolarity.collect(), key=lambda x: x[1], reverse=True):
+    print('KEY : %s..., \tPOLARITY : %s' % (k,v))
+```
+Le résultat est distribué
+```
+KEY : THIS WILL HELP THE E..., 	POLARITY : 0.8
+KEY : THURSDAY39S INCREDIB..., 	POLARITY : 0.4
+KEY : AN IG GROUP HOLDINGS..., 	POLARITY : 0.4
+KEY : FX MARKET INFRASTRUC..., 	POLARITY : 0.3
+KEY : QUOTMANY CLIENTS WER..., 	POLARITY : 0.2
+KEY : IG GROUP HOLDINGS PL..., 	POLARITY : 0.2
+KEY : THE COUNCIL IS HOLDI..., 	POLARITY : 0.166666666667
+KEY : QUOTAS SUCH WE BELIE..., 	POLARITY : 0.166666666667
+KEY : EARLY LAST WEEK SWIS..., 	POLARITY : 0.166666666667
+KEY : SWISSQUOTE BANK SA A..., 	POLARITY : 0.125
+KEY : IG GROUP HOLDINGS PL..., 	POLARITY : 0.1
+KEY : WHAT39S DRIVING DOLL..., 	POLARITY : 0.0833333333333
+KEY : FOLLOWING HIGH DEMAN..., 	POLARITY : 0.08
+KEY : THE CENTRAL BANK CLE..., 	POLARITY : 0.0666666666667
+KEY : THE SNB CAN KEEP ITS..., 	POLARITY : 0.0666666666667
+KEY : THE ORIGINATORS ALSO..., 	POLARITY : 0.0375
+KEY : HEADING INTO THE REL..., 	POLARITY : 0.0348148148148
+KEY : JAN 16 REUTERS  SWIS..., 	POLARITY : 0.0
+KEY : GAIN CAPITAL HOLDING..., 	POLARITY : 0.0
+KEY : FTSE 250LISTED IG GR..., 	POLARITY : 0.0
+KEY : 10 BLOOMBERG  PAY AN..., 	POLARITY : 0.0
+KEY : COMPAGNIE FINANCIRE ..., 	POLARITY : 0.0
+KEY : CURRENTLY SWISSQUOTE..., 	POLARITY : 0.0
+KEY : GOVERNOR OF THE BOJ ..., 	POLARITY : 0.0
+KEY : IF PASSED THE PROPOS..., 	POLARITY : -0.05
+KEY : IT39S ALL DOWN TO CE..., 	POLARITY : -0.0777777777778
+KEY : THE SNB DISCLOSED TH..., 	POLARITY : -0.0833333333333
+KEY : MORGAN STANLEY CLIMB..., 	POLARITY : -0.225
+
+```
+
 Réflexions
 * Est-ce que les sujets doivent être mélangés pour le ML ?
 * Est-ce qu'un entrainement spécialisé par sujets peut améliorer les performances ?
