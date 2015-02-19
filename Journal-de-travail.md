@@ -1,5 +1,11 @@
 # Journal de travail
 
+## 19.02.2015
+
+Réflexion sur la manière "Général" du projet
+![idée général](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/id%C3%A9e%20g%C3%A9n%C3%A9ral.png)
+
+
 ## 18.02.2015
 
 Vidéos sur http://spark-summit.org/2014/training
