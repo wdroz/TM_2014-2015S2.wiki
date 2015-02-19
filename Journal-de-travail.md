@@ -4,7 +4,7 @@
 
 Réflexions
 * Est-ce que les sujets doivent être mélangés pour le ML ?
-* Est-ce de faire un entrainement spécialisé par sujets peut améliorer les performances ?
+* Est-ce qu'un entrainement spécialisé par sujets peut améliorer les performances ?
 
 Réflexion sur la manière "Général" du projet
 
