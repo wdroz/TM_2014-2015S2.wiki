@@ -65,6 +65,13 @@ KEY : THE ORIGINATORS ALSO EXPRESS THEIR DISAPPROVAL TO ..., 	POLARITY : -0.1125
 KEY : MORGAN STANLEY CLIMBED TO THE HIGHEST SINCE 2009 A..., 	POLARITY : -0.225
 ```
 
+Si on analyse la new la plus négative : Morgan Stanley climbed to the highest since 2009 and JPMorgan Chase & Co. and Goldman Sachs Group Inc. added at least 1.3 percent for the biggest gains in the Dow Jones Industrial Average.
+* rien de négatif...
+
+La new la plus positive : This will help the embattled SNB to preserve its reputation after the media outcry amid the resignation of Hildebrand, said Peter Rosenstreich, chief currency analyst at Swissquote Bank SA in Geneva. The Swiss cantons will be happy to get a share of ...
+* là ok, c'est positif
+
+
 Réflexions
 * Est-ce que les sujets doivent être mélangés pour le ML ?
 * Est-ce qu'un entrainement spécialisé par sujets peut améliorer les performances ?
