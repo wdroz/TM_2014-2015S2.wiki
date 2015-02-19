@@ -11,7 +11,7 @@ Réflexion sur la structure des données
 
 ![Structure](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/data%20structure.png)
 
-Avec cette structure, il est possible d'utiliser du machine learning plus facilement
+Avec cette structure, il est possible d'utiliser du machine learning plus facilement. Par exemple, savoir si cela est positif ou négatif peut aider l'analyse de sentiment.
 
 ## 18.02.2015
 
