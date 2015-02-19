@@ -3,8 +3,15 @@
 ## 19.02.2015
 
 Réflexion sur la manière "Général" du projet
+
 ![idée général](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/id%C3%A9e%20g%C3%A9n%C3%A9ral.png)
 
+
+Réflexion sur la structure des données
+
+![Structure](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/data%20structure.png)
+
+Avec cette structure, il est possible d'utiliser du machine learning plus facilement
 
 ## 18.02.2015
 
