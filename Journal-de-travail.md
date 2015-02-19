@@ -2,6 +2,10 @@
 
 ## 19.02.2015
 
+Réflexions
+* Est-ce que les sujets doivent être mélangés pour le ML ?
+* Est-ce de faire un entrainement spécialisé par sujets peut améliorer les performances ?
+
 Réflexion sur la manière "Général" du projet
 
 ![idée général](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/id%C3%A9e%20g%C3%A9n%C3%A9ral.png)
