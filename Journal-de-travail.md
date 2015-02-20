@@ -4,6 +4,9 @@
 
 Analyse des solutions payantes pour datas et les news
 
+Réflexions
+* Est-ce que les "news" sont filtrées en amont ou notre solution les prends toutes et les filtres elle-même ?
+
 ## 19.02.2015
 
 Spark avec analyse de sentiment sur les news avec la library [textblob](http://textblob.readthedocs.org/en/dev/):
