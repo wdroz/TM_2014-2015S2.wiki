@@ -1,5 +1,9 @@
 # Journal de travail
 
+## 20.02.2015 (travail à la maison - problèmes de trains)
+
+Analyse des solutions payantes pour datas et les news
+
 ## 19.02.2015
 
 Spark avec analyse de sentiment sur les news avec la library [textblob](http://textblob.readthedocs.org/en/dev/):
