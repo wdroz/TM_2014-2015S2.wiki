@@ -2,7 +2,7 @@
 
 ## 21.02.2015
 
-Lectures des papers
+Lectures des papers envoyé par M. Ghorbel -> Demain
 
 Version Python avec Analyse des tweets
 * En cherchant sur des mots clés, il n'est pas possible d'avoir des tweets de plus d'une semaine
