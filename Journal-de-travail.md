@@ -22,7 +22,7 @@ Les solutions payantes/gratuites:
 ** Il faut une carte de crédit, même pour les 30 premiers jours gratuits
 ** Entre 30-60$ par mois, avec des frais d'activation
 * Twitter
-** Beaucoup de messages
+** Beaucoup de messages, pas évident sa savoir qui suivre
 
 
 Préparation de l'entretient hebdomadaire avec M. Ghorbel
