@@ -3,8 +3,8 @@
 ## 21.02.2015
 
 Version Python avec Analyse des tweets
-python
-```
+
+```python
 # coding=utf-8
 from textblob import TextBlob
 import re
