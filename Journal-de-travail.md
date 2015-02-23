@@ -5,6 +5,7 @@
 Python et Spark
 * Pas de cluster mode
 * Le streaming est assez limité : http://spark.apache.org/docs/1.2.0/streaming-programming-guide.html
+** Pour Twitter, il y a pleins de libs existantes : https://dev.twitter.com/overview/api/twitter-libraries
 
 Tests du Cluster Yarn
 * Possible de déployer en mode client uniquement depuis python...
