@@ -2,6 +2,10 @@
 
 ## 21.02.2015
 
+Python et Spark
+* Pas de cluster mode
+* Le streaming est assez limité : http://spark.apache.org/docs/1.2.0/streaming-programming-guide.html
+
 Tests du Cluster Yarn
 * Possible de déployer en mode client uniquement depuis python...
 * Article très intéressant pour la différence avec Yarn-client et Yarn-cluster
