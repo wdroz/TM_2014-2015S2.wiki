@@ -5,6 +5,8 @@
 Lectures des papers
 
 Version Python avec Analyse des tweets
+* En cherchant sur des mots clés, il n'est pas possible d'avoir des tweets de plus d'une semaine
+* En cherchant sur un utilisateur, il n'y a pas cette limite
 
 ```python
 # coding=utf-8
