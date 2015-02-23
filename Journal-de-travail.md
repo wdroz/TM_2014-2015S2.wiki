@@ -24,6 +24,7 @@ Les solutions payantes/gratuites:
 * Twitter
 ** Beaucoup de messages, pas évident sa savoir qui suivre
 * API Bloomberg
+** Possible d'utiliser pleins de langages
 ** Pas réussi à l'installer...
 
 
