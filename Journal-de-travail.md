@@ -1,5 +1,17 @@
 # Journal de travail
 
+## 21.02.2015
+
+Préparation de l'entretient hebdomadaire avec M. Ghorbel
+* Est-ce qu'on part sur de l'analyse de sentiment ou on cherche d'autres méthodes ?
+* Accès au cluster YARN de l'école
+* Budget pour des données payantes ?
+* Est-ce que les "news" sont filtrées en amont ou notre solution les prends toutes et les filtres elle-même ?
+* Est-ce que les sujets doivent être mélangés pour le ML ?
+* Est-ce qu'un entrainement spécialisé par sujets peut améliorer les performances ?
+
+
+
 ## 20.02.2015
 
 Réflexions
