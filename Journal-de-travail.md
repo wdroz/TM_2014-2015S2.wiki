@@ -2,6 +2,8 @@
 
 ## 21.02.2015
 
+Version python avec Streaming en cours : https://github.com/wdroz/TM_2014-2015S2/blob/master/essais/twitterTestStreaming.py
+
 Lectures des papers envoyé par M. Ghorbel -> Demain
 
 Version Python avec Analyse des tweets
