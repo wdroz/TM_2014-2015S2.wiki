@@ -1,8 +1,6 @@
 # Journal de travail
 
-## 20.02.2015 (travail à la maison - problèmes de trains)
-
-Analyse des solutions payantes pour datas et les news
+## 20.02.2015
 
 Réflexions
 * Est-ce que les "news" sont filtrées en amont ou notre solution les prends toutes et les filtres elle-même ?
