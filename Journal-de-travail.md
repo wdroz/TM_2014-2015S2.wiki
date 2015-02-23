@@ -6,7 +6,7 @@ Tests du Cluster Yarn
 * Possible de déployer en mode client uniquement depuis python...
 * wdroz@cluster-02:~$ spark-1.2.1-bin-hadoop2.4/bin/spark-submit --deploy-mode client --master yarn-client /home/wdroz/python_testing/dnsResolveWirhSpark.py
 * Il est nécessaire d'ajouter ces deux lignes dans .bashrc
-** ```bash
+```bash
 export HADOOP_CONF_DIR=/etc/hadoop/conf
 export YARN_CONF_DIR=/etc/hadoop/conf
 ```
