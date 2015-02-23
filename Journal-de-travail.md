@@ -23,6 +23,8 @@ Les solutions payantes/gratuites:
 ** Entre 30-60$ par mois, avec des frais d'activation
 * Twitter
 ** Beaucoup de messages, pas évident sa savoir qui suivre
+* API Bloomberg
+** Pas réussi à l'installer...
 
 
 Préparation de l'entretient hebdomadaire avec M. Ghorbel
