@@ -2,6 +2,12 @@
 
 ## 21.02.2015
 
+Les solutions payantes:
+* http://www.esignal.com
+** Il faut une carte de crédit, même pour les 30 premiers jours gratuits
+** Entre 30-60$ par mois, avec des frais d'activation
+
+
 Préparation de l'entretient hebdomadaire avec M. Ghorbel
 * Est-ce qu'on part sur de l'analyse de sentiment ou on cherche d'autres méthodes ?
 * Accès au cluster YARN de l'école
