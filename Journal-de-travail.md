@@ -4,6 +4,8 @@
 
 Tests du Cluster Yarn
 * Possible de déployer en mode client uniquement depuis python...
+* Article très intéressant pour la différence avec Yarn-client et Yarn-cluster
+** http://blog.cloudera.com/blog/2014/05/apache-spark-resource-management-and-yarn-app-models/
 * wdroz@cluster-02:~$ spark-1.2.1-bin-hadoop2.4/bin/spark-submit --deploy-mode client --master yarn-client /home/wdroz/python_testing/dnsResolveWirhSpark.py
 * Il est nécessaire d'ajouter ces deux lignes dans .bashrc
 ```bash
