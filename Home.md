@@ -10,3 +10,6 @@ TODO
 * Analyser différentes sources de données
 * ~~Lire les vidéos sur http://spark-summit.org/2014/training~~
 * Lire le livre "Learning Spark" par Holden Karau, Andy Konwinski, Patrick Wendell & Matei Zaharia
+
+Idées
+* Mettre un champs "corrigé manuellement" dans les données. Les données qui seront le plus éloignées de la réalité pourront être évaluer/corriger à la main.
