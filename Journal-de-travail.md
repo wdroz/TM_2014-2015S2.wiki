@@ -2,6 +2,8 @@
 
 ## 24.02.2015
 
+Lecture du paper : Sentiment Analysis to Predict Bombay Stock Exchange Using ANN
+
 Version python avec Streaming ok: https://github.com/wdroz/TM_2014-2015S2/blob/master/essais/twitterTestStreaming.py
 * En passant par les sockets, ça fonctionne facilement
 * Je n'arrive pas encore à terminer proprement l'application
