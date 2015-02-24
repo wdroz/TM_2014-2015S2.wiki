@@ -24,7 +24,8 @@ def mySquare(x):
         return x*x                        
 ```
 
-Pour envoyer, rien de spécial : ~/spark-1.2.1-bin-hadoop2.4/bin/spark-submit --deploy-mode client --master yarn-client /home/wdroz/python_testing_cluster/main.py 
+Pour envoyer, rien de spécial : 
+> ~/spark-1.2.1-bin-hadoop2.4/bin/spark-submit --deploy-mode client --master yarn-client /home/wdroz/python_testing_cluster/main.py 
 
 TextBlob
 * ça ne va pas être facile de deployer ça sur le cluster YARN. TextBlob nécessaire un dossier avec les Corpus. Il est possible de modifier cette valeur en modifiant la variable d’environnement NLTK_DATA.
