@@ -2,6 +2,9 @@
 
 ## 24.02.2015
 
+Lecture en cours de la thèse : Sentiment Analysis in Fiancial News par Pablo Daniel Azar
+* Page 48/68
+
 Base de donnée qui peut-être intéressante : http://trec.nist.gov/data/reuters/reuters.html
 
 Lecture du paper : Sentiment Analysis to Predict Bombay Stock Exchange Using ANN
