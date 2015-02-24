@@ -2,6 +2,10 @@
 
 ## 24.02.2015
 
+TextBlob
+* ça ne va pas être facile de deployer ça sur le cluster YARN. TextBlob nécessaire un dossier avec les Corpus. Il est possible de modifier cette valeur en modifiant la variable d’environnement NLTK_DATA.
+* Peut-être faire un partage NFS sur le cluster ?
+
 Lecture en cours de la thèse : Sentiment Analysis in Fiancial News par Pablo Daniel Azar
 * Page 48/68
 
