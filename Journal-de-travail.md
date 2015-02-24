@@ -2,6 +2,8 @@
 
 ## 24.02.2015
 
+Base de donnée qui peut-être intéressante : http://trec.nist.gov/data/reuters/reuters.html
+
 Lecture du paper : Sentiment Analysis to Predict Bombay Stock Exchange Using ANN
 
 Version python avec Streaming ok: https://github.com/wdroz/TM_2014-2015S2/blob/master/essais/twitterTestStreaming.py
