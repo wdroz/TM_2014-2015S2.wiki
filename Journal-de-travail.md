@@ -1,6 +1,11 @@
 # Journal de travail
 
-## 21.02.2015
+## 24.02.2015
+
+Version python avec Streaming ok: https://github.com/wdroz/TM_2014-2015S2/blob/master/essais/twitterTestStreaming.py
+* En passant par les sockets, ça fonctionne facilement
+
+## 23.02.2015
 
 Version python avec Streaming en cours : https://github.com/wdroz/TM_2014-2015S2/blob/master/essais/twitterTestStreaming.py
 
