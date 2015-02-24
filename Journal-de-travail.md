@@ -2,6 +2,28 @@
 
 ## 24.02.2015
 
+Utiliser plusieurs fichiers python avec Spark, exemple simple:
+main.py
+```python
+from pyspark import SparkContext
+
+if __name__ == '__main__':
+        sc = SparkContext()
+        sc.addPyFile('modulea.py')
+        from modulea import mySquare
+        data = [1,2,3,4,5,6,7,8,9]
+        listOfSquare = sc.parallelize(data).map(mySquare).collect()
+        for v in listOfSquare:
+                print(v)
+
+```
+
+modulea.py
+```python
+def mySquare(x):
+        return x*x                        
+```
+
 TextBlob
 * ça ne va pas être facile de deployer ça sur le cluster YARN. TextBlob nécessaire un dossier avec les Corpus. Il est possible de modifier cette valeur en modifiant la variable d’environnement NLTK_DATA.
 * Peut-être faire un partage NFS sur le cluster ?
