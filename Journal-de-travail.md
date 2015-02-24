@@ -4,6 +4,10 @@
 
 Version python avec Streaming ok: https://github.com/wdroz/TM_2014-2015S2/blob/master/essais/twitterTestStreaming.py
 * En passant par les sockets, ça fonctionne facilement
+* Je n'arrive pas encore à terminer proprement l'application
+
+Pour la librarie Twitter : https://github.com/ckoepp/TwitterSearch
+* Il est nécessaire de créer des tokens avec un compte Twitter
 
 ## 23.02.2015
 
