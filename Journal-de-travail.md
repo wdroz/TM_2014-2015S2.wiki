@@ -1,5 +1,11 @@
 # Journal de travail
 
+## 25.02.2015
+
+Lecture terminé de la thèse : Sentiment Analysis in Fiancial News par Pablo Daniel Azar
+* Apparemment, la possibilité d'obtenir un "Abnormal Return" n'est pas possible avec des news accessible publiquement.
+* Les "Trading Costs" ne sont pas clair pour moi
+
 ## 24.02.2015
 
 Utiliser plusieurs fichiers python avec Spark, exemple simple:
