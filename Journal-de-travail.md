@@ -2,6 +2,8 @@
 
 ## 25.02.2015
 
+Acquisition du paper cité dans la thèse : sentiment analysis using automatically labeled financial news par Michel Généreux et al.
+
 Python et Spark
 * Je n'ai pas trouvé dans la roadmap de date pour le streaming complet avec python
 
