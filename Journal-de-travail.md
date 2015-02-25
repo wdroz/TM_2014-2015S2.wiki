@@ -4,6 +4,7 @@
 
 Renseignement sur les Trading cost
 * Apparemment, ils sont moindre pour le e-trading
+** http://www.quickmba.com/finance/invest/tradecost/
 
 Lecture terminé de la thèse : Sentiment Analysis in Fiancial News par Pablo Daniel Azar
 * Apparemment, la possibilité d'obtenir un "Abnormal Return" n'est pas possible avec des news accessible publiquement.
