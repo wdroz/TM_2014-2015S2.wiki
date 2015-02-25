@@ -2,6 +2,11 @@
 
 ## 25.02.2015
 
+Python et Spark
+* Je n'ai pas trouvé dans la roadmap de date pour le streaming complet avec python
+
+Suivant les résultats obtenus, ça aurait été intéressant d'utiliser une plateforme de trading automatique, mais il cela dépasse le cadre de ce travail.
+
 Renseignement sur les Trading cost
 * Apparemment, ils sont moindre pour le e-trading
 ** http://www.quickmba.com/finance/invest/tradecost/
