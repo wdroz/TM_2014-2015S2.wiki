@@ -2,6 +2,9 @@
 
 ## 25.02.2015
 
+Renseignement sur les Trading cost
+* Apparemment, ils sont moindre pour le e-trading
+
 Lecture terminé de la thèse : Sentiment Analysis in Fiancial News par Pablo Daniel Azar
 * Apparemment, la possibilité d'obtenir un "Abnormal Return" n'est pas possible avec des news accessible publiquement.
 * Les "Trading Costs" ne sont pas clair pour moi
