@@ -75,6 +75,7 @@ Le programme retourne bien après 1 minutes (pour 5 caractères):
 > [('92f473809e5979a7da2b7f52771b3a9e3d7105dcb0f24ae333c5bf279b863d73', 'spark')]
 
 Avec 6 caractères sur le cluster et sur ma machine, j'attends de voir qui est le plus rapide...
+* ma machine a gagné avec 22 minutes
 
 Site avec pleins d'exemples d'utilisation avancé de Spark en scala : http://homepage.cs.latrobe.edu.au/zhe/ZhenHeSparkRDDAPIExamples.html
 
