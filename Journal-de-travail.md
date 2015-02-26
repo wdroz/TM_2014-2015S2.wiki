@@ -76,6 +76,7 @@ Le programme retourne bien après 1 minutes (pour 5 caractères):
 
 Avec 6 caractères sur le cluster et sur ma machine, j'attends de voir qui est le plus rapide...
 * ma machine a gagné avec 22 minutes
+* le cluster fait 33 minutes
 * J'imagine que le cluster passe beaucoup de temps à envoyer/recevoir des données, ça dois être la raison de cette différence
 
 Site avec pleins d'exemples d'utilisation avancé de Spark en scala : http://homepage.cs.latrobe.edu.au/zhe/ZhenHeSparkRDDAPIExamples.html
