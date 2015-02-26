@@ -4,6 +4,7 @@
 
 Réflexion
 * Très peu d'analyse sur les conséquences le jours même ou la news est publié. Beaucoup ne font que ouverture et fermeture.
+* Il est plus intéressant de créer un corpus vraiment négatif et vraiment positif, d'après plusieurs paper.
 
 Création du premier draft du cahier des charges
 
