@@ -48,7 +48,7 @@ nerd
 droz@ubuntu:~/python_testing/results_dico$ 
 ```
 
-Dans le même genre mais plus utile, on créer un système de recherche de Sha256 inverse:
+Dans le même genre mais plus utile, on crée un système de recherche de Sha256 inverse:
 ```python
 from pyspark import SparkContext
 import hashlib
