@@ -2,6 +2,9 @@
 
 ## 26.02.2015
 
+
+Lecture du paper sentiment analysis using automatically labeled financial news par Michel Généreux et al.
+
 Réflexion
 * Très peu d'analyse sur les conséquences le jours même ou la news est publié. Beaucoup ne font que ouverture et fermeture.
 * Il est plus intéressant de créer un corpus vraiment négatif et vraiment positif, d'après plusieurs paper.
