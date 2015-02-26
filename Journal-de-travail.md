@@ -1,5 +1,11 @@
 # Journal de travail
 
+## 26.02.2015
+
+Avancement dans la lecture du livre "Learning Spark" par Holden Karau, Andy Konwinski, Patrick Wendell & Matei Zaharia
+* 25%
+* Il est important d'utiliser les fonctions d'agrégations quand cela est possible. Le gain de performance est important
+
 ## 25.02.2015
 
 Acquisition du paper cité dans la thèse : sentiment analysis using automatically labeled financial news par Michel Généreux et al.
