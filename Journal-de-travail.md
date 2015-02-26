@@ -2,6 +2,7 @@
 
 ## 26.02.2015
 
+Site avec pleins d'exemples d'utilisation avancé de Spark en scala : http://homepage.cs.latrobe.edu.au/zhe/ZhenHeSparkRDDAPIExamples.html
 
 Lecture du paper sentiment analysis using automatically labeled financial news par Michel Généreux et al.
 
