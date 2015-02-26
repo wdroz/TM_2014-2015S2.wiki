@@ -48,6 +48,32 @@ nerd
 droz@ubuntu:~/python_testing/results_dico$ 
 ```
 
+Dans le même genre mais plus utile, on créer un système de recherche de Sha256 inverse:
+```python
+from pyspark import SparkContext
+import hashlib
+
+def createCartesian(baseRDD, nbChars):
+    if(nbChars <= 1):
+        return baseRDD
+    else:
+        return baseRDD.cartesian(createCartesian(baseRDD, nbChars-1)).map(lambda x: ''.join(x))
+
+sc = SparkContext()
+charsPossible = [x for x in 'qwertzuiopasdfghjklyxcvbnm1234567890']
+# 92f473809e5979a7da2b7f52771b3a9e3d7105dcb0f24ae333c5bf279b863d73 is hash for 'spark'
+baseRDD = sc.parallelize(charsPossible)
+maxChars = 5
+unionRDD = createCartesian(baseRDD, maxChars)
+rddSha256 = unionRDD.map(lambda x: (hashlib.sha256(x).hexdigest(), x))
+secretHash = '92f473809e5979a7da2b7f52771b3a9e3d7105dcb0f24ae333c5bf279b863d73'
+res = rddSha256.filter(lambda x: x[0] == secretHash).collect()
+print(res)
+```
+
+Le programme retourne bien après 1 minutes (pour 5 caractères):
+> [('92f473809e5979a7da2b7f52771b3a9e3d7105dcb0f24ae333c5bf279b863d73', 'spark')]
+
 Site avec pleins d'exemples d'utilisation avancé de Spark en scala : http://homepage.cs.latrobe.edu.au/zhe/ZhenHeSparkRDDAPIExamples.html
 
 Lecture du paper sentiment analysis using automatically labeled financial news par Michel Généreux et al.
