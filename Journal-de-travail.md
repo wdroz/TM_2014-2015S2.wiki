@@ -2,6 +2,8 @@
 
 ## 26.02.2015
 
+Création du premier draft du cahier des charges
+
 Avancement dans la lecture du livre "Learning Spark" par Holden Karau, Andy Konwinski, Patrick Wendell & Matei Zaharia
 * 25%
 * Il est important d'utiliser les fonctions d'agrégations quand cela est possible. Le gain de performance est important
