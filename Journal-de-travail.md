@@ -2,6 +2,9 @@
 
 ## 26.02.2015
 
+Réflexion
+* Très peu d'analyse sur les conséquences le jours même ou la news est publié. Beaucoup ne font que ouverture et fermeture.
+
 Création du premier draft du cahier des charges
 
 Avancement dans la lecture du livre "Learning Spark" par Holden Karau, Andy Konwinski, Patrick Wendell & Matei Zaharia
