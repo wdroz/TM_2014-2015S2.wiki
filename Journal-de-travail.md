@@ -14,7 +14,7 @@ def createCartesian(baseRDD, nbChars):
         return baseRDD.cartesian(createCartesian(baseRDD, nbChars-1)).map(lambda x: ''.join(x))
 
 sc = SparkContext()
-charsPossible = [x for x in 'qwertzuioplkkjhgfdsayxcvbnm1234567890']
+charsPossible = [x for x in 'qwertzuiopasdfghjklyxcvbnm1234567890']
 
 baseRDD = sc.parallelize(charsPossible)
 maxChars = 4
