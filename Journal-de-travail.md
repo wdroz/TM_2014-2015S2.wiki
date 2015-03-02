@@ -7,7 +7,7 @@ Réunion hebdomadaire
 * TODO régler l'histoire des sources pour la semaine prochaine
 * Ajouter une analyse des sources et utiliser une pondération en fonction
 * TODO planning
-
+* Pour l'évaluation des prédictions, faire plutôt du machine learning en utilisant le plus de features possibles.
 
 ## 26.02.2015
 
