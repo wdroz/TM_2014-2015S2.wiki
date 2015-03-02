@@ -4,6 +4,7 @@
 
 Réunion hebdomadaire
 * TODO regarder SentiStrength
+* Ajouter une analyse des sources et utiliser une pondération en fonction
 
 ## 26.02.2015
 
