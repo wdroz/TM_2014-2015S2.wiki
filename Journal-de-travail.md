@@ -1,5 +1,10 @@
 # Journal de travail
 
+## 02.03.2015
+
+Réunion hebdomadaire
+* TODO regarder SentiStrength
+
 ## 26.02.2015
 
 Essais avec Spark
