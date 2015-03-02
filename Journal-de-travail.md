@@ -6,6 +6,9 @@ Analyse des données des marchés
 * Google Finance
     * Permet d'avoir un historique, mais pas à l'heure prêt, seulement l'ouverture, la fermeture, le plus haut et le plus bas
     * Pour les news, pas d'informations avant 2013
+* eSignal
+    * Sur linux, il n'y a pas les news : http://www.esignal.com/development-tools/consolidated-data-feed-API/language_support.aspx
+    * Payant
 
 Réunion hebdomadaire
 * TODO regarder SentiStrength
