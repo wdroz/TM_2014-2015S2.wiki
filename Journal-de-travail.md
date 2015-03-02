@@ -2,6 +2,10 @@
 
 ## 02.03.2015
 
+Analyse des données des marchés
+* Google Finance
+    * Permet d'avoir un historique, mais pas à l'heure prêt, seulement l'ouverture, la fermeture, le plus haut et le plus bas
+
 Réunion hebdomadaire
 * TODO regarder SentiStrength
 * TODO régler l'histoire des sources pour la semaine prochaine
