@@ -4,7 +4,10 @@
 
 Réunion hebdomadaire
 * TODO regarder SentiStrength
+* TODO régler l'histoire des sources pour la semaine prochaine
 * Ajouter une analyse des sources et utiliser une pondération en fonction
+* TODO planning
+
 
 ## 26.02.2015
 
