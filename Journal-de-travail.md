@@ -9,6 +9,11 @@ Analyse des données des marchés
 * eSignal
     * Sur linux, il n'y a pas les news : http://www.esignal.com/development-tools/consolidated-data-feed-API/language_support.aspx
     * Payant
+* Xinite
+    * Payant, mais je n'arrive pas à trouver les prix
+    * API très bien fournis : http://www.xignite.com/product/company-financial-news/api/
+    * Intégration avec Python sans problème (REST ou SOAP)
+    * Mon favoris pour l'instant
 
 Réunion hebdomadaire
 * TODO regarder SentiStrength
