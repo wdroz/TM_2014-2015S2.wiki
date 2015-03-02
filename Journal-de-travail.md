@@ -10,6 +10,8 @@ Réunion hebdomadaire
 * Pour l'évaluation des prédictions, faire plutôt du machine learning en utilisant le plus de features possibles.
 * Cahier des charges OK
 
+Création d'une page pour les features: [[Features]]
+
 ## 26.02.2015
 
 Essais avec Spark
