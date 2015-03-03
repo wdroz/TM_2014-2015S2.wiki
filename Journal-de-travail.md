@@ -4,6 +4,8 @@
 
 Xignite
 * D'après cette review, le prix de départ est de 2500$ annuel : https://aws.amazon.com/marketplace/pp/B00J28AKTC/ref=mkt_wir_xignite
+* J'ai fait un compte free trial de 7 jours
+* Prise en main
 
 ## 02.03.2015
 
