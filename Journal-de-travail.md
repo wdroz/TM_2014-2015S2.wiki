@@ -2,6 +2,11 @@
 
 ## 03.03.2015
 
+Pour avoir l'heure : 
+* Récupérer les news ici : https://www.xignite.com/product/company-financial-news/api/GetTopSecurityHeadlines/
+* Ensuite demander les détails ici : https://www.xignite.com/product/company-financial-news/api/GetMarketNewsDetails/
+* pas encore testé
+
 Script qui utilise Xignite pour récupérer les news sur Google:
 * Il n'y a pas l'air d'avoir une option pour obtenir l'heure exacte pour les news.
 
