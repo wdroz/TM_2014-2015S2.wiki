@@ -3,6 +3,7 @@
 ## 03.03.2015
 
 Script qui utilise Xignite pour récupérer les news sur Google:
+* Il n'y a pas l'air d'avoir une option pour obtenir l'heure exacte pour les news.
 
 ```python
 import requests
