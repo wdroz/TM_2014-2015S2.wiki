@@ -9,7 +9,7 @@ Script qui utilise Xignite pour récupérer les news sur Google:
 import requests
 from config import _token
 base_url = "http://globalcurrencies.xignite.com/"
-action = "xGlobalNews.json/GetTopSecurityHeadlines?IdentifierType=Symbol&Identifier=MSFT&Count=10&_token="
+action = "xGlobalNews.json/GetTopSecurityHeadlines?IdentifierType=Symbol&Identifier=GOOGL&Count=10&_token="
 r = requests.get(base_url+action+_token)
 for headline in r.json()['Headlines']:
         date = headline['Date']
@@ -21,17 +21,16 @@ for headline in r.json()['Headlines']:
 En sortie
 ```
 droz@ubuntu:~/python_testing$ python simpleget.py 
-[3/3/2015] Apple may be about to seriously hurt Google's search business (AAPL, GOOG)
 [3/3/2015] Comcast Corporation (CMCSA) Flexing Advertising Muscles With Talks To Acquire Visible World
-[3/3/2015] Microsoft Lumia 640 maintains midtier momentum with 8-megapixel camera, bright colors (hands-on)
-[3/3/2015] Microsoft Lumia 640 maintains midtier momentum with 8-megapixel camera, bright colors (hands-on)
-[3/3/2015] The Internet Of Things: A Dystopian Nightmare Where Everyone And Everything Will Is Monitored
-[3/3/2015] New ways to connect from high-end & budget smartphones, to data plans & developing world apps
-[3/2/2015] The Internet Of Things: A Dystopian Nightmare Where Everyone And Everything Will Is Monitored
-[3/2/2015] Microsoft Windows 8 notches small gain in February
-[3/2/2015] Dot-com deja vu: Nasdaq tops 5,000, approaching record high
 [3/2/2015] Google Inc Upgraded To Buy At Merrill Lynch
-
+[3/2/2015] Nissan Motor Co Ltd (ADR) (NSANY) Welcomes Apple Inc. (AAPL)'s Electric Car But Sees No Threat
+[3/2/2015] Intel Corporation Unveils 3 New Mobile Atom Chips
+[3/2/2015] 8 Reasons Bank Of America Is Upgrading Google
+[3/2/2015] It's LinkedIn Corp (LNKD) Vs Google Inc (GOOGL) In Mountain View Realty War
+[3/2/2015] Notable Monday Option Activity: CMG, GOOGL, STX
+[3/2/2015] Why Isn't Google Able To Make Money From YouTube? Pivotal Analyst Has The Answer
+[3/2/2015] Apple Inc. (AAPL)'s Watch Triggered a Compatibility Boost for Google Inc (GOOGL)'s Android
+[3/2/2015] BlackBerry Ltd (BBRY) Heading for the Cloud to Get Attention from Small Businesses
 ```
 
 Xignite
