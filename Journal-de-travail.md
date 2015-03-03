@@ -1,5 +1,10 @@
 # Journal de travail
 
+## 03.03.2015
+
+Xignite
+* D'après cette review, le prix de départ est de 2500$ annuel : https://aws.amazon.com/marketplace/pp/B00J28AKTC/ref=mkt_wir_xignite
+
 ## 02.03.2015
 
 Analyse des données des marchés
