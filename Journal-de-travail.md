@@ -1,5 +1,58 @@
 # Journal de travail
 
+## 04.03.2014
+
+Essais avec Xignite et Spark
+```python
+import requests
+from config import _token
+def getTitle():
+    base_url = "http://globalcurrencies.xignite.com/"
+    action = "xGlobalNews.json/GetTopSecurityHeadlines?IdentifierType=Symbol&Identifier=GOOGL&Count=10&_token="
+    r = requests.get(base_url+action+_token)
+    titles = []    
+    for headline in r.json()['Headlines']:
+        date = headline['Date']
+        title = headline['Title']
+        titles.append(title)
+        print('[%s] %s' % (date, title))
+    return titles
+    
+from textblob import TextBlob
+import re    
+from pyspark import SparkContext
+sc = SparkContext()
+quotes = sc.parallelize(getTitle())
+dataSentencesPolarity = quotes.map(lambda x: TextBlob(re.sub('[^A-Za-z0-9 \.\']+', '',x))).map(lambda y: (str(y.upper())[:60], y.sentiment.polarity))
+for quote in sorted(dataSentencesPolarity.collect(), key=lambda x: x[1], reverse=True):
+    print(quote)
+```
+En sortie
+```
+[3/4/2015] How Visa Inc And Accenture Plc Are Changing Up The Pizza Delivery Game
+[3/4/2015] Google Inc (GOOGL)'s Wireless Ambition Could Drive Cell Tower Stocks Higher
+[3/3/2015] Google (GOOGL) Plans Low Key Entry Into Wireless Services
+[3/3/2015] Netflix, Inc. May Enter China Alone, Export Chinese Content
+[3/3/2015] Apple Inc. EV Making Some Automakers Flinch And Others Shrug
+[3/3/2015] Apple Inc. (AAPL), Google Inc (GOOGL) Seen As Serious Competition By Auto Execs
+[3/3/2015] Apple Inc. And Google Inc Score Preliminary Approval Of $415 Million No-Poach Deal
+[3/3/2015] Blackberry Ltd (BBRY) Is Getting Ready To Launch New Phones Focusing On Software
+[3/3/2015] Google Reveals Android Pay. So What Does It Mean For Apple?
+[3/3/2015] Comcast Corporation (CMCSA) Flexing Advertising Muscles With Talks To Acquire Visible World
+("GOOGLE INC GOOGL'S WIRELESS AMBITION COULD DRIVE CELL TOWER ", 0.25)
+('BLACKBERRY LTD BBRY IS GETTING READY TO LAUNCH NEW PHONES FO', 0.16818181818181818)
+('GOOGLE GOOGL PLANS LOW KEY ENTRY INTO WIRELESS SERVICES', 0.0)
+('NETFLIX INC. MAY ENTER CHINA ALONE EXPORT CHINESE CONTENT', 0.0)
+('APPLE INC. EV MAKING SOME AUTOMAKERS FLINCH AND OTHERS SHRUG', 0.0)
+('APPLE INC. AND GOOGLE INC SCORE PRELIMINARY APPROVAL OF 415 ', 0.0)
+('COMCAST CORPORATION CMCSA FLEXING ADVERTISING MUSCLES WITH T', 0.0)
+('GOOGLE REVEALS ANDROID PAY. SO WHAT DOES IT MEAN FOR APPLE', -0.3125)
+('APPLE INC. AAPL GOOGLE INC GOOGL SEEN AS SERIOUS COMPETITION', -0.3333333333333333)
+('HOW VISA INC AND ACCENTURE PLC ARE CHANGING UP THE PIZZA DEL', -0.4)
+```
+
+Par contre, la polarité n'est pas très pertinante.
+
 ## 03.03.2015
 
 Pour avoir l'heure : 
