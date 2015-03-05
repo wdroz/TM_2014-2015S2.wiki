@@ -3,6 +3,7 @@
 ## 05.03.2014
 
 Planning
+* Pour le développement, je vais d'abord fait des composant en mode "simple", puis une fois que tout fonctionne, je vais faire passer progressivement les composants en mode "élaborés".
 
 ## 04.03.2014
 
