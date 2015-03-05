@@ -3,7 +3,7 @@
 ## 05.03.2014
 
 Planning
-* Pour le développement, je vais d'abord fait des composant en mode "simple", puis une fois que tout fonctionne, je vais faire passer progressivement les composants en mode "élaborés".
+* Pour le développement, je vais d'abord faire des composants en mode "simple", puis une fois que tout fonctionne, je vais faire passer progressivement les composants en mode "élaboré".
 ![Le planning](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/planning.png)
 
 ## 04.03.2014
