@@ -1,12 +1,17 @@
 # Journal de travail
 
-## 05.03.2014
+## 06.03.2015
+
+Xignite
+* On peut également demander pour les historiques des prix
+
+## 05.03.2015
 
 Planning
 * Pour le développement, je vais d'abord faire des composants en mode "simple", puis une fois que tout fonctionne, je vais faire passer progressivement les composants en mode "élaboré".
 ![Le planning](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/planning.png)
 
-## 04.03.2014
+## 04.03.2015
 
 Essais avec Xignite et Spark
 ```python
