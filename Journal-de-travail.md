@@ -4,6 +4,7 @@
 
 Xignite
 * On peut également demander pour les historiques des prix
+* En utilisant GetMarketNewsDetails je pensais qu'on pouvais avoir l'heure systèmatique pour les news données par GetTopSecurityHeadlines. Mais ça ne retourne rien quand j’essaie.
 
 ## 05.03.2015
 
