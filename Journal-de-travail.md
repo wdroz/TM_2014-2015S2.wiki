@@ -2,6 +2,10 @@
 
 ## 09.03.2015
 
+J'ai bien avancé sur la gestions des news
+* On peut chercher les news sur Google Finance
+* On peut y associer les données des marchés pour les 3 prochains jours
+
 Structure des données itération v1:
 ![data structure v1](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/data%20structure%20iter1.png)
 
