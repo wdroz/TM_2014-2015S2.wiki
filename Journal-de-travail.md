@@ -2,6 +2,9 @@
 
 ## 09.03.2015
 
+Structure des données itération v1:
+![data structure v1](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/data%20structure%20iter1.png)
+
 interface graphique
 * Kivy ou Qt ?
     * Je vais utiliser Kivy pour apprendre quelque chose de nouveau.
