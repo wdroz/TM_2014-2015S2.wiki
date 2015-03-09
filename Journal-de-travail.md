@@ -4,6 +4,7 @@
 
 interface graphique
 * Kivy ou Qt ?
+** Je vais utiliser Kivy pour apprendre quelque chose de nouveau.
 
 Entretient hebdomadaire avec M. Ghorbel
 
