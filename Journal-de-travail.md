@@ -7,6 +7,8 @@ interface graphique
 ** Je vais utiliser Kivy pour apprendre quelque chose de nouveau.
 
 Entretient hebdomadaire avec M. Ghorbel
+* Nous allons utiliser Google finance
+* Nous allons faire une requête pour les Corpus Reuters
 
 
 ## 06.03.2015
