@@ -1,5 +1,13 @@
 # Journal de travail
 
+## 09.03.2015
+
+interface graphique
+* Kivy ou Qt ?
+
+Entretient hebdomadaire avec M. Ghorbel
+
+
 ## 06.03.2015
 
 Xignite
