@@ -10,6 +10,8 @@ Si on fait trop de requête sur Google finance, on a droit à un catcha...
 
 Pour le moment, je fais une requête pour les informations boursières pour chaque date de news. Je vais changer ça prochainement pour ne pas envahir Google Finance de requête. Je vais tout prendre d'un coup, puis enfin faire les requêtes en local
 
+ça a pris beaucoup de temps pour les requêtes
+
 Python
 * On ne peut pas utiliser de lambda avec Pool (pour paralléliser) en python 2...
 
