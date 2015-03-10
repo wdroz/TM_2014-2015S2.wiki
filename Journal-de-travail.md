@@ -6,6 +6,9 @@ Analyse des Corpus du NIST
 
 Je peux lire le fichier headlines-docs.csv et récupérer les informations utiles en fonction d'un symbole
 
+Python
+* On ne peut pas utiliser de lambda avec Pool (pour paralléliser) en python 2...
+
 ## 09.03.2015
 
 J'ai bien avancé sur la gestions des news
