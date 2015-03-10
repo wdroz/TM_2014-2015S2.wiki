@@ -6,6 +6,8 @@ Analyse des Corpus du NIST
 
 Je peux lire le fichier headlines-docs.csv et récupérer les informations utiles en fonction d'un symbole
 
+Si on fait trop de requête sur Google finance, on a droit à un catcha...
+
 Python
 * On ne peut pas utiliser de lambda avec Pool (pour paralléliser) en python 2...
 
