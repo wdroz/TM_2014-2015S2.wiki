@@ -4,6 +4,8 @@
 
 Analyse des Corpus du NIST
 
+Je peux lire le fichier headlines-docs.csv et récupérer les informations utiles en fonction d'un symbole
+
 ## 09.03.2015
 
 J'ai bien avancé sur la gestions des news
