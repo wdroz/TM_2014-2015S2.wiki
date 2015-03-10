@@ -1,5 +1,9 @@
 # Journal de travail
 
+## 10.03.2015
+
+Analyse des Corpus du NIST
+
 ## 09.03.2015
 
 J'ai bien avancé sur la gestions des news
