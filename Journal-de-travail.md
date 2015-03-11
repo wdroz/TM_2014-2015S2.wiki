@@ -7,6 +7,7 @@ Cela fonctionne mieux maintenant, je vais moins de requêtes sur Google Finance.
 J'ai du ajouter des conditions spéciales pour les news récentes sur Google Finance car au lieux d'avoir une belle date, nous avons "11 hour ago".
 
 Nous testons avec plusieurs symboles (NASDAQ:GOOGL et SCMN.VX)
+* Ce n'est pas opti, je parcours plusieurs fois les Corpus, une fois pour chaque symbole...
 
 ## 10.03.2015
 
