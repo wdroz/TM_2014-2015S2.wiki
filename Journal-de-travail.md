@@ -17,6 +17,7 @@ Réflexion sur comment je vais stocker mes données (pour l'instant, cela est sa
 * faire pleins de fichiers json me parait une bonne idée
     * un lien utile ici : http://stackoverflow.com/questions/28203217/how-to-load-directory-of-json-files-into-apache-spark-in-python apparemment en deux ligne c'est importer
 * On peut faire la même chose en fichier pickle, mais on n'a moins de problème pour serializer. Je vais donc faire du pickle
+* Les fichier pickle, Spark il n'aime pas ça... je vais essayer de faire du uuencode par dessus
 
 ## 10.03.2015
 
