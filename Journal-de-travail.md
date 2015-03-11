@@ -19,6 +19,7 @@ Réflexion sur comment je vais stocker mes données (pour l'instant, cela est sa
 * On peut faire la même chose en fichier pickle, mais on n'a moins de problème pour serializer. Je vais donc faire du pickle
 * Les fichier pickle, Spark il n'aime pas ça... je vais essayer de faire du uuencode par dessus
 ** Je crois que le problème était le chemin plutôt, s'il y a des ":". Ce n'est pas compatible avec Hadoop
+** C'était bien les chemins le soucis. J'utilise pickle et ça fonctionne
 
 ## 10.03.2015
 
