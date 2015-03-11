@@ -14,6 +14,7 @@ Refactoring
 Le code est plus clair maintenant.
 
 Réflexion sur comment je vais stocker mes données (pour l'instant, cela est sauvegardé avec pickle)
+* faire pleins de fichiers json me parait une bonne idée
 
 ## 10.03.2015
 
