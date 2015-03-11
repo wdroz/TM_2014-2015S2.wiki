@@ -11,6 +11,10 @@ Nous testons avec plusieurs symboles (NASDAQ:GOOGL et SCMN.VX)
 
 Refactoring
 
+Le code est plus clair maintenant.
+
+Réflexion sur comment je vais stocker mes données (pour l'instant, cela est sauvegardé avec pickle)
+
 ## 10.03.2015
 
 Analyse des Corpus du NIST
