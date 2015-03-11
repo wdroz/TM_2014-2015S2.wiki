@@ -1,5 +1,9 @@
 # Journal de travail
 
+## 11.03.2015
+
+Cela fonctionne mieux maintenant, je vais moins de requêtes sur Google Finance. J'avais aussi un problème sur les Volumes, car ceux-ci ne sont pas toujours renseignés.
+
 ## 10.03.2015
 
 Analyse des Corpus du NIST
