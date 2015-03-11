@@ -4,6 +4,8 @@
 
 Cela fonctionne mieux maintenant, je vais moins de requêtes sur Google Finance. J'avais aussi un problème sur les Volumes, car ceux-ci ne sont pas toujours renseignés.
 
+J'ai du ajouter des conditions spéciales pour les news récentes sur Google Finance car au lieux d'avoir une belle date, nous avons "11 hour ago".
+
 ## 10.03.2015
 
 Analyse des Corpus du NIST
