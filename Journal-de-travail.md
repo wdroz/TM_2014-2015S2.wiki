@@ -9,6 +9,8 @@ J'ai du ajouter des conditions spéciales pour les news récentes sur Google Fin
 Nous testons avec plusieurs symboles (NASDAQ:GOOGL et SCMN.VX)
 * Ce n'est pas opti, je parcours plusieurs fois les Corpus, une fois pour chaque symbole...
 
+Refactoring
+
 ## 10.03.2015
 
 Analyse des Corpus du NIST
