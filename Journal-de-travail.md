@@ -21,6 +21,8 @@ Réflexion sur comment je vais stocker mes données (pour l'instant, cela est sa
 ** Je crois que le problème était le chemin plutôt, s'il y a des ":". Ce n'est pas compatible avec Hadoop
 ** C'était bien les chemins le soucis. J'utilise pickle et ça fonctionne
 
+Je suis entrain d'extraire les features, quelques petits problème pour Textblob sur l'encodage...
+
 ## 10.03.2015
 
 Analyse des Corpus du NIST
