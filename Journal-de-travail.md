@@ -11,6 +11,7 @@ Extraction de features
 
 Essais de classification avec les outils de textblob. J'utilise la variation de l'ouverture et la fermeture 3 jours après pour savoir si c'est "pos" ou "neg" et je donne le texte au classification bayésien.
 * C'est très lent...
+* J'ai environ 6200 texte, j'utilise 80% pour l'entrainement et le reste pour le test
 
 ## 11.03.2015
 
