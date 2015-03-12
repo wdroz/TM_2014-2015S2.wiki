@@ -7,6 +7,7 @@ Extraction de features
 * Faut pas que j'utilise les données des marchés comme features, seulement le texte. Les données des marchés va servir pour la classification en deux classes : "bien", "pas bien"
 * Dans le guide de Spark, il n'y a pas d'exemple en Python... faut se débrouiller http://spark.apache.org/docs/1.2.0/ml-guide.html
 * Qu'est-ce que je peux prendre comme features ?
+* Peut-être que je peux utiliser ça http://textblob.readthedocs.org/en/dev/classifiers.html#classifiers
 
 ## 11.03.2015
 
