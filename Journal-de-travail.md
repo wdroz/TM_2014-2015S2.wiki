@@ -9,6 +9,8 @@ Extraction de features
 * Qu'est-ce que je peux prendre comme features ?
 * Peut-être que je peux utiliser ça http://textblob.readthedocs.org/en/dev/classifiers.html#classifiers
 
+Essais de classification avec les outils de textblob. J'utilise la variation de l'ouverture et la fermeture 3 jours après pour savoir si c'est "pos" ou "neg" et je donne le texte au classification bayésien.
+
 ## 11.03.2015
 
 Cela fonctionne mieux maintenant, je vais moins de requêtes sur Google Finance. J'avais aussi un problème sur les Volumes, car ceux-ci ne sont pas toujours renseignés.
