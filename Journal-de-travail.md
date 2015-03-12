@@ -1,5 +1,10 @@
 # Journal de travail
 
+## 12.03.2015
+
+Extraction de features
+* J'ai réussi à obtenir une analyse de sentiment sur les news. J'ai du retirer les caractères spéciaux pour que ça marche
+
 ## 11.03.2015
 
 Cela fonctionne mieux maintenant, je vais moins de requêtes sur Google Finance. J'avais aussi un problème sur les Volumes, car ceux-ci ne sont pas toujours renseignés.
