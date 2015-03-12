@@ -4,6 +4,7 @@
 
 Extraction de features
 * J'ai réussi à obtenir une analyse de sentiment sur les news. J'ai du retirer les caractères spéciaux pour que ça marche
+* Faut pas que j'utilise les données des marchés comme features, seulement le texte. Les données des marchés va servir pour la classification en deux classes : "bien", "pas bien"
 
 ## 11.03.2015
 
