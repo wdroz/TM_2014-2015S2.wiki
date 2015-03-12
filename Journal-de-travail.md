@@ -13,6 +13,7 @@ Essais de classification avec les outils de textblob. J'utilise la variation de 
 * C'est très lent...
 * J'ai environ 6200 texte, j'utilise 80% pour l'entrainement et le reste pour le test
 * Il consomme 0.1% de ma RAM (8 GB) supplémentaire toutes les ~5 secondes
+* J'ai meilleur temps de le lancer chez moi et le laisser toute la nuit pour voir
 
 ## 11.03.2015
 
