@@ -4,6 +4,9 @@
 
 Classification
 * précision de 0.634586 (mieux que aléatoire...)
+* ça prend environ 30 minutes
+
+Je vais agrandir le dataset
 
 ## 12.03.2015
 
