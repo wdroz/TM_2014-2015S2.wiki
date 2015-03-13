@@ -10,6 +10,8 @@ Je vais agrandir le dataset
 * J'avais fait une erreur dans la recherche dans le Corpus Reuters. J'avais oublier de rendre la comparaison insensible à la casse.
 * J'ai maintenant ~20000 "news" avec mes critères de sélections : Google, Swisscom, Nestle, Novartis et NVIDIA.
 
+La classification des 20000 news prends beaucoup de temps
+
 ## 12.03.2015
 
 Extraction de features
