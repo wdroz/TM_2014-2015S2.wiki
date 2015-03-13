@@ -13,6 +13,7 @@ Je vais agrandir le dataset
 La classification des 20000 news prends beaucoup de temps
 * Plus de 4h, et toujours rien
 * 90% d'utilisation de la RAM
+* Apparemment la machine de réponds plus après ~7h00
 
 ## 12.03.2015
 
