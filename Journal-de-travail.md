@@ -11,6 +11,8 @@ Je vais agrandir le dataset
 * J'ai maintenant ~20000 "news" avec mes critères de sélections : Google, Swisscom, Nestle, Novartis et NVIDIA.
 
 La classification des 20000 news prends beaucoup de temps
+* Plus de 4h, et toujours rien
+* 90% d'utilisation de la RAM
 
 ## 12.03.2015
 
