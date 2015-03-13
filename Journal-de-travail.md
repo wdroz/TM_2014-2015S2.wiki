@@ -1,5 +1,10 @@
 # Journal de travail
 
+## 13.04.2015
+
+Classification
+* précision de 0.634586 (mieux que aléatoire...)
+
 ## 12.03.2015
 
 Extraction de features
