@@ -7,6 +7,7 @@ Classification
 * ça prend environ 30 minutes
 
 Je vais agrandir le dataset
+* J'avais fait une erreur dans la recherche dans le Corpus Reuters. J'avais oublier de rendre la comparaison insensible à la casse.
 
 ## 12.03.2015
 
