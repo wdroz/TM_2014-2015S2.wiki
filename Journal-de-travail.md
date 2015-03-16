@@ -5,6 +5,7 @@
 Bug
 * Les features sur Reuters donne j+1, j+2 et j+3 au lieu de j+0, j+1, j+2
     * Dans le Corpus de Reuters, il y a l'heure, souvent genre 23h30. La date est donc plus grande que le jours du marché.
+    * Corrigé, j'ai mis l'heure à minuit pour toutes les date de publication
 
 Corrélation
 * L'analyse de sentiment et l'analyse du marché(j+1) -> 0.269501
