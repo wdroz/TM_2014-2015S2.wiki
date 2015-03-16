@@ -2,6 +2,9 @@
 
 ## 16.03.2014
 
+Bug
+* Les features sur Reuters donne j+1, j+2 et j+3 au lieu de j+0, j+1, j+2
+
 Corrélation
 * L'analyse de sentiment et l'analyse du marché(j+1) -> 0.269501
 * L'analyse de sentiment et l'analyse du marché(j+2) -> 0.240717
