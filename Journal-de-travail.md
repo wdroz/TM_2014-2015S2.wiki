@@ -1,6 +1,12 @@
 # Journal de travail
 
-## 13.04.2015
+## 16.03.2014
+
+Réunion hebdomadaire
+* Comparer la classification standard (textblob) à la classification perso.
+
+
+## 13.03.2015
 
 Classification
 * précision de 0.634586 (mieux que aléatoire...)
