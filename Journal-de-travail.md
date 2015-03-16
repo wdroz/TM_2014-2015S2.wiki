@@ -2,6 +2,9 @@
 
 ## 16.03.2014
 
+Google Finance
+* Apparemment, on peut afficher des news très anciennes si on cherche sur un petit intervalle. Google doit apparemment brider une recherche sur un grand intervalle.
+
 Réunion hebdomadaire
 * Comparer la classification standard (textblob) à la classification perso.
 ** Tenter d'augmenter cette corrélation
