@@ -14,6 +14,7 @@ Corrélation
 
 Google Finance
 * Apparemment, on peut afficher des news très anciennes si on cherche sur un petit intervalle. Google doit apparemment brider une recherche sur un grand intervalle.
+* Le nombre de requête est de 2500 par jours. Si on considère qu'on parcours un sujet pour chaque mois des dix dernière années et qu'il y a en moyenne 15 pages par mois -> 10*12*15 = 1800. On peut donc "miner" un sujet par jours si jamais
 
 Réunion hebdomadaire
 * Comparer la classification standard (textblob) à la classification perso.
