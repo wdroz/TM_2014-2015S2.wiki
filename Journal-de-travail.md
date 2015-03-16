@@ -3,8 +3,9 @@
 ## 16.03.2014
 
 Corrélation
-* L'analyse de sentiment et l'analyse du marché(j+3) -> 0.248460
 * L'analyse de sentiment et l'analyse du marché(j+1) -> 0.269501
+* L'analyse de sentiment et l'analyse du marché(j+2) -> 0.240717
+* L'analyse de sentiment et l'analyse du marché(j+3) -> 0.248460
 
 Google Finance
 * Apparemment, on peut afficher des news très anciennes si on cherche sur un petit intervalle. Google doit apparemment brider une recherche sur un grand intervalle.
