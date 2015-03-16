@@ -4,13 +4,12 @@
 
 Corrélation en 20 bins entre la réaction du marché j+1 normalisé (0.15->1) et la polarité
 ![correlation](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/marketNormalizedAndPolarities.png)
-
-Voici la réaction du marché après j+1
-![market react](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/jplus1.png)
-
 Bleue -> la réaction du marché, vert -> les sentiments
 * Corrélation plutôt bonne quand le message est légèrement positif
 * Mauvais corrélation dans les autres cas
+
+Voici la réaction du marché après j+1
+![market react](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/jplus1.png)
 
 Bug
 * Les features sur Reuters donne j+1, j+2 et j+3 au lieu de j+0, j+1, j+2
