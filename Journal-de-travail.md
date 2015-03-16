@@ -11,7 +11,7 @@ Corrélation
 * L'analyse de sentiment et l'analyse du marché(j+0) -> 0.493943
 * L'analyse de sentiment et l'analyse du marché(j+1) -> 0.505475
 * L'analyse de sentiment et l'analyse du marché(j+2) -> 0.469586
-* Apparemment, j+1 donne le meilleur résultat
+* Apparemment, j+1 donne le meilleur résultat. L'analyse de sentiment et la loi du marché sont corrélé dans la moiter des cas. Ce n'est pas terrible pour prédire
 
 Google Finance
 * Apparemment, on peut afficher des news très anciennes si on cherche sur un petit intervalle. Google doit apparemment brider une recherche sur un grand intervalle.
