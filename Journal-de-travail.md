@@ -2,6 +2,9 @@
 
 ## 16.03.2014
 
+Corrélation en 20 bins entre la réaction du marché j+1 normalisé (0.15->1) et la polarité
+![correlation](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/marketNormalizedAndPolarities.png)
+
 Voici la réaction du marché après j+1
 ![market react](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/jplus1.png)
 
