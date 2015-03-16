@@ -7,7 +7,7 @@ Google Finance
 
 Réunion hebdomadaire
 * Comparer la classification standard (textblob) à la classification perso.
-** Tenter d'augmenter cette corrélation
+    * Tenter d'augmenter cette corrélation
 * Constituer un corpus où la classification de sentiment et la classification du marché sont d'accord
 * Réfléchir a une approche non indépendante des données.
 * On va se voir jeudi matin
