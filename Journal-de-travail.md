@@ -7,7 +7,7 @@ Bug
     * Dans le Corpus de Reuters, il y a l'heure, souvent genre 23h30. La date est donc plus grande que le jours du marché.
     * Corrigé, j'ai mis l'heure à minuit pour toutes les date de publication
 
-Corrélation
+Corrélation (je vais refaire, j'ai fait une erreur, je prend que si c'est positif...)
 * L'analyse de sentiment et l'analyse du marché(j+0) -> 0.251986
 * L'analyse de sentiment et l'analyse du marché(j+1) -> 0.269699
 * L'analyse de sentiment et l'analyse du marché(j+2) -> 0.242123
