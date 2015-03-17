@@ -8,6 +8,7 @@ Features
     * J’essaie de faire ça en local, mais c'est le même problème
     * J'ai mis ma machine virtuel de 8Go à 12Go. Cela ne suffit pas
     * Je vais revoir la conception
+        * J'ai deux solutions : je sauvegarde les vecteurs dans des fichiers ou je fait l'entrainement en "live".
 
 ## 16.03.2015
 
