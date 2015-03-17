@@ -5,6 +5,7 @@
 Features
 * Création de vecteurs géants (~6500), du genre ['HOW' : True, 'ARE' : False, 'YOU' : True]
 * Pas assez de RAM
+    * J’essaie de faire ça en local, mais c'est le même problème
 
 ## 16.03.2015
 
