@@ -1,6 +1,12 @@
 # Journal de travail
 
-## 16.03.2014
+## 17.03.2015
+
+Features
+* Création de vecteurs géants (~6500), du genre ['HOW' : True, 'ARE' : False, 'YOU' : True]
+* Pas assez de RAM
+
+## 16.03.2015
 
 Corrélation en 20 bins entre la réaction du marché j+1 normalisé (0.15->1) et la polarité
 ![correlation](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/marketNormalizedAndPolarities.png)
