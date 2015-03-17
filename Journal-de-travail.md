@@ -6,6 +6,7 @@ Features
 * Création de vecteurs géants (~6500), du genre ['HOW' : True, 'ARE' : False, 'YOU' : True]
 * Pas assez de RAM
     * J’essaie de faire ça en local, mais c'est le même problème
+    * J'ai mis ma machine virtuel de 8Go à 12Go. Cela ne suffit pas
 
 ## 16.03.2015
 
