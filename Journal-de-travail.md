@@ -7,7 +7,8 @@ Features
 * Pas assez de RAM
     * J’essaie de faire ça en local, mais c'est le même problème
     * J'ai mis ma machine virtuel de 8Go à 12Go. Cela ne suffit pas
-    * Je vais changer la conception. Je vais créer des fichiers contenant les vecteurs
+    * Je vais revoir la conception
+
 ## 16.03.2015
 
 Corrélation en 20 bins entre la réaction du marché j+1 normalisé (0.15->1) et la polarité
