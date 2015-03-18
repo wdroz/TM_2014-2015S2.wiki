@@ -2,6 +2,11 @@
 
 ## 18.03.2015
 
+Classification
+* J'ai mis en place un système de classification qui utilise SVM
+* Problème d'espace mémoire : "py4j.protocol.Py4JJavaError: An error occurred while calling z:org.apache.spark.api.python.PythonRDD.readRDDFromFile.
+: java.lang.OutOfMemoryError: Java heap space"
+
 Dataset
 * J'ai réussi à me faire un dataset de 2.24 Go (que des vecteurs)
 * J'ai réduit considérablement la taille en convertissant en numérique
