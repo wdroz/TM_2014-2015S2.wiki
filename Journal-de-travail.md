@@ -9,6 +9,7 @@ Classification
 * J'ai essayé plusieurs solutions, mais rien de va
     * http://apache-spark-user-list.1001560.n3.nabble.com/how-to-set-spark-executor-memory-and-heap-size-td4719.html
 * Il y pourtant encore beaucoup de place dans la RAM...
+* Spark c'est sympa sur le papier, mais en vrai, ce n'est pas aussi "easy" qui ça paraît.
 
 Dataset
 * J'ai réussi à me faire un dataset de 2.24 Go (que des vecteurs)
