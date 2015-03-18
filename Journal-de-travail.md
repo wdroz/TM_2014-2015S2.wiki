@@ -1,5 +1,10 @@
 # Journal de travail
 
+## 18.03.2015
+
+Fichiers
+* Apparemment, il faut éviter de faire pleins de petit fichier : http://blog.cloudera.com/blog/2009/02/the-small-files-problem/
+
 ## 17.03.2015
 
 Features
