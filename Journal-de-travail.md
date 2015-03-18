@@ -18,7 +18,7 @@ Classification
 
 Dataset
 * J'ai réussi à me faire un dataset de 2.24 Go (que des vecteurs)
-* J'ai réduit considérablement la taille en convertissant en numérique
+* J'ai réduit considérablement la taille en transformant en list de 1 et 0 -> 367 Mo
 
 Fichiers
 * Apparemment, il faut éviter de faire pleins de petit fichier : http://blog.cloudera.com/blog/2009/02/the-small-files-problem/
