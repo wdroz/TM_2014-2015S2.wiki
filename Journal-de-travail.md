@@ -11,7 +11,7 @@ Classification
 * Il y pourtant encore beaucoup de place dans la RAM...
 * Spark c'est sympa sur le papier, mais en vrai, ce n'est pas aussi "easy" qui ça paraît.
 * En trichant (lire que X features sur les 20000) ça marche
-    * précision avec 80/20, sans cross-validation : X=1000 -> 0.615000; X=1500 -> 0.536667
+    * précision avec 80/20, sans cross-validation : X=1000 -> 0.615000; X=1500 -> it1 0.536667, it2 0.576667
 
 Dataset
 * J'ai réussi à me faire un dataset de 2.24 Go (que des vecteurs)
