@@ -4,6 +4,8 @@
 
 Fichiers
 * Apparemment, il faut éviter de faire pleins de petit fichier : http://blog.cloudera.com/blog/2009/02/the-small-files-problem/
+* Faut magouiller pour avoir des "iterators" en python... http://mail-archives.us.apache.org/mod_mbox/spark-user/201408.mbox/%3CCAPS2vjoU3_OWie8wTwLZFZgdP=pm_wkcvwU-hVyd3xA9J_vO8w@mail.gmail.com%3E
+    * Besoin pour éviter de faire un collect() qui prend beaucoup trop de memoire
 
 ## 17.03.2015
 
