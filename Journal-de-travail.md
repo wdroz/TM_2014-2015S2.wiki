@@ -10,6 +10,8 @@ Classification
     * http://apache-spark-user-list.1001560.n3.nabble.com/how-to-set-spark-executor-memory-and-heap-size-td4719.html
 * Il y pourtant encore beaucoup de place dans la RAM...
 * Spark c'est sympa sur le papier, mais en vrai, ce n'est pas aussi "easy" qui ça paraît.
+* En trichant (lire que X features sur les 20000) ça marche
+    * précision avec 80/20, sans cross-validation : X=1000 -> 0.615000; X=1500 -> 0.536667
 
 Dataset
 * J'ai réussi à me faire un dataset de 2.24 Go (que des vecteurs)
