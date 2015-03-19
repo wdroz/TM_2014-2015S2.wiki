@@ -3,7 +3,7 @@
 ## 19.03.2015
 
 Spark
-* Sortie de la version 1.3
+* Sortie de la version 1.3 -> https://spark.apache.org/releases/spark-release-1-3-0.html
 
 Mise au propre - refactoring
 * Trop de quick & dirty pour tester
