@@ -2,6 +2,9 @@
 
 ## 19.03.2015
 
+Spark
+* Sortie de la version 1.3
+
 Mise au propre - refactoring
 * Trop de quick & dirty pour tester
 
