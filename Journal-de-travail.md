@@ -4,6 +4,7 @@
 
 Classification
 * J'ai mieux utiliser Spark et ça marche maintenant pour prendre tout le dataset
+    * Utilisation de `sc.textFile` et `RDD.randomSplit`
 
 Cluster
 * Les machines ont environ 64 Go RAM
