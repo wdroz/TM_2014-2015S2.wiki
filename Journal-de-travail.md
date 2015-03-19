@@ -2,6 +2,9 @@
 
 ## 19.03.2015
 
+prochaine RDV
+* mardi après 9h
+
 TODO
 * Regarder les stopwords pour la recherche d'information
 * Singulariser ne sert a rien si on fait lemma avant
