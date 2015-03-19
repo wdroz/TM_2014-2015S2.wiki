@@ -6,6 +6,7 @@ TODO
 * Regarder les stopwords pour la recherche d'information
 * Singulariser ne sert a rien si on fait lemma avant
 * Deployer sur le cluster
+* Regarder N-Gram(1,2)
 
 Spark
 * Sortie de la version 1.3 -> https://spark.apache.org/releases/spark-release-1-3-0.html
