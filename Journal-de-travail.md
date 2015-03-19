@@ -4,6 +4,7 @@
 
 Spark
 * Sortie de la version 1.3 -> https://spark.apache.org/releases/spark-release-1-3-0.html
+* Pour le streaming, on peut désormais utiliser Kafka. Cela peut être intéressant
 
 Mise au propre - refactoring
 * Trop de quick & dirty pour tester
