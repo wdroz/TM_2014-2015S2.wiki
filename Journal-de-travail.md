@@ -2,6 +2,9 @@
 
 ## 19.03.2015
 
+Classification
+* J'ai mieux utiliser Spark et ça marche maintenant pour prendre tout le dataset
+
 Cluster
 * Les machines ont environ 64 Go RAM
 
