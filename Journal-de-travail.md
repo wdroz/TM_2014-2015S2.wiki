@@ -2,6 +2,9 @@
 
 ## 19.03.2015
 
+Cluster
+* Les machines ont environ 64 Go RAM
+
 prochaine RDV
 * mardi après 9h
 
