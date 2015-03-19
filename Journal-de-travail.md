@@ -6,6 +6,7 @@ Classification
 * J'ai mieux utiliser Spark et ça marche maintenant pour prendre tout le dataset
     * Utilisation de `sc.textFile` et `RDD.randomSplit`
 * Implémentation de la cross-validation moi-même (pas pour Python dans Spark)
+    * Cross-validation après 1h46 : min : 0.559343, max : 0.581796, mean : 0.571353
 
 Cluster
 * Les machines ont environ 64 Go RAM
