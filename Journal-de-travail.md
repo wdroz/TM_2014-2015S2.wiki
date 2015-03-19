@@ -2,6 +2,9 @@
 
 ## 19.03.2015
 
+TODO
+* Regarder les stopwords pour la recherche d'information
+
 Spark
 * Sortie de la version 1.3 -> https://spark.apache.org/releases/spark-release-1-3-0.html
 * Pour le streaming, on peut désormais utiliser Kafka. Cela peut être intéressant
