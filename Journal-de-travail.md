@@ -5,6 +5,7 @@
 Classification
 * J'ai mieux utiliser Spark et ça marche maintenant pour prendre tout le dataset
     * Utilisation de `sc.textFile` et `RDD.randomSplit`
+* Implémentation de la cross-validation moi-même (pas pour Python dans Spark)
 
 Cluster
 * Les machines ont environ 64 Go RAM
