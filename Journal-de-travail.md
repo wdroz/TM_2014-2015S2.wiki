@@ -1,5 +1,10 @@
 # Journal de travail
 
+## 19.03.2015
+
+Mise au propre - refactoring
+* Trop de quick & dirty pour tester
+
 ## 18.03.2015
 
 Classification
