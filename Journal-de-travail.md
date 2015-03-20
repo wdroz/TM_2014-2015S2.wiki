@@ -1,5 +1,17 @@
 # Journal de travail
 
+## 20.03.2015
+
+Réflexion
+* Possibilité d'utiliser kafka pour le streaming
+* Possibilité d'utiliser Spark pour la récolte des données
+
+Code
+* Ajout de commentaires
+
+Spark
+* Lecture du livre
+
 ## 19.03.2015
 
 Classification
