@@ -2,6 +2,11 @@
 
 ## 24.03.2015
 
+Le déploiement automatique fais ceci
+* Zip de toutes les sources python (mes sources aussi)
+* Envoyer tous les zip et le "main"
+* Se connecter en ssh et lancer la solution sur le cluster
+
 Dépendances
 * Spark a besoin de numpy sur les machines pour fonctionner (si on utilise mllib). Il faut donc installer ça sur tout le cluster ->  python-numpy. Contrairement aux autres modules, on ne peut pas le packager et l'envoyer
 
