@@ -2,6 +2,8 @@
 
 ## 24.03.2015
 
+Pour apache kafda, il n'y a rien besoin d'installer, il suffit de lancer les scripts
+
 Réunion hebdomadaire
 * Apache kafka
     * Regarder si cela est déjà installé
