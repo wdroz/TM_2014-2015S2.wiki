@@ -2,6 +2,9 @@
 
 ## 24.03.2015
 
+Dépendances
+* Spark a besoin de numpy sur les machines pour fonctionner (si on utilise mllib). Il faut donc installer ça sur tout le cluster ->  python-numpy. Contrairement aux autres modules, on ne peut pas le packager et l'envoyer
+
 Mon script de deployement fonctionne presque, mais je n'arrive pas lancer la commande Spark à distance... ça veut pas
 * J'utilise expect pour "simuler" un utilisateur et ça marche comme ça
 
