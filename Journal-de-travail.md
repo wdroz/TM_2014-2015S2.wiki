@@ -1,5 +1,16 @@
 # Journal de travail
 
+## 24.03.2015
+
+Réunion hebdomadaire
+* Apache kafka
+    * Regarder si cela est déjà installé
+* TextBlob
+    * Patcher la librairie pour mettre le chemin en HDFS
+* Interface graphique et flux
+    * Comment récupérer les données sur l'interface graphique depuis un client quelconque ?
+
+
 ## 20.03.2015
 
 Réflexion
