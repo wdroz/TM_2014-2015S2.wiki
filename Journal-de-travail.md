@@ -3,6 +3,7 @@
 ## 24.03.2015
 
 Mon script de deployement fonctionne presque, mais je n'arrive pas lancer la commande Spark à distance... ça veut pas
+* J'utilise expect pour "simuler" un utilisateur et ça marche comme ça
 
 Pour apache kafda, il n'y a rien besoin d'installer, il suffit de lancer les scripts
 
