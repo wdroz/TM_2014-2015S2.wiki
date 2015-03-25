@@ -2,6 +2,9 @@
 
 ## 25.03.2015
 
+Ajout du dataset sur l'HDFS
+* Entrainement sur le cluster
+
 Packaging des dépendances
 * Pour l'instant, le soucis est d'utiliser TextBlob, je n'arrive pas encore trouver une solution. En local il va chercher le Corpus dans `~/data_nltk`
 * J'ai résolu avec un hack : exécuter le code ci-dessous sur chaque nodes
