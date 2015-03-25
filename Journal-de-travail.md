@@ -11,7 +11,7 @@ Cloudera
 
 Ajout du dataset sur l'HDFS
 * Entrainement sur le cluster
-    * En local, il avait fait 1h46. J'attend de voir combien de temps sur le cluster. C'est mal parti :p
+    * En local, il avait fait 1h46. sur le cluster, il a fait 2h40
     * Il y a peut-être moyen d'optimiser avec `.cache()`
 
 Packaging des dépendances
