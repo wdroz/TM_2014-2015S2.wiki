@@ -12,7 +12,7 @@ Cloudera
 Ajout du dataset sur l'HDFS
 * Entrainement sur le cluster
     * En local, il avait fait 1h46. sur le cluster, il a fait 2h40
-    * Il y a peut-être moyen d'optimiser avec `.cache()`
+    * Il y a peut-être moyen d'optimiser avec `.cache()`.
 
 Packaging des dépendances
 * Pour l'instant, le soucis est d'utiliser TextBlob, je n'arrive pas encore trouver une solution. En local il va chercher le Corpus dans `~/data_nltk`
