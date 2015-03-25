@@ -4,6 +4,11 @@
 
 Packaging des dépendances
 * Pour l'instant, le soucis est d'utiliser TextBlob, je n'arrive pas encore trouver une solution. En local il va chercher le Corpus dans `~/data_nltk`
+* J'ai résolu avec un hack : executer ```python
+os.environ['HOME'] = '/tmp'
+import textblob.download_corpora
+textblob.download_corpora.download_all()
+```
 
 Demande d'installation de python-numpy sur les machines du cluster de l'école.
 * C'est fait
