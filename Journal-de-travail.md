@@ -2,6 +2,10 @@
 
 ## 25.03.2015
 
+Cloudera
+* L'interface permet d'avoir la liste des jobs
+![cloudera](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/cloudera.png)
+
 Ajout du dataset sur l'HDFS
 * Entrainement sur le cluster
     * Une itération durant la cross-validation prend 10 minutes
