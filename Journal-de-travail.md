@@ -1,5 +1,9 @@
 # Journal de travail
 
+## 25.03.2015
+
+Demande d'installation de python-numpy sur les machines du cluster de l'école.
+
 ## 24.03.2015
 
 Le déploiement automatique fais ceci
