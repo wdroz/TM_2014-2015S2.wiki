@@ -14,7 +14,7 @@ Ajout du dataset sur l'HDFS
 
 Packaging des dépendances
 * Pour l'instant, le soucis est d'utiliser TextBlob, je n'arrive pas encore trouver une solution. En local il va chercher le Corpus dans `~/data_nltk`
-* J'ai résolu avec un hack : exécuter le code ci-dessous sur chaque nodes
+* J'ai résolu avec un hack : exécuter le code ci-dessous sur chaque nodes. J'ai également patcher data.py de la lib NLTK pour ajouter `/tmp` aux endroits dans lequel il cherche les Corpus
 ```python
 os.environ['HOME'] = '/tmp'
 import textblob.download_corpora
