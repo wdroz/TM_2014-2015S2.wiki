@@ -5,6 +5,7 @@
 Ajout du dataset sur l'HDFS
 * Entrainement sur le cluster
     * Une itération durant la cross-validation prend 10 minutes
+    * Il y a peut-être moyen d'optimiser avec `.cache()`
 
 Packaging des dépendances
 * Pour l'instant, le soucis est d'utiliser TextBlob, je n'arrive pas encore trouver une solution. En local il va chercher le Corpus dans `~/data_nltk`
