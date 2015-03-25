@@ -2,6 +2,9 @@
 
 ## 25.03.2015
 
+Spark
+* la variable d'environnement `HOME` est mis sur `/home` au lieu de sur `/home/hadoop`. C'est un bug connu.
+
 Cloudera
 * L'interface permet d'avoir la liste des jobs
 ![cloudera](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/cloudera.png)
