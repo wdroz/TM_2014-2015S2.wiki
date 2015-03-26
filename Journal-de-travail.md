@@ -1,5 +1,10 @@
 # Journal de travail
 
+## 26.03.2015
+
+Optimisation
+* Essais avec .cache()
+
 ## 25.03.2015
 
 Spark
