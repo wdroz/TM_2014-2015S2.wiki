@@ -2,6 +2,9 @@
 
 ## 26.03.2015
 
+GUI
+* Commencement
+
 Streaming
 * Il est possible d'effectuer du "streaming" en créant de nouveaux fichiers dans un répertoire sur l'HDFS.
     * exemple : https://github.com/apache/spark/blob/master/examples/src/main/python/streaming/hdfs_wordcount.py
