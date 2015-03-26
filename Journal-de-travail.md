@@ -4,6 +4,8 @@
 
 Optimisation
 * Essais avec .cache()
+* Terminé en 12 minutes !!
+    * Est-ce que le faite qu'il y déjà fait ça avant influe la vitesse d’exécution ?
 
 ## 25.03.2015
 
