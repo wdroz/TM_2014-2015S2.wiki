@@ -4,6 +4,7 @@
 
 GUI
 * Un fichier de config prend en compte les ajouts/suppressions de symboles
+* On peut créer le dataset pour de vrai avec l'interface graphique
 
 ## 26.03.2015
 
