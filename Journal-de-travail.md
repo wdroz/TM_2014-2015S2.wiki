@@ -2,6 +2,9 @@
 
 ## 27.03.2015
 
+Classifier les données
+* Il est possible de sauvegarder le modèle entrainé
+
 GUI
 * Un fichier de config prend en compte les ajouts/suppressions de symboles
 * On peut créer le dataset pour de vrai avec l'interface graphique
