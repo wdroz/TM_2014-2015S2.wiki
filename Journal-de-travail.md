@@ -1,5 +1,10 @@
 # Journal de travail
 
+## 27.03.2015
+
+GUI
+* Un fichier de config prend en compte les ajouts/suppressions de symboles
+
 ## 26.03.2015
 
 GUI
