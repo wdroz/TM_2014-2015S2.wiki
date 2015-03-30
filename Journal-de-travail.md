@@ -2,6 +2,11 @@
 
 ## 30.03.2015
 
+Extraction de features
+* Bigramme(2)
+* Texte "Vectorisé"
+* Polarité
+
 Planning
 * Première itération terminé
     * < 1 jour de retard
