@@ -2,6 +2,10 @@
 
 ## 30.03.2015
 
+Planning
+* Première itération terminé
+    * < 1 jour de retard
+
 Streaming
 * Streaming sur le cluster OK, on peut prédire un text
 
