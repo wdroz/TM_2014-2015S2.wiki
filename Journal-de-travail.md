@@ -2,8 +2,8 @@
 
 ## 30.03.2015
 
-Extraction de features
-* Bigramme(2)
+Extraction de features - en cours
+* Bigramme(2) -> OK
 * Texte "Vectorisé"
 * Polarité
 
