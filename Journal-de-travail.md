@@ -1,5 +1,10 @@
 # Journal de travail
 
+## 30.03.2015
+
+Stop words
+* Je n'ai pas trouvé de stop words spécialement pour le sentiment analysis.
+
 ## 27.03.2015
 
 Classifier les données
