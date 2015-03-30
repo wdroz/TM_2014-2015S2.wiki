@@ -7,7 +7,7 @@ Stop words
 * Filtrer "à la main"
 
 Réunion
-* Prochaine réunion 14 avril à Neuchâtel
+* Prochaine réunion 14 avril à Neuchâtel, salle 139
 
 ## 27.03.2015
 
