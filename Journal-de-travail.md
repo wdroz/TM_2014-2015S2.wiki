@@ -16,7 +16,7 @@ Streaming
 
 Stop words
 * Je n'ai pas trouvé de stop words spécialement pour le sentiment analysis.
-* Filtrer "à la main"
+* TODO Filtrer "à la main"
 
 Réunion
 * Prochaine réunion 14 avril à Neuchâtel, salle 139
