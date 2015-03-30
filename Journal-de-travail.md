@@ -2,6 +2,9 @@
 
 ## 30.03.2015
 
+Streaming
+* Streaming sur le cluster OK, on peut prédire un text
+
 Stop words
 * Je n'ai pas trouvé de stop words spécialement pour le sentiment analysis.
 * Filtrer "à la main"
