@@ -4,6 +4,10 @@
 
 Stop words
 * Je n'ai pas trouvé de stop words spécialement pour le sentiment analysis.
+* Filtrer "à la main"
+
+Réunion
+* Prochaine réunion 14 avril à Neuchâtel
 
 ## 27.03.2015
 
