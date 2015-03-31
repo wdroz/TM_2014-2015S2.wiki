@@ -1,5 +1,13 @@
 # Journal de travail
 
+## 31.03.2015
+
+L'extraction de features
+* J'essaie de refaire avec en utilisant le moins possible de traitements locaux
+
+Astuce Spark
+* Pour avoir un RDD unique, on peut faire `rdd.interception(rdd)`
+
 ## 30.03.2015
 
 Extraction de features - en cours
