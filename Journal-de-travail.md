@@ -2,6 +2,9 @@
 
 ## 31.03.2015
 
+Vectorization
+* J'essaie de le faire avec des map/reduce
+
 L'extraction de features
 * J'essaie de refaire avec en utilisant le moins possible de traitements locaux
 
