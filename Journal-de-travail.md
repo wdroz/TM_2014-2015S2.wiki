@@ -3,7 +3,7 @@
 ## 01.04.2015
 
 Vectorization
-* ça avance...
+* ça marche. 100% dans Spark (ngrams(2) et les mots)
 
 ## 31.03.2015
 
