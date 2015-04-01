@@ -18,6 +18,7 @@ L'extraction de features
 
 Astuce Spark
 * Pour avoir un RDD unique, on peut faire `rdd.interception(rdd)`
+* UPDATE : plus simple... `rdd.distinct()`
 
 ## 30.03.2015
 
