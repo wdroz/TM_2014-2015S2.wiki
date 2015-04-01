@@ -2,6 +2,9 @@
 
 ## 01.04.2015
 
+Gestions des news (minage)
+* Je vais devoir faire la même chose que pour les features. Effectuer tout le travail du côté Spark
+
 Vectorization
 * ça marche. 100% dans Spark (ngrams(2) et les mots)
 
