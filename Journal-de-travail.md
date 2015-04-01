@@ -2,6 +2,9 @@
 
 ## 01.04.2015
 
+Corpus
+* Upload du Corpus des news Reuters dans l'HDFS
+
 Gestions des news (minage)
 * Je vais devoir faire la même chose que pour les features. Effectuer tout le travail du côté Spark
 
