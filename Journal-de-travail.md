@@ -7,6 +7,7 @@ Expérimentation
 * C'est TextBlob qui n'arrive pas à charger ces Corpus.
     * Du coup, j'ai retirer TextBlob
 * C'est bizarre qu'il y a pleins de tâches qui "Fail".
+* Je vais faire en local en attendant...
 
 Corpus
 * Upload du Corpus des news Reuters dans l'HDFS
