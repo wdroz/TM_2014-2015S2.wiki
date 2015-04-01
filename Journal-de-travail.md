@@ -5,6 +5,7 @@
 Expérimentation
 * J'essaie de déployer ma nouvelle solution sur le cluster. Pour l'instant, ça ne marche pas
 * C'est TextBlob qui n'arrive pas à charger ces Corpus.
+    * Du coup, j'ai retirer TextBlob
 
 Corpus
 * Upload du Corpus des news Reuters dans l'HDFS
