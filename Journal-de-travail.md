@@ -2,11 +2,15 @@
 
 ## 01.04.2015
 
+Experimentation
+* J'essaie de déployer ma nouvelle solution sur le cluster
+
 Corpus
 * Upload du Corpus des news Reuters dans l'HDFS
 
 Gestions des news (minage)
 * Je vais devoir faire la même chose que pour les features. Effectuer tout le travail du côté Spark
+* Je commence par le Corpus Reuters
 
 Vectorization
 * ça marche. 100% dans Spark (ngrams(2) et les mots)
