@@ -2,8 +2,8 @@
 
 ## 01.04.2015
 
-Experimentation
-* J'essaie de déployer ma nouvelle solution sur le cluster
+Expérimentation
+* J'essaie de déployer ma nouvelle solution sur le cluster. Pour l'instant, ça ne marche pas
 
 Corpus
 * Upload du Corpus des news Reuters dans l'HDFS
