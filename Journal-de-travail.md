@@ -8,6 +8,8 @@ Rapport
 Log
 * Je vais regarder comment maitriser les logs dans Spark. Pour le moment, ça inonde de message...
 * Apparemment, on peut le faire en éditant un fichier de config : http://stackoverflow.com/questions/25193488/how-to-turn-off-info-logging-in-pyspark
+* J'ai indiquer d'afficher les logs dans la console uniquement s'ils >= aux niveaux WARN (Warning).
+    * C'est beaucoup plus agréable comme ça !
 
 Expérimentation
 * Je test avec le symbole NASDAQ:NVDA pour avoir moins de résultat que pour Google (~780 news pour NVIDIA et 10x plus pour Google)
