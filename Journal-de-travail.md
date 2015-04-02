@@ -1,5 +1,10 @@
 # Journal de travail
 
+## 02.04.2015
+
+Expérimentation
+* Je test avec le symbole NASDAQ:NVDA pour avoir moins de résultat que pour Google
+
 ## 01.04.2015
 
 Expérimentation
