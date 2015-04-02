@@ -24,6 +24,7 @@ Expérimentation
 * Environ 2h pour le job en local
 * Sur le cluster, plantage `java.lang.OutOfMemoryError: Java heap space`
     * J'ai retirer une directive `.cache()` on va voir comment ça évolue
+    * Cela plante toujours à la seconde itération. La même erreur.
 
 ## 01.04.2015
 
