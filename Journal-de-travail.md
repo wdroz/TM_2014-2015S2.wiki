@@ -12,7 +12,7 @@ Log
 Expérimentation
 * Je test avec le symbole NASDAQ:NVDA pour avoir moins de résultat que pour Google (~780 news pour NVIDIA et 10x plus pour Google)
 * C'est long...
-* environ 2h pour le job
+* environ 2h pour le job en local
 
 ## 01.04.2015
 
