@@ -10,7 +10,7 @@ Log
 * Apparemment, on peut le faire en éditant un fichier de config : http://stackoverflow.com/questions/25193488/how-to-turn-off-info-logging-in-pyspark
 
 Expérimentation
-* Je test avec le symbole NASDAQ:NVDA pour avoir moins de résultat que pour Google
+* Je test avec le symbole NASDAQ:NVDA pour avoir moins de résultat que pour Google (~780 news pour NVIDIA et 10x plus pour Google)
 * C'est long...
 * environ 2h pour le job
 
