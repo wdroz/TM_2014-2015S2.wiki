@@ -2,6 +2,9 @@
 
 ## 02.04.2015
 
+Rapport
+* Début
+
 Log
 * Je vais regarder comment maitriser les logs dans Spark. Pour le moment, ça inonde de message...
 * Apparemment, on peut le faire en éditant un fichier de config : http://stackoverflow.com/questions/25193488/how-to-turn-off-info-logging-in-pyspark
