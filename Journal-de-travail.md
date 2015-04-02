@@ -20,9 +20,9 @@ Log
 Expérimentation
 * Je test avec le symbole NASDAQ:NVDA pour avoir moins de résultat que pour Google (~780 news pour NVIDIA et 10x plus pour Google)
 * C'est long...
-* environ 2h pour le job en local
-* Sur le cluster, plantage
-    `java.lang.OutOfMemoryError: Java heap space`
+* Environ 2h pour le job en local
+* Sur le cluster, plantage `java.lang.OutOfMemoryError: Java heap space`
+    * J'ai retirer une directive `.cache()` on va voir comment ça évolue
 
 ## 01.04.2015
 
