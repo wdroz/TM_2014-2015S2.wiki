@@ -25,6 +25,7 @@ Expérimentation
 * Sur le cluster, plantage `java.lang.OutOfMemoryError: Java heap space`
     * J'ai retirer une directive `.cache()` on va voir comment ça évolue
     * Cela plante toujours à la seconde itération. La même erreur.
+* Taille des vecteurs (ngrams(2) et les mots) : 1852
 
 ## 01.04.2015
 
