@@ -8,6 +8,7 @@ Log
 
 Expérimentation
 * Je test avec le symbole NASDAQ:NVDA pour avoir moins de résultat que pour Google
+* C'est long...
 
 ## 01.04.2015
 
