@@ -2,6 +2,12 @@
 
 ## 02.04.2015
 
+Warning bizarre
+* `WARN BLAS: Failed to load implementation from: com.github.fommil.netlib.NativeSystemBLAS`
+
+Cross-validation
+* Petit problème de split apparemment
+
 Rapport
 * Début
 
@@ -15,6 +21,8 @@ Expérimentation
 * Je test avec le symbole NASDAQ:NVDA pour avoir moins de résultat que pour Google (~780 news pour NVIDIA et 10x plus pour Google)
 * C'est long...
 * environ 2h pour le job en local
+* Sur le cluster, plantage
+    `java.lang.OutOfMemoryError: Java heap space`
 
 ## 01.04.2015
 
