@@ -2,6 +2,9 @@
 
 ## 02.04.2015
 
+Log
+* Je vais regarder comment maitriser les logs dans Spark. Pour le moment, ça inonde de message...
+
 Expérimentation
 * Je test avec le symbole NASDAQ:NVDA pour avoir moins de résultat que pour Google
 
