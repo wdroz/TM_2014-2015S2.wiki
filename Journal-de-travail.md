@@ -10,7 +10,6 @@ Cross-validation
 
 Rapport
 * Début
-
 Log
 * Je vais regarder comment maitriser les logs dans Spark. Pour le moment, ça inonde de message...
 * Apparemment, on peut le faire en éditant un fichier de config : http://stackoverflow.com/questions/25193488/how-to-turn-off-info-logging-in-pyspark
@@ -27,6 +26,7 @@ Expérimentation
     * Cela plante toujours à la seconde itération. La même erreur.
 * Taille des vecteurs (ngrams(2) et les mots) : 1852
     * 1800x800(dataset)x4(float) = 5'760'000 octets. Ce n'est pas ça la raison du problème de heap
+    * Je vais essayer d'utiliser d'autres algorithmes
 
 ## 01.04.2015
 
