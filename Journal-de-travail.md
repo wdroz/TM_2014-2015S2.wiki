@@ -1,5 +1,10 @@
 # Journal de travail
 
+## 06.04.2015
+
+Livre Spark
+* Il existe des moyens de créer des vecteurs comme je fais de manière beaucoup plus facile.
+
 ## 02.04.2015
 
 Warning bizarre
