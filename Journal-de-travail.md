@@ -7,7 +7,9 @@ Avec HashingTF on fait beaucoup d'opérations en moins. C'est astucieux le hasha
 * Moins de 10 minutes sur le cluster (que pour NVIDIA)
     * J'ai eu min : 1.000000, max : 1.000000, mean : 1.000000
     * C'est sûrement une erreur, je vais essayer de voir ça
-    * Toutes les news était négatives, c'est pour ça (j'avais pas encore pris les données des marchés dans cette nouvelle version)
+    * Toutes les news était négatives, c'est pour ça (j'avais pas encore pris les données des marchés dans 
+cette nouvelle version)
+* Le vrai résultat pour Google : min : 0.521516, max : 0.580128, mean : 0.558777
 
 Conception Spark
 * On ne peut pas faire de la POO comme l'ont veut avec Spark. A Cause de la sérialisation. Il n'est pas possible parfois d'utiliser des méthodes d'objet ou des membres. Du coup il faut créer des objets indépendant le temps du map/reduce...
