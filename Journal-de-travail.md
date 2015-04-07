@@ -2,14 +2,14 @@
 
 ## 07.04.2015
 
-Expérimentations (taille des vecteurs : 50000, entête et corps des news)
+Expérimentations (taille des vecteurs : 50000, entête et corps des news, SVMWithSGD)
 * Pour le j+1
     * Words + ngrams(2) + ngrams(3) : min : 0.524151, max : 0.688703, mean : 0.615099
 
-Expérimentations (taille des vecteurs : 10000, entête et corps des news)
+Expérimentations (taille des vecteurs : 10000, entête et corps des news, SVMWithSGD)
 * Pour le j+1
     * Words + ngrams(2) + ngrams(3) : min : 0.479128, max : 0.718129, mean : 0.605220
-Expérimentations (taille des vecteurs : 10000, uniquement l'entête des news)
+Expérimentations (taille des vecteurs : 10000, uniquement l'entête des news, SVMWithSGD)
 * Pour le j+2
     * Words + ngrams(2) : min : 0.530135, max : 0.568577, mean : 0.554391
     * Words + ngrams(2) + ngrams(3) : min : 0.555626, max : 0.582581, mean : 0.570628
