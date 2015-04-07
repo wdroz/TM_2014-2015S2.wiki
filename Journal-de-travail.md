@@ -2,6 +2,8 @@
 
 ## 07.04.2015
 
+Réécriture dans utiliser Textblob
+
 Plus tard, je vais sûrement remplacer les expressions régulières pour parser Google finance par Beautiful Soup : http://www.crummy.com/software/BeautifulSoup/bs4/doc/
 
 ## 06.04.2015
