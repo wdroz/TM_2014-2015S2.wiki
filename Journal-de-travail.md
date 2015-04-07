@@ -1,7 +1,9 @@
 # Journal de travail
 
 ## 07.04.2015
-
+Expérimentations (taille des vecteurs : 10000, entête et corps des news)
+* Pour le j+1
+    * Words + ngrams(2) + ngrams(3) : min : 0.479128, max : 0.718129, mean : 0.605220
 Expérimentations (taille des vecteurs : 10000, uniquement l'entête des news)
 * Pour le j+2
     * Words + ngrams(2) : min : 0.530135, max : 0.568577, mean : 0.554391
