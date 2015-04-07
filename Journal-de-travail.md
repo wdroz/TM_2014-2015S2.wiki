@@ -2,6 +2,9 @@
 
 ## 07.04.2015
 
+TODO
+* Ce serait bien une évaluation de tous les algo et paramètres
+
 Taille d'une feature (news head et body) Words + ngrams(2) et ngrams(3) : ~1642
 
 Expérimentations (taille des vecteurs : 50000, entête et corps des news, LinearBinaryClassificationModel)
