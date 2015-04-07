@@ -2,7 +2,7 @@
 
 ## 07.04.2015
 
-Expérimentations
+Expérimentations (taille des vecteurs : 10000, uniquement l'entête des news)
 * Pour le j+2
     * Words + ngrams(2) : min : 0.530135, max : 0.568577, mean : 0.554391
     * Words + ngrams(2) + ngrams(3) : min : 0.555626, max : 0.582581, mean : 0.570628
