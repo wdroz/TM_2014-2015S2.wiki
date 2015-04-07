@@ -2,6 +2,9 @@
 
 ## 07.04.2015
 
+Conception Spark
+* On ne peut pas faire de la POO comme l'ont veut avec Spark. A Cause de la sérialisation. Il n'est pas possible parfois d'utiliser des méthodes d'objet ou des membres. Du coup il faut créer des objets indépendant le temps du map/reduce...
+
 Réécriture dans utiliser Textblob
 
 Plus tard, je vais sûrement remplacer les expressions régulières pour parser Google finance par Beautiful Soup : http://www.crummy.com/software/BeautifulSoup/bs4/doc/
