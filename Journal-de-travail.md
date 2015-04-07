@@ -11,6 +11,7 @@ Taille d'une feature (news head et body) Words + ngrams(2) et ngrams(3) : ~1642
 Expérimentations (taille des vecteurs : 200000, entête et corps des news, LogisticRegressionWithLBFGS)
 * Pour le j+1
     * Words + ngrams(2) + ngrams(3) : min : 0.886378, max : 0.904853, mean : 0.895345
+    * Words + ngrams(2) + ngrams(3) : min : 0.882798, max : 0.907783, mean : 0.894296
 * Cette configuration est pas trop mal.
 
 Expérimentations (taille des vecteurs : 1000000, entête et corps des news, LogisticRegressionWithSGD)
