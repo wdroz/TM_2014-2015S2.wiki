@@ -4,6 +4,7 @@
 
 Expérimentations
 * Words + ngrams(2) : min : 0.530135, max : 0.568577, mean : 0.554391
+* Words + ngrams(2) + ngrams(3) : min : 0.555626, max : 0.582581, mean : 0.570628
 
 Avec HashingTF on fait beaucoup d'opérations en moins. C'est astucieux le hashage pour créer le vecteur. J'aurais dû y penser!
 * Le job prend nettement moins de temps désormais
