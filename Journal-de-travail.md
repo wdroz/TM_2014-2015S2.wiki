@@ -2,6 +2,9 @@
 
 ## 07.04.2015
 
+Expérimentations
+* Words + ngrams(2) : min : 0.530135, max : 0.568577, mean : 0.554391
+
 Avec HashingTF on fait beaucoup d'opérations en moins. C'est astucieux le hashage pour créer le vecteur. J'aurais dû y penser!
 * Le job prend nettement moins de temps désormais
 * Moins de 10 minutes sur le cluster (que pour NVIDIA)
