@@ -8,16 +8,21 @@ TODO
 
 Taille d'une feature (news head et body) Words + ngrams(2) et ngrams(3) : ~1642
 
-Expérimentations (taille des vecteurs : 1000000, entête et corps des news, LinearBinaryClassificationModel)
+Expérimentations (taille des vecteurs : 200000, entête et corps des news, LogisticRegressionWithLBFGS)
+* Pour le j+1
+    * Words + ngrams(2) + ngrams(3) : min : 0.886378, max : 0.904853, mean : 0.895345
+* Cette configuration est pas trop mal.
+
+Expérimentations (taille des vecteurs : 1000000, entête et corps des news, LogisticRegressionWithSGD)
 * (c'est beaucoup plus lent avec 1'000'000 qu'avec 10'000
 * Pour le j+1
     * Words + ngrams(2) + ngrams(3) : min : 0.589542, max : 0.713372, mean : 0.645056
 
-Expérimentations (taille des vecteurs : 150000, entête et corps des news, LinearBinaryClassificationModel)
+Expérimentations (taille des vecteurs : 150000, entête et corps des news, LogisticRegressionWithSGD)
 * Pour le j+1
     * Words + ngrams(2) + ngrams(3) : min : 0.554931, max : 0.692505, mean : 0.626932
 
-Expérimentations (taille des vecteurs : 50000, entête et corps des news, LinearBinaryClassificationModel)
+Expérimentations (taille des vecteurs : 50000, entête et corps des news, LogisticRegressionWithSGD)
 * Pour le j+1
     * Words + ngrams(2) + ngrams(3) : min : 0.549903, max : 0.661645, mean : 0.587852
 
