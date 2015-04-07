@@ -6,7 +6,7 @@ Avec HashingTF on fait beaucoup d'opérations en moins. C'est astucieux le hasha
 * Le job prend nettement moins de temps désormais
 * Moins de 10 minutes sur le cluster (que pour NVIDIA)
     * J'ai eu min : 1.000000, max : 1.000000, mean : 1.000000
-    * C'est sûrement une erreur, je vais essayer de voir ça 
+    * C'est sûrement une erreur, je vais essayer de voir ça
 
 Conception Spark
 * On ne peut pas faire de la POO comme l'ont veut avec Spark. A Cause de la sérialisation. Il n'est pas possible parfois d'utiliser des méthodes d'objet ou des membres. Du coup il faut créer des objets indépendant le temps du map/reduce...
