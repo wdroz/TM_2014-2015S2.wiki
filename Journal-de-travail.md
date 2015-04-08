@@ -5,6 +5,7 @@
 Expérimentations
 * En cherchant sur NVIDIA : min : 0.792453, max : 0.850932, mean : 0.822806
     *  Words + ngrams(2) et ngrams(3), taille des vecteurs : 20000
+* En utilisant beaucoup plus de symbole pour avoir ~20000 News, ça donne environ 84% de précision (pas terminé la cross-validation car c'est lent... . Par contre j'ai remis les vecteurs à 200000
 
 ## 07.04.2015
 
