@@ -1,5 +1,11 @@
 # Journal de travail
 
+## 08.04.2015
+
+Expérimentations
+* En cherchant sur NVIDIA : min : 0.792453, max : 0.850932, mean : 0.822806
+    *  Words + ngrams(2) et ngrams(3), taille des vecteurs : 20000
+
 ## 07.04.2015
 
 TODO
