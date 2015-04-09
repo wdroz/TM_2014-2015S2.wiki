@@ -3,7 +3,8 @@
 ## 09.04.2015
 
 J'ai créer un système de vote qui permet d'avoir plusieurs classifier en un
-* Je n'ai pas trouvé de configuration qui améliore le tout, peut-être qu'avec 4 classes ça pourrait être mieux
+* Le nouveau classifier est un conteneur de classifier. Chaque classifier doit être ajouté avec son poids ainsi que ces paramètres d'entrainement.
+* Durant la prédiction, chaque classifier vote avec son poids. La prédiction la plus "lourde" l'emporte.
 
 Analyse
 * Il serait intéressant de faire 4 classes:
