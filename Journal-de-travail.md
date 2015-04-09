@@ -19,6 +19,8 @@ Expérimentations
 * J'ai eu des exceptions avec des tailles de vecteurs de 500'000
 * J'essaie avec des tailles de 300'000
     * Toujours 84%, je vais tenter des réduire ces dimensions
+* Avec 50'000
+    * 84%
 
 ## 08.04.2015
 
