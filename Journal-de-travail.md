@@ -1,5 +1,11 @@
 # Journal de travail
 
+## 09.04.2015
+
+Expérimentations
+* J'ai eu des exceptions avec des tailles de vecteurs de 500'000
+* J'essaie avec des tailles de 300'000
+
 ## 08.04.2015
 
 Expérimentations
