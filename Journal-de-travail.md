@@ -2,6 +2,8 @@
 
 ## 09.04.2015
 
+J'ai créer un système de vote qui permet d'avoir plusieurs classifier en un
+
 Analyse
 * Il serait intéressant de faire 4 classes:
     * Très positif
