@@ -2,6 +2,9 @@
 
 ## 09.04.2015
 
+Le meilleur modèle actuellement utilise Limited-memory BFGS.
+* http://en.wikipedia.org/wiki/Limited-memory_BFGS
+
 Expérimentations
 * J'ai eu des exceptions avec des tailles de vecteurs de 500'000
 * J'essaie avec des tailles de 300'000
