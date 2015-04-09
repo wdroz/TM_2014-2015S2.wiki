@@ -2,6 +2,9 @@
 
 ## 09.04.2015
 
+Livre intéressant "Machine Learning with Spark"
+* Il y a un chapitre sur le "text processing"
+
 Le meilleur modèle actuellement utilise Limited-memory BFGS.
 * http://en.wikipedia.org/wiki/Limited-memory_BFGS
 
