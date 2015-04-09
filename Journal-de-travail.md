@@ -2,6 +2,13 @@
 
 ## 09.04.2015
 
+Analyse
+* Il serait intéressant de faire 4 classes:
+    * Très positif
+    * Positif
+    * Négatif
+    * Très négatif
+
 Livre intéressant "Machine Learning with Spark"
 * Il y a un chapitre sur le "text processing"
 
