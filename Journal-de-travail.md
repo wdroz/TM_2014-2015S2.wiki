@@ -3,6 +3,7 @@
 ## 09.04.2015
 
 J'ai créer un système de vote qui permet d'avoir plusieurs classifier en un
+* Je n'ai pas trouvé de configuration qui améliore le tout, peut-être qu'avec 4 classes ça pourrait être mieux
 
 Analyse
 * Il serait intéressant de faire 4 classes:
