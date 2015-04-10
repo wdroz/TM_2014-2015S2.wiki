@@ -1,5 +1,15 @@
 # Journal de travail
 
+## 10.04.2015
+
+Expérimentations
+* En sélectionnant NVIDIA uniquement. (Taille des vecteurs : 50'000) : 
+    * Mon classifier personnalisé : 
+        * PrecMin : 0.796053 
+        * PrecMax : 0.972973
+	* PrecMean : 0.918500
+    * Le dataset pour NVIDIA n'est pas terrible car il contient uniquement 20% de "positif"
+
 ## 09.04.2015
 
 J'ai créer un système de vote qui permet d'avoir plusieurs classifier en un
