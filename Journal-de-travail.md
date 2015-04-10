@@ -20,8 +20,9 @@ Les résultats sont assez similaire
 	min	: 0.554481
 	mean	: 0.648658
 best is My Classifier, mean prec : 0.977504
-
 ```
+
+La prochaine étape va être de créer 4 classes
 
 Expérimentations
 * En sélectionnant GOOGLE uniquement. (Taille des vecteurs : 50'000) : 
