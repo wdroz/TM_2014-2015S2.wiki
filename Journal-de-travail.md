@@ -2,6 +2,8 @@
 
 ## 10.04.2015
 
+J'ai réécrit un cross-validateur pour comparer les algorithmes. Ainsi on compare vraiment sur les mêmes "Splits" et on ne cross-valide qu'une seule fois.
+
 Expérimentations
 * En sélectionnant GOOGLE uniquement. (Taille des vecteurs : 50'000) : 
     * Mon classifier personnalisé : 
