@@ -10,15 +10,15 @@ Les résultats sont assez similaire
 *** Classifier My Classifier ***
 	max	: 1.000000
 	min	: 0.895298
-        mean	: 0.977504
+	mean	: 0.977504
 *** Classifier LogisticRegressionWithLBFGS ***
 	max	: 0.895298
 	min	: 0.884591
-        mean	: 0.890606
+	mean	: 0.890606
 *** Classifier SVMWithSGD ***
 	max	: 0.755769
 	min	: 0.554481
-        mean	: 0.648658
+	mean	: 0.648658
 best is My Classifier, mean prec : 0.977504
 
 ```
