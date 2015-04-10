@@ -12,6 +12,11 @@ Expérimentations
         * PrecMin : 0.783217
         * PrecMax : 0.872611
         * PrecMean : **0.820621**
+    * SVMWithSGD
+        * PrecMin : 0.770833
+        * PrecMax : 0.869281
+        * PrecMean : 0.818894
+
     * Le dataset pour NVIDIA n'est pas terrible car il contient uniquement 20% de "positif"
 
 ## 09.04.2015
