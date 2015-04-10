@@ -3,6 +3,14 @@
 ## 10.04.2015
 
 Expérimentations
+* En sélectionnant GOOGLE uniquement. (Taille des vecteurs : 50'000) : 
+    * Mon classifier personnalisé : 
+        * PrecMin : 0.875703
+        * PrecMax : 1.000000
+        * PrecMean : **0.973344**
+        * Résultat encourageant!
+    * Le dataset pour GOOGLE est mieux réparti : 46% de positif
+    
 * En sélectionnant NVIDIA uniquement. (Taille des vecteurs : 50'000) : 
     * Mon classifier personnalisé : 
         * PrecMin : 0.796053 
@@ -15,7 +23,7 @@ Expérimentations
     * SVMWithSGD
         * PrecMin : 0.770833
         * PrecMax : 0.869281
-        * PrecMean : 0.818894
+        * PrecMean : **0.818894**
 
     * Le dataset pour NVIDIA n'est pas terrible car il contient uniquement 20% de "positif"
 
