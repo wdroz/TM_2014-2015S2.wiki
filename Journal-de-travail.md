@@ -12,7 +12,7 @@ Expérimentations
     * LogisticRegressionWithLBFGS
         * PrecMin : 0.875244
         * PrecMax : 0.896552
-        * PrecMean : 0.887742
+        * PrecMean : **0.887742**
 
     * Le dataset pour GOOGLE est mieux réparti : 46% de positif
     
