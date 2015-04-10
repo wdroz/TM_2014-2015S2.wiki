@@ -8,6 +8,11 @@ Expérimentations
         * PrecMin : 0.796053 
         * PrecMax : 0.972973
         * PrecMean : 0.918500
+    * LogisticRegressionWithLBFGS
+        * PrecMin : 0.783217
+	* PrecMax : 0.872611
+	* PrecMean : 0.820621
+
     * Le dataset pour NVIDIA n'est pas terrible car il contient uniquement 20% de "positif"
 
 ## 09.04.2015
