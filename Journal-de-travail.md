@@ -4,6 +4,25 @@
 
 J'ai réécrit un cross-validateur pour comparer les algorithmes. Ainsi on compare vraiment sur les mêmes "Splits" et on ne cross-valide qu'une seule fois.
 
+Les résultats sont assez similaire
+```
++++=== Final Result ===+++
+*** Classifier My Classifier ***
+	max	: 1.000000
+	min	: 0.895298
+        mean	: 0.977504
+*** Classifier LogisticRegressionWithLBFGS ***
+	max	: 0.895298
+	min	: 0.884591
+        mean	: 0.890606
+*** Classifier SVMWithSGD ***
+	max	: 0.755769
+	min	: 0.554481
+        mean	: 0.648658
+best is My Classifier, mean prec : 0.977504
+
+```
+
 Expérimentations
 * En sélectionnant GOOGLE uniquement. (Taille des vecteurs : 50'000) : 
     * Mon classifier personnalisé : 
