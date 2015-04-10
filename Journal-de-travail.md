@@ -8,7 +8,7 @@ Expérimentations
         * PrecMin : 0.875703
         * PrecMax : 1.000000
         * PrecMean : **0.973344**
-        * Résultat encourageant!
+        * _Résultat encourageant!_
     * LogisticRegressionWithLBFGS
         * PrecMin : 0.875244
         * PrecMax : 0.896552
@@ -16,7 +16,7 @@ Expérimentations
     * SVMWithSGD
         * PrecMin : 0.543195
         * PrecMax : 0.756516
-        * PrecMean : 0.633966
+        * PrecMean : **0.633966**
     * Le dataset pour GOOGLE est mieux réparti : 46% de positif
     
 * En sélectionnant NVIDIA uniquement. (Taille des vecteurs : 50'000) : 
