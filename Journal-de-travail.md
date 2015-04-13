@@ -5,7 +5,7 @@
 Multi-classes
 * J’essaie d'implémenter une solution avec plusieurs classes. Le problème est que j'utilisais des classificateurs binaire avant. 
 * On n'a que 2 algorithmes proposé pour du multi-classes : decision trees, naive Bayes
-* Résultats: 
+* Résultats pour 4 classes avec +/- 0.3 pour délimiter: 
 ```
 Pour le dataset (GOOGLE) avec : 
 nbTot 7837
