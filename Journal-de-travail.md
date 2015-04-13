@@ -1,5 +1,10 @@
 # Journal de travail
 
+## 13.04.2015
+
+Multi-classes
+* J’essaie d'implémenter une solution avec plusieurs classes. Le problème est que j'utilisais des classificateurs binaire avant. 
+
 ## 10.04.2015
 
 J'ai réécrit un cross-validateur pour comparer les algorithmes. Ainsi on compare vraiment sur les mêmes "Splits" et on ne cross-valide qu'une seule fois.
