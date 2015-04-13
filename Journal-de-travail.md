@@ -4,6 +4,7 @@
 
 Multi-classes
 * J’essaie d'implémenter une solution avec plusieurs classes. Le problème est que j'utilisais des classificateurs binaire avant. 
+* On n'a que 2 algorithmes proposé pour du multi-classes : decision trees, naive Bayes
 
 ## 10.04.2015
 
