@@ -2,6 +2,9 @@
 
 ## 13.04.2015
 
+TODO
+* ça va demander du boulot, mais ce serai bien de respecter les normes PEP8 pour python.
+
 Version de Spark
 * Je vais quand même essayer la dernière version pour voir
 
