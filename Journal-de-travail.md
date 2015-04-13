@@ -9,8 +9,8 @@ Multi-classes
 * J’essaie d'implémenter une solution avec plusieurs classes. Le problème est que j'utilisais des classificateurs binaire avant. 
 * On n'a que 2 algorithmes proposé pour du multi-classes : decision trees, naive Bayes
 * Résultats pour 4 classes avec +/- 0.3 pour délimiter: 
-```
 Pour le dataset (GOOGLE) avec : 
+```
 nbTot 7837
 	nbVeryPos 989
 	nbPos 2288
@@ -20,6 +20,29 @@ nbTot 7837
 	max	: 0.697027
 	min	: 0.634209
 	mean	: 0.670406
+```
+Pour le dataset avec pleins de symboles : 
+```
+nbTot 19511 
+	nbVeryPos 1357
+	nbPos 7183
+	nbNeg 8959
+	nbVeryNeg 2012
+
+*** Classifier NaiveBayes ***
+	max	: 0.567712
+	min	: 0.553056
+	mean	: 0.562241
+
+Par contre, j'ai des exceptions étranges
+Traceback (most recent call last):
+  File "/home/droz/spark-1.2.1-bin-hadoop2.4/python/pyspark/daemon.py", line 162, in manager
+    code = worker(sock)
+  File "/home/droz/spark-1.2.1-bin-hadoop2.4/python/pyspark/daemon.py", line 64, in worker
+    outfile.flush()
+IOError: [Errno 32] Broken pipe
+evaluatorRdd size : 3779  
+
 ```
 
 ## 10.04.2015
