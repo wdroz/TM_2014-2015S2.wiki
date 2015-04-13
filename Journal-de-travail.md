@@ -20,7 +20,7 @@ Classification binaire avec pleins de symboles
 	max	: 0.617189
 	min	: 0.580435
 	mean	: 0.591533
-best is My Classifier, mean prec : **0.933789**
+best is My Classifier, mean prec : 0.933789
 
 ```
 
