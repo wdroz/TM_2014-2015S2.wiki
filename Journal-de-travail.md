@@ -5,18 +5,18 @@
 Multi-classes
 * J’essaie d'implémenter une solution avec plusieurs classes. Le problème est que j'utilisais des classificateurs binaire avant. 
 * On n'a que 2 algorithmes proposé pour du multi-classes : decision trees, naive Bayes
-* Résultats : 
+* Résultats: 
 ```
 Pour le dataset (GOOGLE) avec : 
-	nbTot 7837
+nbTot 7837
 	nbVeryPos 989
 	nbPos 2288
-	nbNeg 4560
-	nbVeryNeg 0
+	nbNeg 3547
+	nbVeryNeg 1013
 *** Classifier NaiveBayes ***
-	max	: 0.807449
-	min	: 0.745432
-	mean	: 0.770911
+	max	: 0.697027
+	min	: 0.634209
+	mean	: 0.670406
 ```
 
 ## 10.04.2015
