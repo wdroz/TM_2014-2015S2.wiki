@@ -9,6 +9,12 @@ Version de Spark
 * Je vais quand même essayer la dernière version pour voir
 
 Création d'un wrapper pour les arbres de décision
+* Le wrapper fonctionne, mais Spark n'a pas envie... Il me met : 
+```
+"It appears that you are attempting to reference SparkContext from a broadcast "
+Exception: It appears that you are attempting to reference SparkContext from a broadcast variable, action, or transforamtion. SparkContext can only be used on the driver, not in code that it run on workers. For more information, see SPARK-5063
+```
+Alors que pour les autres, pas de problèmes
 
 Classification binaire avec pleins de symboles
 ```
