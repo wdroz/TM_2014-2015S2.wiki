@@ -23,6 +23,7 @@ Classification binaire avec pleins de symboles
 best is My Classifier, mean prec : 0.933789
 
 ```
+Même avec pleins de symboles, j'arrive à faire 10% de mieux avec un classifier personnalisé.
 
 Multi-classes
 * J’essaie d'implémenter une solution avec plusieurs classes. Le problème est que j'utilisais des classificateurs binaire avant. 
