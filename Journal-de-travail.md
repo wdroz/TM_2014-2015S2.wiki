@@ -7,6 +7,12 @@ Multi-classes
 * On n'a que 2 algorithmes proposé pour du multi-classes : decision trees, naive Bayes
 * Résultats : 
 ```
+Pour le dataset (GOOGLE) avec : 
+	nbTot 7837
+	nbVeryPos 989
+	nbPos 2288
+	nbNeg 4560
+	nbVeryNeg 0
 *** Classifier NaiveBayes ***
 	max	: 0.807449
 	min	: 0.745432
