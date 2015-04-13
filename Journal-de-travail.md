@@ -5,6 +5,8 @@
 Version de Spark
 * Je vais quand même essayer la dernière version pour voir
 
+Création d'un wrapper pour les arbres de décision
+
 Classification binaire avec pleins de symboles
 ```
 +++=== Final Result ===+++
