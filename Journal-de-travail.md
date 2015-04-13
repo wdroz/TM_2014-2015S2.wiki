@@ -5,6 +5,25 @@
 Version de Spark
 * Je vais quand même essayer la dernière version pour voir
 
+Classification binaire avec pleins de symboles
+```
++++=== Final Result ===+++
+*** Classifier My Classifier ***
+	max	: 0.960214
+	min	: 0.842160
+	mean	: 0.933789
+*** Classifier LogisticRegressionWithLBFGS ***
+	max	: 0.848253
+	min	: 0.828189
+	mean	: 0.839539
+*** Classifier SVMWithSGD ***
+	max	: 0.617189
+	min	: 0.580435
+	mean	: 0.591533
+best is My Classifier, mean prec : **0.933789**
+
+```
+
 Multi-classes
 * J’essaie d'implémenter une solution avec plusieurs classes. Le problème est que j'utilisais des classificateurs binaire avant. 
 * On n'a que 2 algorithmes proposé pour du multi-classes : decision trees, naive Bayes
