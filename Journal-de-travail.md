@@ -2,6 +2,9 @@
 
 ## 13.04.2015
 
+Version de Spark
+* Je vais quand même essayer la dernière version pour voir
+
 Multi-classes
 * J’essaie d'implémenter une solution avec plusieurs classes. Le problème est que j'utilisais des classificateurs binaire avant. 
 * On n'a que 2 algorithmes proposé pour du multi-classes : decision trees, naive Bayes
