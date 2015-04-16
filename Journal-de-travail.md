@@ -4,6 +4,7 @@
 
 Extraction des News
 * Optimisation de la méthode de lecture des News
+* Par contre, je n'ai plus le même nombre de news...
 
 Classification multi-classes
 * Sur les 4 classes, les classes 0 et 3 (les extrêmes) ne sont pas assez représenté.
