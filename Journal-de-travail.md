@@ -1,5 +1,19 @@
 # Journal de travail
 
+## 16.04.2015
+
+Classification multi-classes
+* Sur les 4 classes, les classes 0 et 3 (les extrêmes) ne sont pas assez représenté.
+
+Idées pour faire une classification binaire avec le multiclasses
+* Éliminer les features qui ne sont pas un extrême et entrainer avec les extrêmes uniquement. Comme ça on garde un classification binaire
+
+## 15.04.2015
+Absence - Protection civile
+
+## 14.04.2015
+Absence - Protection civile
+
 ## 13.04.2015
 
 TODO
