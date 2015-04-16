@@ -2,6 +2,8 @@
 
 ## 16.04.2015
 
+Implémentation d'un one vs one pour les classificateurs binaires
+
 Problème des tailles de vecteurs
 * Une news, c'est environ un vecteur de 1000. Si on considère que 10% sont uniques par rapport aux autres, cela donne 200 éléments uniques par news.
 * Il y a environ 20'000 news dans ma sélection de symboles.
