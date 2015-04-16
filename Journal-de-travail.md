@@ -2,6 +2,9 @@
 
 ## 16.04.2015
 
+Extraction des News
+* Optimisation de la méthode de lecture des News
+
 Classification multi-classes
 * Sur les 4 classes, les classes 0 et 3 (les extrêmes) ne sont pas assez représenté.
 
