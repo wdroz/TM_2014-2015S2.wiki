@@ -2,6 +2,12 @@
 
 ## 16.04.2015
 
+Problème des tailles de vecteurs
+* Une news, c'est environ un vecteur de 1000. Si on considère que 10% sont uniques par rapport aux autres, cela donne 200 éléments uniques par news.
+* Il y a environ 20'000 news dans ma sélection de symboles.
+* 20'000 x 200 = 4'000'000
+* Si on voudrait éviter les collisions dans la fonction de hashage, on devrait mettre des tailles d'au moins 4 millions. Malheureusement, cela n'est pas possible.
+
 Expérimentations 4 classes
 * Taille des vecteurs de 200'000
 ```
