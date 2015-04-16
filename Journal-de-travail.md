@@ -3,7 +3,7 @@
 ## 16.04.2015
 
 Implémentation d'un one vs one pour les classificateurs binaires
-* ça ralenti considérablement le processus car il dois faire K (K − 1) / 2 models
+* ça ralenti considérablement le processus car il dois faire K (K − 1) / 2 models (K = nombre de classes)
 
 Problème des tailles de vecteurs
 * Une news, c'est environ un vecteur de 1000. Si on considère que 10% sont uniques par rapport aux autres, cela donne 200 éléments uniques par news.
