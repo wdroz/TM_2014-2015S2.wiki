@@ -2,6 +2,23 @@
 
 ## 16.04.2015
 
+Expérimentations 4 classes
+* Taille des vecteurs de 200'000
+```
+*** Classifier NaiveBayes ***
+	max	: 0.707411
+	min	: 0.691967
+	mean	: 0.701364
+```
+* Taille des vecteurs de 250'000
+```
+*** Classifier NaiveBayes ***
+	max	: 0.722237
+	min	: 0.700129
+	mean	: 0.715536
+best is NaiveBayes, mean prec : 0.715536
+```
+
 Extraction des News
 * Optimisation de la méthode de lecture des News
 
