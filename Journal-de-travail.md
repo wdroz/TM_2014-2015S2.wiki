@@ -2,7 +2,55 @@
 
 ## 17.04.2015
 
-Expérimentations sur un minidataset
+Il y a pas mal d’exceptions dans les workers, mais ça marche quand même (C'est interne à Spark)
+
+Expérimentations sur un minidataset un peu plus grand avec taille des vecteurs de 200'000
+```
+nbTot 1488                                                                  
+	nbVeryPos 441
+	nbPos 164
+	nbNeg 425
+	nbVeryNeg 458
+
+EN LOCAL :
++++=== Final Result ===+++
+*** Classifier myClassifierOnevsOne ***
+	max	: 0.837931
+	min	: 0.808581
+	mean	: 0.820139
+*** Classifier NaiveBayes ***
+	max	: 0.788779
+	min	: 0.762069
+	mean	: 0.773971
+best is myClassifierOnevsOne, mean prec : 0.820139
+
+```
+
+Les résultats sont toujours assez proche. Si possible, il faudrait essayer sur le grand dataset.
+
+Expérimentations sur un minidataset avec taille des vecteurs de 200'000
+```
+nbTot 341
+	nbVeryPos 108
+	nbPos 74
+	nbNeg 72
+	nbVeryNeg 87
+
++++=== Final Result ===+++
+*** Classifier myClassifierOnevsOne ***
+	max	: 0.843750
+	min	: 0.755556
+	mean	: 0.791481
+*** Classifier NaiveBayes ***
+	max	: 0.781250
+	min	: 0.655738
+	mean	: 0.711741
+best is myClassifierOnevsOne, mean prec : 0.791481
+
+
+```
+
+Expérimentations sur un minidataset avec taille des vecteurs de 20'000
 ```
 nbTot 341
 	nbVeryPos 108
