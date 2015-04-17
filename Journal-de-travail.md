@@ -4,6 +4,20 @@
 
 Classification One vs One
 * Je ne sais pas si c'est mon algorithme, mais les résultats ne sont pas à la hauteur (25% de précision...)
+```
+=== Result of iteration ===
+*** Classifier myClassifierOnevsOne ***
+	max	: 0.223147
+	min	: 0.223147
+	mean	: 0.223147
+*** Classifier NaiveBayes ***
+	max	: 0.754371
+	min	: 0.754371
+	mean	: 0.754371
+best is NaiveBayes, mean prec : 0.754371
+```
+
+Les résultats indiquent plutôt une erreur d’algorithme, car c'est en dessous d'aléatoire...
 
 Réunion hebdomadaire avec le professeur Ghorbel
 * Pour SVM -> normaliser les TF
