@@ -3,6 +3,7 @@
 ## 17.04.2015
 
 Réunion hebdomadaire avec le professeur Ghorbel
+* Pour SVM -> normaliser les TF
 
 ## 16.04.2015
 
