@@ -19,6 +19,19 @@ best is NaiveBayes, mean prec : 0.754371
 
 Les résultats indiquent plutôt une erreur d’algorithme, car c'est en dessous d'aléatoire...
 
+J'ai trouvé le problème. Si on fait des lambda dans un boucle avec une variable 'indice' ce ne sera pas la valeur qui sera donné mais une référence vu que c'est "Lazy"... j'ai donc du changer ça
+```python
+for i in range(self.numClasses):
+    datasetOnlyX.append(dataset.filter(lambda x: x.label == i))
+```
+en ça
+```python
+for i in range(self.numClasses):
+    specRdd = dataset.filter(lambda x: x.label == i)
+    specRdd.cache()
+    datasetOnlyX.append(specRdd)
+```
+
 Réunion hebdomadaire avec le professeur Ghorbel
 * Pour SVM -> normaliser les TF
 
