@@ -1,5 +1,9 @@
 # Journal de travail
 
+## 17.04.2015
+
+Réunion hebdomadaire avec le professeur Ghorbel
+
 ## 16.04.2015
 
 Implémentation d'un one vs one pour les classificateurs binaires
