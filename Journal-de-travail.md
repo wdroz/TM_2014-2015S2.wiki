@@ -2,6 +2,26 @@
 
 ## 17.04.2015
 
+Expérimentations sur un minidataset
+```
+nbTot 341
+	nbVeryPos 108
+	nbPos 74
+	nbNeg 72
+	nbVeryNeg 87
+
++++=== Final Result ===+++
+*** Classifier myClassifierOnevsOne ***
+	max	: 0.821918
+	min	: 0.727273
+	mean	: 0.768326
+*** Classifier NaiveBayes ***
+	max	: 0.753425
+	min	: 0.682540
+	mean	: 0.723026
+best is myClassifierOnevsOne, mean prec : 0.768326
+```
+
 Bugs majeurs dans la classification
 * le second entrainement écrase le précédent car c'est la même instance, je vais essayer la copie profonde.
 * C'est réparé \o/
