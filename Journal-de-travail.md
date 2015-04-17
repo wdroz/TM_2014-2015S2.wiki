@@ -32,6 +32,7 @@ for i in range(self.numClasses):
 ```
 
 ça prend beaucoup de temps pour tester le One vs One! On est obligé de sortir des salles réservé avant 17h00 et l'itération a presque terminé
+* Finalement elle n'a pas eu le temps de terminé
 
 Réunion hebdomadaire avec le professeur Ghorbel
 * Pour SVM -> normaliser les TF
