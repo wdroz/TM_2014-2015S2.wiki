@@ -4,6 +4,7 @@
 
 Bugs majeurs dans la classification
 * le second entrainement écrase le précédent car c'est la même instance, je vais essayer la copie profonde.
+* C'est réparé \o/
 
 Classification One vs One
 * Je ne sais pas si c'est mon algorithme, mais les résultats ne sont pas à la hauteur (25% de précision...)
