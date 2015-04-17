@@ -2,6 +2,9 @@
 
 ## 17.04.2015
 
+Classification One vs One
+* Je ne sais pas si c'est mon algorithme, mais les résultats ne sont pas à la hauteur (25% de précision...)
+
 Réunion hebdomadaire avec le professeur Ghorbel
 * Pour SVM -> normaliser les TF
 
