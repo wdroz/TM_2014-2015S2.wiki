@@ -5,6 +5,7 @@
 Expérimentations
 * NaiveBayes vs OnevsOne vs OnevsMany sur tout un grand dataset de ~20'000 news.
 * Je laisse tourner ça la nuit sur le cluster
+    * Merci `tmux`
 
 J'ai migré en Spark 1.3 aussi sur le cluster
 * Il y a quelques changements qu'il faut que j'analyse quand même dans mllib.
