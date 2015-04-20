@@ -2,6 +2,8 @@
 
 ## 20.04.2015
 
+J'ai migré en Spark 1.3 aussi sur le cluster
+
 La précision pour le multiclasses
 * La précision ne pourra pas être excellente car la séparation des classes est arbitraire. Je décide arbitrairement qu'un delta en dessus de 1.5% est "très bien" et entre 0 et 1.5 est "bien". Alors que les features peuvent être identiques.
 
