@@ -4,6 +4,7 @@
 
 Essais en local avec la version 1.3.0 de Spark
 * Apparemment il y a un bug. Quand on utilise la commande `take(n)` ils ferment le socket et donc ce n'est plus possible de communiquer...
+* Sur le mini-dataset, j'ai l'impression que c'est plus rapide
 
 Essais avec le dataset complet
 * Risque de prendre la journée
