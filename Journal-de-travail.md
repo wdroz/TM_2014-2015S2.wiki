@@ -12,7 +12,19 @@ Essais en local avec la version 1.3.0 de Spark
 * Sur le mini-dataset, j'ai l'impression que c'est plus rapide
 
 Essais avec le dataset complet
-* Risque de prendre la journée
+* Risque de prendre la journée, voici le résultat pour la première itération : 
+```
+=== Result of iteration ===                                                                                                                                                                                  
+*** Classifier myClassifierOnevsOne ***
+	max	: 0.780430
+	min	: 0.780430
+	mean	: 0.780430
+*** Classifier NaiveBayes ***
+	max	: 0.716684
+	min	: 0.716684
+	mean	: 0.716684
+best is myClassifierOnevsOne, mean prec : 0.780430
+```
 
 ## 17.04.2015
 
