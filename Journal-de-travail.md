@@ -4,6 +4,91 @@
 
 J'ai migré en Spark 1.3 aussi sur le cluster
 * Il y a quelques changements qu'il faut que j'analyse quand même dans mllib.
+* Cela ne marche pas, Spark 1.3 n'est pas encore assez stable apparemment
+```
+`15/04/20 15:15:45 WARN TaskSetManager: Lost task 272.0 in stage 139.0 (TID 24531, cluster-06): java.io.FileNotFoundException: /yarn/nm/usercache/wdroz/appcache/application_1426520397172_0133/blockmgr-09c546df-3973-4955-8858-8d0d0b123154/25/shuffle_62_272_0.index (No such file or directory)
+	at java.io.FileOutputStream.open(Native Method)
+	at java.io.FileOutputStream.<init>(FileOutputStream.java:221)
+	at java.io.FileOutputStream.<init>(FileOutputStream.java:171)
+	at org.apache.spark.shuffle.IndexShuffleBlockManager.writeIndexFile(IndexShuffleBlockManager.scala:85)
+	at org.apache.spark.shuffle.sort.SortShuffleWriter.write(SortShuffleWriter.scala:69)
+	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:68)
+	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:41)
+	at org.apache.spark.scheduler.Task.run(Task.scala:64)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:203)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:615)
+	at java.lang.Thread.run(Thread.java:745)
+
+15/04/20 15:15:45 WARN TaskSetManager: Lost task 273.0 in stage 139.0 (TID 24534, cluster-06): java.io.FileNotFoundException: /yarn/nm/usercache/wdroz/appcache/application_1426520397172_0133/blockmgr-09c546df-3973-4955-8858-8d0d0b123154/2a/shuffle_62_273_0.data (No such file or directory)
+	at java.io.FileOutputStream.open(Native Method)
+	at java.io.FileOutputStream.<init>(FileOutputStream.java:221)
+	at org.apache.spark.storage.DiskBlockObjectWriter.open(BlockObjectWriter.scala:130)
+	at org.apache.spark.storage.DiskBlockObjectWriter.write(BlockObjectWriter.scala:201)
+	at org.apache.spark.util.collection.ExternalSorter$$anonfun$writePartitionedFile$5$$anonfun$apply$2.apply(ExternalSorter.scala:754)
+	at org.apache.spark.util.collection.ExternalSorter$$anonfun$writePartitionedFile$5$$anonfun$apply$2.apply(ExternalSorter.scala:753)
+	at scala.collection.Iterator$class.foreach(Iterator.scala:727)
+	at org.apache.spark.util.collection.ExternalSorter$IteratorForPartition.foreach(ExternalSorter.scala:818)
+	at org.apache.spark.util.collection.ExternalSorter$$anonfun$writePartitionedFile$5.apply(ExternalSorter.scala:753)
+	at org.apache.spark.util.collection.ExternalSorter$$anonfun$writePartitionedFile$5.apply(ExternalSorter.scala:749)
+	at scala.collection.Iterator$class.foreach(Iterator.scala:727)
+	at scala.collection.AbstractIterator.foreach(Iterator.scala:1157)
+	at org.apache.spark.util.collection.ExternalSorter.writePartitionedFile(ExternalSorter.scala:749)
+	at org.apache.spark.shuffle.sort.SortShuffleWriter.write(SortShuffleWriter.scala:68)
+	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:68)
+	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:41)
+	at org.apache.spark.scheduler.Task.run(Task.scala:64)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:203)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:615)
+	at java.lang.Thread.run(Thread.java:745)
+
+[Stage 139:=====================================================================================================================================================>                            (295 + 2) / 352]15/04/20 15:15:45 ERROR YarnScheduler: Lost executor 2 on cluster-06: remote Akka client disassociated
+15/04/20 15:15:45 WARN ReliableDeliverySupervisor: Association with remote system [akka.tcp://sparkExecutor@cluster-06:56878] has failed, address is now gated for [5000] ms. Reason is: [Disassociated].
+15/04/20 15:15:45 WARN TaskSetManager: Lost task 273.2 in stage 139.0 (TID 24539, cluster-06): ExecutorLostFailure (executor 2 lost)
+15/04/20 15:15:45 ERROR YarnClientSchedulerBackend: Asked to remove non-existent executor 2
+[Stage 139:========================================================================================================================================================>                      (306 + -145) / 352]15/04/20 15:15:58 ERROR YarnScheduler: Lost executor 1 on cluster-04: remote Akka client disassociated
+15/04/20 15:15:58 WARN ReliableDeliverySupervisor: Association with remote system [akka.tcp://sparkExecutor@cluster-04:50832] has failed, address is now gated for [5000] ms. Reason is: [Disassociated].
+15/04/20 15:15:58 WARN TaskSetManager: Lost task 273.3 in stage 139.0 (TID 24552, cluster-04): ExecutorLostFailure (executor 1 lost)
+15/04/20 15:15:58 ERROR TaskSetManager: Task 273 in stage 139.0 failed 4 times; aborting job
+15/04/20 15:15:58 ERROR YarnClientSchedulerBackend: Asked to remove non-existent executor 1
+Traceback (most recent call last):
+  File "/home/wdroz/UseClassifier.py", line 65, in <module>
+    dataClassifierEvaluator.crossvalidation()
+  File "DataClassifier.py", line 166, in crossvalidation
+  File "DataClassifier.py", line 78, in train
+  File "/home/droz/TM_2014-2015S2/src/DataClassifierV2.py", line 49, in train
+  File "/home/droz/TM_2014-2015S2/src/DataClassifierV2.py", line 159, in train
+  File "/home/wdroz/spark-1.3.0-bin-hadoop2.4/python/pyspark/mllib/classification.py", line 303, in train
+    return _regression_train_wrapper(train, SVMModel, data, initialWeights)
+  File "/home/wdroz/spark-1.3.0-bin-hadoop2.4/python/pyspark/mllib/regression.py", line 137, in _regression_train_wrapper
+    weights, intercept = train_func(data, _convert_to_vector(initial_weights))
+  File "/home/wdroz/spark-1.3.0-bin-hadoop2.4/python/pyspark/mllib/classification.py", line 301, in train
+    bool(intercept))
+  File "/home/wdroz/spark-1.3.0-bin-hadoop2.4/python/pyspark/mllib/common.py", line 120, in callMLlibFunc
+    return callJavaFunc(sc, api, *args)
+  File "/home/wdroz/spark-1.3.0-bin-hadoop2.4/python/pyspark/mllib/common.py", line 113, in callJavaFunc
+    return _java2py(sc, func(*args))
+  File "/home/wdroz/spark-1.3.0-bin-hadoop2.4/python/lib/py4j-0.8.2.1-src.zip/py4j/java_gateway.py", line 538, in __call__
+  File "/home/wdroz/spark-1.3.0-bin-hadoop2.4/python/lib/py4j-0.8.2.1-src.zip/py4j/protocol.py", line 300, in get_return_value
+py4j.protocol.Py4JJavaError: An error occurred while calling o233.trainSVMModelWithSGD.
+: org.apache.spark.SparkException: Job aborted due to stage failure: Task 273 in stage 139.0 failed 4 times, most recent failure: Lost task 273.3 in stage 139.0 (TID 24552, cluster-04): ExecutorLostFailure (executor 1 lost)
+Driver stacktrace:
+	at org.apache.spark.scheduler.DAGScheduler.org$apache$spark$scheduler$DAGScheduler$$failJobAndIndependentStages(DAGScheduler.scala:1203)
+	at org.apache.spark.scheduler.DAGScheduler$$anonfun$abortStage$1.apply(DAGScheduler.scala:1192)
+	at org.apache.spark.scheduler.DAGScheduler$$anonfun$abortStage$1.apply(DAGScheduler.scala:1191)
+	at scala.collection.mutable.ResizableArray$class.foreach(ResizableArray.scala:59)
+	at scala.collection.mutable.ArrayBuffer.foreach(ArrayBuffer.scala:47)
+	at org.apache.spark.scheduler.DAGScheduler.abortStage(DAGScheduler.scala:1191)
+	at org.apache.spark.scheduler.DAGScheduler$$anonfun$handleTaskSetFailed$1.apply(DAGScheduler.scala:693)
+	at org.apache.spark.scheduler.DAGScheduler$$anonfun$handleTaskSetFailed$1.apply(DAGScheduler.scala:693)
+	at scala.Option.foreach(Option.scala:236)
+	at org.apache.spark.scheduler.DAGScheduler.handleTaskSetFailed(DAGScheduler.scala:693)
+	at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.onReceive(DAGScheduler.scala:1393)
+	at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.onReceive(DAGScheduler.scala:1354)
+	at org.apache.spark.util.EventLoop$$anon$1.run(EventLoop.scala:48)
+
+```
 
 La précision pour le multiclasses
 * La précision ne pourra pas être excellente car la séparation des classes est arbitraire. Je décide arbitrairement qu'un delta en dessus de 1.5% est "très bien" et entre 0 et 1.5 est "bien". Alors que les features peuvent être identiques.
