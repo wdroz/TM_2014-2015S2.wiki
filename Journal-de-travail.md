@@ -1,5 +1,10 @@
 # Journal de travail
 
+## 20.04.2015
+
+Essais avec le dataset complet
+* Risque de prendre la journée
+
 ## 17.04.2015
 
 Il y a pas mal d’exceptions dans les workers, mais ça marche quand même (C'est interne à Spark)
