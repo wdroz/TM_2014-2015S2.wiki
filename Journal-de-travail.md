@@ -89,7 +89,8 @@ Driver stacktrace:
 	at org.apache.spark.util.EventLoop$$anon$1.run(EventLoop.scala:48)
 
 ```
-* Je vais essayer avec spark 1.3.1
+* Je vais essayer avec Spark 1.3.1
+    * Cela bug également
 
 La précision pour le multiclasses
 * La précision ne pourra pas être excellente car la séparation des classes est arbitraire. Je décide arbitrairement qu'un delta en dessus de 1.5% est "très bien" et entre 0 et 1.5 est "bien". Alors que les features peuvent être identiques.
