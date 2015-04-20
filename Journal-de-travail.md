@@ -12,6 +12,24 @@ Implémentation d'un One vs Many
 Essais en local avec la version 1.3.0 de Spark
 * Apparemment il y a un bug. Quand on utilise la commande `take(n)` ils ferment le socket et donc ce n'est plus possible de communiquer...
 * Sur le mini-dataset, j'ai l'impression que c'est plus rapide
+* Résultats
+```
++++=== Final Result ===+++
+*** Classifier myClassifierOnevsMany ***
+	max	: 0.827815
+	min	: 0.754902
+	mean	: 0.798985
+*** Classifier myClassifierOnevsOne ***
+	max	: 0.841060
+	min	: 0.784314
+	mean	: 0.818710
+*** Classifier NaiveBayes ***
+	max	: 0.798013
+	min	: 0.750820
+	mean	: 0.772272
+best is myClassifierOnevsOne, mean prec : 0.818710
+```
+* One vs Many n'est pas si mauvais que ça finalement
 
 Essais avec le dataset complet
 * Risque de prendre la journée, voici le résultat pour la première itération : 
