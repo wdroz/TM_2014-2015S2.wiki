@@ -2,6 +2,8 @@
 
 ## 20.04.2015
 
+Essais en local avec la version 1.3.0 de Spark
+
 Essais avec le dataset complet
 * Risque de prendre la journée
 
