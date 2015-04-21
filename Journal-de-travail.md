@@ -1,5 +1,90 @@
 # Journal de travail
 
+## 21.04.2015
+
+Résultats
+* Cela à planté après la première itération
+```
+[Stage 7232:==============================>                       (10 + 2) / 18]15/04/20 23:51:54 ERROR TaskResultGetter: Exception while getting task result
+java.util.NoSuchElementException: key not found: 997125
+        at scala.collection.MapLike$class.default(MapLike.scala:228)
+        at scala.collection.AbstractMap.default(Map.scala:58)
+        at scala.collection.mutable.HashMap.apply(HashMap.scala:64)
+        at org.apache.spark.scheduler.TaskSetManager.handleTaskGettingResult(TaskSetManager.scala:526)
+        at org.apache.spark.scheduler.TaskSchedulerImpl.handleTaskGettingResult(TaskSchedulerImpl.scala:345)
+        at org.apache.spark.scheduler.TaskResultGetter$$anon$2$$anonfun$run$1.apply$mcV$sp(TaskResultGetter.scala:63)
+        at org.apache.spark.scheduler.TaskResultGetter$$anon$2$$anonfun$run$1.apply(TaskResultGetter.scala:49)
+        at org.apache.spark.scheduler.TaskResultGetter$$anon$2$$anonfun$run$1.apply(TaskResultGetter.scala:49)
+        at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1550)
+        at org.apache.spark.scheduler.TaskResultGetter$$anon$2.run(TaskResultGetter.scala:48)
+        at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+        at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:615)
+        at java.lang.Thread.run(Thread.java:745)
+Traceback (most recent call last):
+  File "/home/wdroz/UseClassifier.py", line 65, in <module>
+    dataClassifierEvaluator.crossvalidation()
+  File "DataClassifier.py", line 166, in crossvalidation
+  File "DataClassifier.py", line 78, in train
+  File "/home/droz/TM_2014-2015S2/src/DataClassifierV2.py", line 49, in train
+  File "/home/droz/TM_2014-2015S2/src/DataClassifierV2.py", line 159, in train
+  File "/home/wdroz/spark-1.2.1-bin-hadoop2.4/python/pyspark/mllib/classification.py", line 213, in train
+    return _regression_train_wrapper(train, LogisticRegressionModel, data, initialWeights)
+  File "/home/wdroz/spark-1.2.1-bin-hadoop2.4/python/pyspark/mllib/regression.py", line 132, in _regression_train_wrapper
+    weights, intercept = train_func(data, _convert_to_vector(initial_weights))
+  File "/home/wdroz/spark-1.2.1-bin-hadoop2.4/python/pyspark/mllib/classification.py", line 211, in train
+    float(tolerance))
+  File "/home/wdroz/spark-1.2.1-bin-hadoop2.4/python/pyspark/mllib/common.py", line 120, in callMLlibFunc
+    return callJavaFunc(sc, api, *args)
+  File "/home/wdroz/spark-1.2.1-bin-hadoop2.4/python/pyspark/mllib/common.py", line 113, in callJavaFunc
+    return _java2py(sc, func(*args))
+  File "/home/wdroz/spark-1.2.1-bin-hadoop2.4/python/lib/py4j-0.8.2.1-src.zip/py4j/java_gateway.py", line 538, in __call__
+  File "/home/wdroz/spark-1.2.1-bin-hadoop2.4/python/lib/py4j-0.8.2.1-src.zip/py4j/protocol.py", line 300, in get_return_value
+py4j.protocol.Py4JJavaError15/04/20 23:51:55 WARN TaskSetManager: Lost task 11.0 in stage 7232.0 (TID 997126, cluster-04): TaskKilled (killed intentionally)
+: An error occurred while calling o1787.trainLogisticRegressionModelWithLBFGS.
+: org.apache.spark.SparkException: Job aborted due to stage failure: Exception while getting task result: java.util.NoSuchElementException: key not found: 997125
+at org.apache.spark.scheduler.DAGScheduler.org$apache$spark$scheduler$DAGScheduler$$failJobAndIndependentStages(DAGScheduler.scala:1214)
+        at org.apache.spark.scheduler.DAGScheduler$$anonfun$abortStage$1.apply(DAGScheduler.scala:1203)
+        at org.apache.spark.scheduler.DAGScheduler$$anonfun$abortStage$1.apply(DAGScheduler.scala:1202)
+        at scala.collection.mutable.ResizableArray$class.foreach(ResizableArray.scala:59)
+        at scala.collection.mutable.ArrayBuffer.foreach(ArrayBuffer.scala:47)
+        at org.apache.spark.scheduler.DAGScheduler.abortStage(DAGScheduler.scala:1202)
+        at org.apache.spark.scheduler.DAGScheduler$$anonfun$handleTaskSetFailed$1.apply(DAGScheduler.scala:696)
+        at org.apache.spark.scheduler.DAGScheduler$$anonfun$handleTaskSetFailed$1.apply(DAGScheduler.scala:696)
+        at scala.Option.foreach(Option.scala:236)
+        at org.apache.spark.scheduler.DAGScheduler.handleTaskSetFailed(DAGScheduler.scala:696)
+        at org.apache.spark.scheduler.DAGSchedulerEventProcessActor$$anonfun$receive$2.applyOrElse(DAGScheduler.scala:1420)
+        at akka.actor.Actor$class.aroundReceive(Actor.scala:465)
+        at org.apache.spark.scheduler.DAGSchedulerEventProcessActor.aroundReceive(DAGScheduler.scala:1375)
+        at akka.actor.ActorCell.receiveMessage(ActorCell.scala:516)
+        at akka.actor.ActorCell.invoke(ActorCell.scala:487)
+        at akka.dispatch.Mailbox.processMailbox(Mailbox.scala:238)
+        at akka.dispatch.Mailbox.run(Mailbox.scala:220)
+        at akka.dispatch.ForkJoinExecutorConfigurator$AkkaForkJoinTask.exec(AbstractDispatcher.scala:393)
+        at scala.concurrent.forkjoin.ForkJoinTask.doExec(ForkJoinTask.java:260)
+        at scala.concurrent.forkjoin.ForkJoinPool$WorkQueue.runTask(ForkJoinPool.java:1339)
+        at scala.concurrent.forkjoin.ForkJoinPool.runWorker(ForkJoinPool.java:1979)
+        at scala.concurrent.forkjoin.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:107)
+
+15/04/20 23:51:55 WARN TaskSetManager: Lost task 12.0 in stage 7232.0 (TID 997127, cluster-07): TaskKilled (killed intentionally)
+```
+* Mais on a quand même le résultat de la première itération
+```
+=== Result of iteration ===                                                     
+*** Classifier myClassifierOnevsMany ***
+        max     : 0.753456
+        min     : 0.753456
+        mean    : 0.753456
+*** Classifier myClassifierOnevsOne ***
+        max     : 0.781874
+        min     : 0.781874
+        mean    : 0.781874
+*** Classifier NaiveBayes ***
+        max     : 0.716334
+        min     : 0.716334
+        mean    : 0.716334
+best is myClassifierOnevsOne, mean prec : 0.781874
+```
+
 ## 20.04.2015
 
 Expérimentations
