@@ -2,7 +2,9 @@
 
 ## 21.04.2015
 
-J’essaie de faire d'avantage de .cache()
+Cela ne fonctionne toujours pas. Je vais essayer d'utiliser un petit dataset
+
+J’essaie de faire davantage de .cache()
 * Apparemment, il y a encore de nombreux bug dans Spark
 
 Vu que ça plante de toute façon quand le dataset est grand, autant prendre la dernière version : 1.3.1
