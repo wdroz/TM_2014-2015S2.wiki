@@ -3,6 +3,12 @@
 ## 21.04.2015
 
 Cela ne fonctionne toujours pas. Je vais essayer d'utiliser un petit dataset
+* J'ai toujours des exceptions, mais j'en ai des nouvelles:
+```
+15/04/21 15:39:27 ERROR ContextCleaner: Error cleaning broadcast 3615
+java.util.concurrent.TimeoutException: Futures timed out after [30 seconds]
+```
+* Apparemment cela peut se produire si une tâche prend trop de temps.
 
 J’essaie de faire davantage de .cache()
 * Apparemment, il y a encore de nombreux bug dans Spark
