@@ -2,6 +2,8 @@
 
 ## 21.04.2015
 
+J’essaie de faire d'avantage de .cache()
+
 Vu que ça plante de toute façon quand le dataset est grand, autant prendre la dernière version : 1.3.1
 
 Résultats
