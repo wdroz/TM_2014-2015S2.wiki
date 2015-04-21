@@ -9,6 +9,7 @@ Cela ne fonctionne toujours pas. Je vais essayer d'utiliser un petit dataset
 java.util.concurrent.TimeoutException: Futures timed out after [30 seconds]
 ```
 * Apparemment cela peut se produire si une tâche prend trop de temps.
+* Malgrès des exceptions, l’exécution se poursuit.
 
 J’essaie de faire davantage de .cache()
 * Apparemment, il y a encore de nombreux bug dans Spark
