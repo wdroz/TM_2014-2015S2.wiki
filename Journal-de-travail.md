@@ -2,7 +2,9 @@
 
 ## 22.04.2015
 
-J'ai ressayé avec le corpus complet, mais ça ne fonctionne pas, je suis coincé
+J'ai ressayé avec le corpus complet, mais ça ne fonctionne pas, je suis un peut coincé...
+* je vais essayé de changer des propriété au hasard.
+* le problème c'est que ça "bug" uniquement sur les gros ensembles de données et donc ça prend du temps
 
 Résultats pour le mini-corpus
 * Quelques exceptions, mais le programme a pu se terminer correctement
