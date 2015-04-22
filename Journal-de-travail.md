@@ -1,5 +1,30 @@
 # Journal de travail
 
+## 22.04.2015
+
+Résultats pour le mini-corpus
+* Quelques exceptions, mais le programme a pu se terminer correctement
+```
+*** Classifier myClassifierOnevsMany ***
+        max     : 0.833333
+        min     : 0.781132
+        mean    : 0.807471
+*** Classifier myClassifierOnevsOne ***
+        max     : 0.857143
+        min     : 0.796226
+        mean    : 0.825064
+*** Classifier NaiveBayes ***
+        max     : 0.800000
+        min     : 0.774510
+        mean    : 0.788664
+```
+Les exceptions
+```
+15/04/21 17:24:06 WARN TaskSetManager: Lost task 6.0 in stage 12548.0 (TID 170922, cluster-06): java.io.FileNotFoundException: /yarn/nm/usercache/wdroz/appcache/application_1426520397172_0140/blockmgr-ba59
+5b4f-2be5-4d60-9992-f629534b05d4/32/shuffle_6064_6_0.data (No such file or directory)
+
+```
+
 ## 21.04.2015
 
 Cela ne fonctionne toujours pas. Je vais essayer d'utiliser un petit dataset
