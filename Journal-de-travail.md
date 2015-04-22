@@ -2,6 +2,17 @@
 
 ## 22.04.2015
 
+Voyons si ces options permettent de réussir
+```python
+    conf = SparkConf()
+    conf.set('spark.shuffle.blockTransferService', 'nio')
+    conf.set('spark.files.fetchTimeout', '180')
+    conf.set('spark.files.overwrite', 'yes')
+    conf.set('spark.akka.timeout', '180')
+    conf.set('spark.task.maxFailures', '30000')
+
+```
+
 Finalement, peut-être en modifiant la valeur de nombre d'echec autorisé, je peux faire en sort que ça fonctionne
 ```
  org.apache.spark.SparkException: Job aborted due to stage failure: Task 337 in stage 935.0 failed 4 times, most recent failure: Lost task 337.3 in stage 935.0 (TID 171280, cluster-06): ExecutorLostFailure (executor 6 lost)
