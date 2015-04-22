@@ -2,6 +2,8 @@
 
 ## 22.04.2015
 
+J'ai ressayé avec le corpus complet, mais ça ne fonctionne pas
+
 Résultats pour le mini-corpus
 * Quelques exceptions, mais le programme a pu se terminer correctement
 ```
