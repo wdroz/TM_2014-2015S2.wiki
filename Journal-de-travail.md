@@ -2,7 +2,7 @@
 
 ## 22.04.2015
 
-Voyons si ces options permettent de réussir
+Voyons si ces options permettent de réussir, je vais avoir les résultats demain j'imagine...
 ```python
     conf = SparkConf()
     conf.set('spark.shuffle.blockTransferService', 'nio')
