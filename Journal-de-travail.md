@@ -2,6 +2,12 @@
 
 ## 22.04.2015
 
+Finalement, peut-être en modifiant la valeur de nombre d'echec autorisé, je peux faire en sort que ça fonctionne
+```
+ org.apache.spark.SparkException: Job aborted due to stage failure: Task 337 in stage 935.0 failed 4 times, most recent failure: Lost task 337.3 in stage 935.0 (TID 171280, cluster-06): ExecutorLostFailure (executor 6 lost)
+```
+Par defaut, c'est 4, mais je peux mettre 10000
+
 J'ai ressayé avec le corpus complet, mais ça ne fonctionne pas, je suis un peut coincé...
 * je vais essayé de changer des propriété au hasard.
 * le problème c'est que ça "bug" uniquement sur les gros ensembles de données et donc ça prend du temps
