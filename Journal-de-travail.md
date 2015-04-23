@@ -4,6 +4,7 @@
 
 erreur de ma part
 * J'avais pas mis l'instance `conf` dans le `SparkContect`...
+* Cela devrait jouer maintenant, même si ça risque de prendre longtemps
 
 Nouveaux tests avec 
 ```python
