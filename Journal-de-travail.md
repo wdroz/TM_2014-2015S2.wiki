@@ -14,6 +14,7 @@ Nouveaux tests avec
     conf.set('spark.executor.memory', '6g')
 ```
 J'ai également retirer quelques `.cache()`
+* Du coup, ça prend un temps fou
 
 
 Apparemment, ça n'a pas marché, le `conf.set('spark.task.maxFailures', '30000')` est peut-être ignoré ?
