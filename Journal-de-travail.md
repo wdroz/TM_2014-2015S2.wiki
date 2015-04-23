@@ -2,6 +2,9 @@
 
 ## 23.04.2015
 
+erreur de ma part
+* J'avais pas mis l'instance `conf` dans le `SparkContect`...
+
 Nouveaux tests avec 
 ```python
     conf.set('spark.shuffle.blockTransferService', 'nio')
