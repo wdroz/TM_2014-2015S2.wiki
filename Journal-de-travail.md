@@ -2,6 +2,13 @@
 
 ## 23.04.2015
 
+Nouvelles exceptions avec le changement d'algo. pour le Shuffle
+```
+java.nio.channels.CancelledKeyException
+        at org.apache.spark.network.nio.ConnectionManager.run(ConnectionManager.scala:456)
+        at org.apache.spark.network.nio.ConnectionManager$$anon$7.run(ConnectionManager.scala:191)
+```
+
 erreur de ma part
 * J'avais pas mis l'instance `conf` dans le `SparkContect`...
 * Cela devrait jouer maintenant, même si ça risque de prendre longtemps
