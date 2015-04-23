@@ -1,5 +1,9 @@
 # Journal de travail
 
+## 23.04.2015
+
+Apparemment, ça n'a pas marché, le `conf.set('spark.task.maxFailures', '30000')` est peut-être ignoré ?
+
 ## 22.04.2015
 
 Voyons si ces options permettent de réussir, je vais avoir les résultats demain j'imagine...
