@@ -2,6 +2,20 @@
 
 ## 23.04.2015
 
+Nouveaux tests avec 
+```python
+    conf.set('spark.shuffle.blockTransferService', 'nio')
+    conf.set('spark.files.fetchTimeout', '180')
+    conf.set('spark.files.overwrite', 'yes')
+    conf.set('spark.akka.timeout', '180')
+    conf.set('spark.task.maxFailures', '30000')
+    conf.set('spark.akka.frameSize', '500')
+    conf.set('spark.network.timeout', '180')
+    conf.set('spark.executor.memory', '6g')
+```
+J'ai également retirer quelques `.cache()`
+
+
 Apparemment, ça n'a pas marché, le `conf.set('spark.task.maxFailures', '30000')` est peut-être ignoré ?
 
 ## 22.04.2015
