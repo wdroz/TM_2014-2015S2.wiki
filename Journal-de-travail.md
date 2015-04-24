@@ -19,6 +19,8 @@ Apparemment le job de hier est toujours en exécution. Il y a pleins d'exception
 best is myClassifierOnevsOne, mean prec : 0.768993
 ```
 
+Ces résultats ont eu lieu à 00:34. La seconde itération ne devrait donc pas trop tarder.
+
 ## 23.04.2015
 
 Nouvelles exceptions avec le changement d'algo. pour le Shuffle
