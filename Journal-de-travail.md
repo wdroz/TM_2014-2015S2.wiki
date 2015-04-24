@@ -4,6 +4,7 @@
 
 Sauvegarder le modèle
 * Il y a plusieurs moyen de sauvegarder le modèle, je vais essayer avec pickle.
+    * presque terminé
 
 Apparemment le job de hier est toujours en exécution. Il y a pleins d'exceptions, mais on a les résultats pour la première itération:
 ```                                                                                  
