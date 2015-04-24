@@ -2,7 +2,22 @@
 
 ## 24.04.2015
 
-Apparemment le job de hier est toujours en exécution.
+Apparemment le job de hier est toujours en exécution. Il y a pleins d'exceptions, mais on a les résultats pour la première itération:
+```                                                                                  
+*** Classifier myClassifierOnevsMany ***
+        max     : 0.603399
+        min     : 0.603399
+        mean    : 0.603399
+*** Classifier myClassifierOnevsOne ***
+        max     : 0.768993
+        min     : 0.768993
+        mean    : 0.768993
+*** Classifier NaiveBayes ***
+        max     : 0.699202
+        min     : 0.699202
+        mean    : 0.699202
+best is myClassifierOnevsOne, mean prec : 0.768993
+```
 
 ## 23.04.2015
 
