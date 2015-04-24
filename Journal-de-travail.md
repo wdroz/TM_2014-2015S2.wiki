@@ -1,5 +1,9 @@
 # Journal de travail
 
+## 24.04.2015
+
+Apparemment le job de hier est toujours en exécution.
+
 ## 23.04.2015
 
 Nouvelles exceptions avec le changement d'algo. pour le Shuffle
