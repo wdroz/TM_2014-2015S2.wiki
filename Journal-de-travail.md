@@ -24,6 +24,23 @@ best is myClassifierOnevsOne, mean prec : 0.768993
 
 Ces résultats ont eu lieu à 00:34. La seconde itération ne devrait donc pas trop tarder.
 
+La seconde itération vient de se terminer...
+```
+*** Classifier myClassifierOnevsMany ***
+        max     : 0.611426
+        min     : 0.603399
+        mean    : 0.607413
+*** Classifier myClassifierOnevsOne ***
+        max     : 0.775862
+        min     : 0.768993
+        mean    : 0.772428
+*** Classifier NaiveBayes ***
+        max     : 0.705353
+        min     : 0.699202
+        mean    : 0.702277
+best is myClassifierOnevsOne, mean prec : 0.772428
+```
+
 ## 23.04.2015
 
 Nouvelles exceptions avec le changement d'algo. pour le Shuffle
