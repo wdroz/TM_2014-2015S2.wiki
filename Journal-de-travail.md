@@ -2,6 +2,8 @@
 
 ## 27.04.2015
 
+Il faut que je réfléchisse sur comment je peux garder le symbole pour chaque prédictions
+
 Entrain de travailler sur le streaming... J'obtient des exceptions formidables!
 * Apparemment, avec un traitement seulement si le rdd n'est pas vide, ça marche
 ```
