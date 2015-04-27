@@ -1,5 +1,9 @@
 # Journal de travail
 
+## 27.04.2015
+
+Temps pour le job qui évalue différents algorithmes : 2 jours et 9 heures
+
 ## 24.04.2015
 
 Sauvegarder le modèle
