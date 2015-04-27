@@ -3,6 +3,22 @@
 ## 27.04.2015
 
 Temps pour le job qui évalue différents algorithmes : 2 jours et 9 heures
+```
++++=== Final Result ===+++
+*** Classifier myClassifierOnevsMany ***
+        max     : 0.611426
+        min     : 0.600412
+        mean    : 0.605544
+*** Classifier myClassifierOnevsOne ***
+        max     : 0.782916
+        min     : 0.768993
+        mean    : 0.776664
+*** Classifier NaiveBayes ***
+        max     : 0.721253
+        min     : 0.688064
+        mean    : 0.701484
+best is myClassifierOnevsOne, mean prec : 0.776664
+```
 
 ## 24.04.2015
 
