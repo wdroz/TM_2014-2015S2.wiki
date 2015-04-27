@@ -3,6 +3,7 @@
 ## 27.04.2015
 
 Entrain de travailler sur le streaming... J'obtient des exceptions formidables!
+* Apparemment, avec un traitement seulement si le rdd n'est pas vide, ça marche
 ```
 Traceback (most recent call last):
   File "/home/wdroz/spark-1.3.1-bin-hadoop2.4/python/pyspark/streaming/util.py", line 57, in call
