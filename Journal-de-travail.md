@@ -2,6 +2,8 @@
 
 ## 27.04.2015
 
+Entrain de travailler sur le streaming...
+
 Temps pour le job qui évalue différents algorithmes : 2 jours et 9 heures
 ```
 +++=== Final Result ===+++
