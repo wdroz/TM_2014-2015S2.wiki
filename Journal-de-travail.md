@@ -2,7 +2,89 @@
 
 ## 27.04.2015
 
-Entrain de travailler sur le streaming...
+Entrain de travailler sur le streaming... J'obtient des exceptions formidables!
+```
+Traceback (most recent call last):
+  File "/home/wdroz/spark-1.3.1-bin-hadoop2.4/python/pyspark/streaming/util.py", line 57, in call
+    r = self.func(t, *rdds)
+  File "/home/wdroz/spark-1.3.1-bin-hadoop2.4/python/pyspark/streaming/dstream.py", line 155, in <lambda>
+    func = lambda t, rdd: old_func(rdd)
+  File "/home/wdroz/UseStreaming.py", line 56, in <lambda>
+    newTRDD.foreachRDD(lambda x: sendRecord(x, dataSetMaker, myClassifierOnevsOne))
+  File "/home/wdroz/UseStreaming.py", line 26, in sendRecord
+    for result in res.collect():
+  File "/home/wdroz/spark-1.3.1-bin-hadoop2.4/python/pyspark/rdd.py", line 713, in collect
+    port = self.ctx._jvm.PythonRDD.collectAndServe(self._jrdd.rdd())
+  File "/home/wdroz/spark-1.3.1-bin-hadoop2.4/python/pyspark/rdd.py", line 2288, in _jrdd
+    pickled_cmd, bvars, env, includes = _prepare_for_python_RDD(self.ctx, command, self)
+  File "/home/wdroz/spark-1.3.1-bin-hadoop2.4/python/pyspark/rdd.py", line 2208, in _prepare_for_python_RDD
+    broadcast = sc.broadcast(pickled_command)
+  File "/home/wdroz/spark-1.3.1-bin-hadoop2.4/python/pyspark/context.py", line 644, in broadcast
+    return Broadcast(self, value, self._pickled_broadcast_vars)
+  File "/home/wdroz/spark-1.3.1-bin-hadoop2.4/python/pyspark/broadcast.py", line 66, in __init__
+    self._jbroadcast = sc._jvm.PythonRDD.readBroadcastFromFile(sc._jsc, self._path)
+  File "/home/wdroz/spark-1.3.1-bin-hadoop2.4/python/lib/py4j-0.8.2.1-src.zip/py4j/java_gateway.py", line 538, in __call__
+    self.target_id, self.name)
+  File "/home/wdroz/spark-1.3.1-bin-hadoop2.4/python/lib/py4j-0.8.2.1-src.zip/py4j/protocol.py", line 300, in get_return_value
+    format(target_id, '.', name), value)
+Py4JJavaError: An error occurred while calling z:org.apache.spark.api.python.PythonRDD.readBroadcastFromFile.
+: java.io.FileNotFoundException: /tmp/spark-c648c821-04f1-4889-85b1-c6c5f750712c/pyspark-81ba1621-fbea-4da9-96ff-077e5d4175f9/tmpIx75c5 (No such file or directory)
+	at java.io.FileInputStream.open(Native Method)
+	at java.io.FileInputStream.<init>(FileInputStream.java:146)
+	at org.apache.spark.api.python.PythonBroadcast$$anonfun$writeObject$1.apply$mcJ$sp(PythonRDD.scala:848)
+	at org.apache.spark.api.python.PythonBroadcast$$anonfun$writeObject$1.apply(PythonRDD.scala:847)
+	at org.apache.spark.api.python.PythonBroadcast$$anonfun$writeObject$1.apply(PythonRDD.scala:847)
+	at org.apache.spark.util.Utils$.tryOrIOException(Utils.scala:1153)
+	at org.apache.spark.api.python.PythonBroadcast.writeObject(PythonRDD.scala:847)
+	at sun.reflect.GeneratedMethodAccessor18.invoke(Unknown Source)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:606)
+	at java.io.ObjectStreamClass.invokeWriteObject(ObjectStreamClass.java:988)
+	at java.io.ObjectOutputStream.writeSerialData(ObjectOutputStream.java:1495)
+	at java.io.ObjectOutputStream.writeOrdinaryObject(ObjectOutputStream.java:1431)
+	at java.io.ObjectOutputStream.writeObject0(ObjectOutputStream.java:1177)
+	at java.io.ObjectOutputStream.writeObject(ObjectOutputStream.java:347)
+	at org.apache.spark.serializer.JavaSerializationStream.writeObject(JavaSerializer.scala:44)
+	at org.apache.spark.serializer.SerializationStream.writeAll(Serializer.scala:110)
+	at org.apache.spark.storage.BlockManager.dataSerializeStream(BlockManager.scala:1176)
+	at org.apache.spark.storage.DiskStore.putIterator(DiskStore.scala:79)
+	at org.apache.spark.storage.DiskStore.putArray(DiskStore.scala:64)
+	at org.apache.spark.storage.BlockManager.dropFromMemory(BlockManager.scala:1028)
+	at org.apache.spark.storage.MemoryStore$$anonfun$ensureFreeSpace$4.apply(MemoryStore.scala:419)
+	at org.apache.spark.storage.MemoryStore$$anonfun$ensureFreeSpace$4.apply(MemoryStore.scala:408)
+	at scala.collection.mutable.ResizableArray$class.foreach(ResizableArray.scala:59)
+	at scala.collection.mutable.ArrayBuffer.foreach(ArrayBuffer.scala:47)
+	at org.apache.spark.storage.MemoryStore.ensureFreeSpace(MemoryStore.scala:408)
+	at org.apache.spark.storage.MemoryStore.tryToPut(MemoryStore.scala:331)
+	at org.apache.spark.storage.MemoryStore.putBytes(MemoryStore.scala:88)
+	at org.apache.spark.storage.BlockManager.doPut(BlockManager.scala:791)
+	at org.apache.spark.storage.BlockManager.putBytes(BlockManager.scala:682)
+	at org.apache.spark.broadcast.TorrentBroadcast$$anonfun$writeBlocks$1.apply(TorrentBroadcast.scala:103)
+	at org.apache.spark.broadcast.TorrentBroadcast$$anonfun$writeBlocks$1.apply(TorrentBroadcast.scala:102)
+	at scala.collection.IndexedSeqOptimized$class.foreach(IndexedSeqOptimized.scala:33)
+	at scala.collection.mutable.ArrayOps$ofRef.foreach(ArrayOps.scala:108)
+	at org.apache.spark.broadcast.TorrentBroadcast.writeBlocks(TorrentBroadcast.scala:102)
+	at org.apache.spark.broadcast.TorrentBroadcast.<init>(TorrentBroadcast.scala:84)
+	at org.apache.spark.broadcast.TorrentBroadcastFactory.newBroadcast(TorrentBroadcastFactory.scala:34)
+	at org.apache.spark.broadcast.TorrentBroadcastFactory.newBroadcast(TorrentBroadcastFactory.scala:29)
+	at org.apache.spark.broadcast.BroadcastManager.newBroadcast(BroadcastManager.scala:62)
+	at org.apache.spark.SparkContext.broadcast(SparkContext.scala:1051)
+	at org.apache.spark.api.java.JavaSparkContext.broadcast(JavaSparkContext.scala:648)
+	at org.apache.spark.api.python.PythonRDD$.readBroadcastFromFile(PythonRDD.scala:399)
+	at org.apache.spark.api.python.PythonRDD.readBroadcastFromFile(PythonRDD.scala)
+	at sun.reflect.GeneratedMethodAccessor17.invoke(Unknown Source)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:606)
+	at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:231)
+	at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:379)
+	at py4j.Gateway.invoke(Gateway.java:259)
+	at py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:133)
+	at py4j.commands.CallCommand.execute(CallCommand.java:79)
+	at py4j.GatewayConnection.run(GatewayConnection.java:207)
+	at java.lang.Thread.run(Thread.java:745)
+
+15/04/27 14:40:06 WARN BlockManager: Putting block broadcast_41_piece0 failed
+```
 
 Temps pour le job qui évalue différents algorithmes : 2 jours et 9 heures
 ```
