@@ -1,5 +1,11 @@
 # Journal de travail
 
+## 28.04.2015
+
+Idée pour transmettre les prédictions
+* Utiliser un serveur avec Flash
+* Émettre des requêtes POST pour envoyer une prédiction
+
 ## 27.04.2015
 
 Il faut que je réfléchisse sur comment je peux garder le symbole pour chaque prédictions
