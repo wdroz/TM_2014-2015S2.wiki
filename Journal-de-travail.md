@@ -2,6 +2,9 @@
 
 ## 28.04.2015
 
+Cela marche en local
+![flask examples](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/flask.png)
+
 Idée pour transmettre les prédictions
 * Utiliser un serveur avec Flash
 * Émettre des requêtes POST pour envoyer une prédiction
