@@ -2,7 +2,10 @@
 
 ## 29.04.2015
 
-Les predictions par streaming sont lisible par un humain ![news lisibles](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/flask%20new.png)
+Réflexions sur l'ajout de news
+* Comment faire pour que les news s'ajoute dans un dossier sur l'HDFS ? le plus simple est de faire un job exprès pour ça, mais c'est dommage... Je préférerais faire un mini-service qui va checker google finance tous les X secondes pour ensuite ajouter des news à l'HDFS. Mais cette solution est plus difficile
+
+Les prédictions par streaming sont lisible par un humain ![news lisibles](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/flask%20new.png)
 
 Amélioration du streaming
 * Il y a désormais le symbole qui reste lors du traitement de la news
