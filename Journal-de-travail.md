@@ -6,6 +6,7 @@ Réflexions sur l'ajout de news
 * Comment faire pour que les news s'ajoute dans un dossier sur l'HDFS ? le plus simple est de faire un job exprès pour ça, mais c'est dommage... Je préférerais faire un mini-service qui va vérifier Google Finance tous les X secondes pour ensuite ajouter des news à l'HDFS. Mais cette solution est plus difficile
 * Il est possible de se passer de Spark pour les prédictions, vu que nous avons le model en "local".
 * Sinon, je peux faire la recherche des news en direct puis les prédictions.
+* Faut que je puisse les stocker pour ré entrainer le model si besoin.
 
 Les prédictions par streaming sont lisible par un humain ![news lisibles](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/flask%20new.png)
 
