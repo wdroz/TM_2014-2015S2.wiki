@@ -1,5 +1,10 @@
 # Journal de travail
 
+## 29.04.2015
+
+Amélioration du streaming
+* Il y a désormais le symbole qui reste lors du traitement de la news
+
 ## 28.04.2015
 
 Cela marche en local
