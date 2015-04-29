@@ -2,6 +2,8 @@
 
 ## 29.04.2015
 
+Les predictions par streaming sont lisible par un humain ![news lisibles](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/flask%20new.png)
+
 Amélioration du streaming
 * Il y a désormais le symbole qui reste lors du traitement de la news
 
