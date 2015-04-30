@@ -1,5 +1,9 @@
 # Journal de travail
 
+## 30.04.2015
+
+Trop de requête google avec mon streamer... ![google doesn't like me](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/fail.png)
+
 ## 29.04.2015
 
 Réflexions sur l'ajout de news
