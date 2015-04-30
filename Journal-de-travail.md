@@ -2,7 +2,11 @@
 
 ## 30.04.2015
 
-Trop de requête google avec mon streamer... ![google doesn't like me](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/fail.png)
+le streaming des news fonctionnent, mais il faut que je change qqch, car trop de requêtes
+
+Trop de requête google avec mon streamer... heureusement que j'ai d'autre connexions externes
+
+ ![google doesn't like me](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/fail.png)
 
 ## 29.04.2015
 
