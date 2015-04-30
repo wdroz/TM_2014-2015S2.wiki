@@ -2,7 +2,7 @@
 
 ## 30.04.2015
 
-le streaming des news fonctionnent, mais il faut que je change qqch, car trop de requêtes
+le streaming des news fonctionne, mais il faut que je change qqch, car trop de requêtes
 
 Trop de requête google avec mon streamer... heureusement que j'ai d'autre connexions externes
 
