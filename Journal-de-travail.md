@@ -2,6 +2,9 @@
 
 ## 30.04.2015
 
+sauvegarde du streaming
+* Il y a pleins de méthodes, mais certaines requière d'avoir les éléments avec une clé-valeur.
+
 le streaming des news fonctionne, mais il faut que je change qqch, car trop de requêtes.
 * Sinon, je peux limiter le temps pour aller chercher les news, par exemple toutes les 10 minutes
 
