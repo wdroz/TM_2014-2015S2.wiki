@@ -2,7 +2,8 @@
 
 ## 30.04.2015
 
-le streaming des news fonctionne, mais il faut que je change qqch, car trop de requêtes
+le streaming des news fonctionne, mais il faut que je change qqch, car trop de requêtes.
+* Sinon, je peux limiter le temps pour aller chercher les news, par exemple toutes les 10 minutes
 
 Trop de requête google avec mon streamer... heureusement que j'ai d'autre connexions externes
 
