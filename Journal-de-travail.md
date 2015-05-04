@@ -4,7 +4,7 @@
 
 Sauvegarde des données après le streaming
 * Apparemment, cela fait des dossiers avec `SaveAsPickleFile`
-* Aucun problème pour les lires avec `sc.pickleFile`
+* Aucun problème pour les lire avec `sc.pickleFile`
 
 Réunion avec M. Ghorbel
 
