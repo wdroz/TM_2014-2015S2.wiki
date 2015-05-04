@@ -2,6 +2,9 @@
 
 ## 04.05.2015
 
+Utilisation d'un serveur externe pour recevoir les données
+* J'ai mis le serveur Flask qui reçois les données après classification sur mon Raspberry pi chez moi.
+
 Sauvegarde des données après le streaming
 * Apparemment, cela fait des dossiers avec `SaveAsPickleFile`
 * Aucun problème pour les lire avec `sc.pickleFile`
