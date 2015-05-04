@@ -2,12 +2,16 @@
 
 ## 04.05.2015
 
+Réunion avec M. Ghorbel
+*
+
 Problème des données en streaming par Google finance
 * Elles ne sont pas complète, ce n'est qu'un aperçu de la vrai "news".
 
 Idée pour acquérir les news complètes.
 * Parcourir le lien dans Google finance et automatiquement chercher des morceaux de texte continus.
     * Risque d'avoir des erreurs parfois, mais peut-être que ça vaut la peine.
+    * Cela augmenterait le temps pour le streaming
 
 ## 30.04.2015
 
