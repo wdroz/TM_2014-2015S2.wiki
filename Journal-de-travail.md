@@ -2,6 +2,9 @@
 
 ## 04.05.2015
 
+Rapport
+* Avancement dans l'état de l'art
+
 Utilisation d'un serveur externe pour recevoir les données
 * J'ai mis le serveur Flask qui reçois les données après classification sur mon Raspberry pi chez moi.
 
