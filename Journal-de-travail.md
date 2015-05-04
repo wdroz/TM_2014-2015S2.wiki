@@ -2,8 +2,10 @@
 
 ## 04.05.2015
 
+Sauvegarde des données après le streaming
+* Apparemment, cela fait des dossiers avec `SaveAsPickleFile`
+
 Réunion avec M. Ghorbel
-*
 
 Problème des données en streaming par Google finance
 * Elles ne sont pas complète, ce n'est qu'un aperçu de la vrai "news".
