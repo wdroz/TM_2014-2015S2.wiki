@@ -8,6 +8,7 @@ Rapport
 Travail sur les matrices de confusions pour l'évaluation
 
 Pour le One vs One, c'est long et il y a pleins d'erreurs (interne à Spark/Hadoop)
+* c'est trop long, je lance en tâche de fond et je regarderai les résultats demain...
 
 Résultats Pour NaiveBayes
 ```
