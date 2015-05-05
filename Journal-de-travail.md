@@ -2,6 +2,9 @@
 
 ## 05.05.2015
 
+Rapport
+* Domaines d'applications
+
 Travail sur les matrices de confusions pour l'évaluation
 
 Résultats Pour NaiveBayes
