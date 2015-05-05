@@ -4,6 +4,21 @@
 
 Travail sur les matrices de confusions pour l'évaluation
 
+Résultats Pour NaiveBayes
+```
++++=== mean confusion matrix ===+++
+	0	1	2	3
+0	711	40	62	128	prec : 0.753709
+1	117	771	169	192	prec : 0.616504
+2	67	64	740	167	prec : 0.712308
+3	50	31	55	531	prec : 0.795210
+```
+Pour NaiveBayes
+* la classe 1 (bien) est la moins bonne
+* prédit souvent 3 à la place de 0
+* prédit souvent 3 à la place de 2
+* la classe 3 est assez equilibrée
+
 ## 04.05.2015
 
 Rapport
