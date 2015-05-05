@@ -1,5 +1,9 @@
 # Journal de travail
 
+## 05.05.2015
+
+Travail sur les matrices de confusions pour l'évaluation
+
 ## 04.05.2015
 
 Rapport
