@@ -7,6 +7,8 @@ Rapport
 
 Travail sur les matrices de confusions pour l'évaluation
 
+Pour le One vs One, c'est long et il y a pleins d'erreurs (interne à Spark/Hadoop)
+
 Résultats Pour NaiveBayes
 ```
 +++=== mean confusion matrix ===+++
