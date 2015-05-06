@@ -22,6 +22,8 @@ On peut voir que si une classe est très peu présente, elle obtient 0 % de just
 
 La seconde fois est encore pire, car la dernière classe à 108 éléments.
 
+Idéalement, il faudrait pouvoir mélanger les données de manière à garder un équilibrage des classes.
+
 ## 05.05.2015
 
 Rapport
