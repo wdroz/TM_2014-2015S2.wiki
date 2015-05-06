@@ -2,6 +2,9 @@
 
 ## 06.05.2015
 
+Rapport
+* Avancement
+
 Sur le mini-dataset : 
 ```
 
