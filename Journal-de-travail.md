@@ -3,7 +3,8 @@
 ## 06.05.2015
 
 Rapport
-* Avancement
+* Avancement dans Machine Learning
+* Ajout de nombreux chapitres à "faire plus tard"
 
 Sur le mini-dataset (pas la moyenne...): 
 ```
