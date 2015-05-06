@@ -2,6 +2,8 @@
 
 ## 06.05.2015
 
+Cela devient vraiment insupportable les erreurs internes de spark
+
 Le job est mort après 12 heures, mais on a quand même eu deux résultats intéressant pour le classifier personnalisé one vs one
 ```
         0       1       2       3                                                                                                                                                                            
