@@ -2,6 +2,8 @@
 
 ## 06.05.2015
 
+Matrice de confusion -> ça peut-être intéressant d'utiliser scikt-learn pour avoir des belles images tel que ![jolie images matrice de confusion](http://scikit-learn.org/stable/_images/plot_confusion_matrix_001.png)
+
 Rapport
 * Avancement dans Machine Learning
 * Ajout de nombreux chapitres à "faire plus tard"
