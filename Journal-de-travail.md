@@ -5,7 +5,7 @@
 Rapport
 * Avancement
 
-Sur le mini-dataset : 
+Sur le mini-dataset (pas la moyenne...): 
 ```
 
         0       1       2       3 
@@ -14,6 +14,8 @@ Sur le mini-dataset :
 2	8	1	24	3	prec : 0.666667
 3	12	4	0	70	prec : 0.813953
 ```
+
+De nouveau, les imprécisions sont là uniquement lorsque qu'une classes et sous-représenté.
 
 Cela devient vraiment insupportable les erreurs internes de spark
 
