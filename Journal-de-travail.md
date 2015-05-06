@@ -1,5 +1,27 @@
 # Journal de travail
 
+## 06.05.2015
+
+Le job est mort après 12 heures, mais on a quand même eu deux résultats intéressant pour le classifier personnalisé one vs one
+```
+        0       1       2       3                                                                                                                                                                            
+0       716     136     71      37      prec : 0.745833
+1       81      973     125     40      prec : 0.798195
+2       46      154     0       30      prec : 0.000000
+3       0       109     0       453     prec : 0.806050
+
+        0       1       2       3
+0       716     133     40      41      prec : 0.769892
+1       78      1019    109     23      prec : 0.829129
+2       57      162     829     38      prec : 0.763352
+3       64      0       44      0       prec : 0.000000
+
+```
+
+On peut voir que si une classe est très peu présente, elle obtient 0 % de juste, cela est arrivé la première fois car elle a seulement 230 éléments (classe 2) alors que d'autres ont 1000.
+
+La seconde fois est encore pire, car la dernière classe à 108 éléments.
+
 ## 05.05.2015
 
 Rapport
