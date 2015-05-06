@@ -2,6 +2,16 @@
 
 ## 06.05.2015
 
+Sur le mini-dataset : 
+```
+
+        0       1       2       3                                                           
+0	71	2	3	7	prec : 0.855422
+1	8	70	1	3	prec : 0.853659
+2	8	1	24	3	prec : 0.666667
+3	12	4	0	70	prec : 0.813953
+```
+
 Cela devient vraiment insupportable les erreurs internes de spark
 
 Le job est mort après 12 heures, mais on a quand même eu deux résultats intéressant pour le classifier personnalisé one vs one
