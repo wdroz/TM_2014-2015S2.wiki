@@ -7,6 +7,8 @@ Discussion avec M. Ghorbel
 
 Le job lancé hier est mort après la première itération. Il a du avoir une classe vide quelque part.
 
+En local, ça ne fonctionne pas non plus avec beaucoup de données.
+
 ## 06.05.2015
 
 Matrice de confusion -> ça peut-être intéressant d'utiliser scikt-learn pour avoir des belles images tel que ![jolie images matrice de confusion](http://scikit-learn.org/stable/_images/plot_confusion_matrix_001.png)
