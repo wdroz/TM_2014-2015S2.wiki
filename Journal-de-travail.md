@@ -4,6 +4,8 @@
 
 Je test avec des mapPartitions
 
+Parfois les sockets se ferme apparemment, c'est vraiment étrange
+
 Discussion avec M. Ghorbel
 * Mettre un nom sur les métriques que l'on utilise.
 
