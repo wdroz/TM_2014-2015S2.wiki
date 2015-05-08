@@ -8,6 +8,7 @@ Je test avec des mapPartitions
 * On ne peut pas simplement mettre mapPartitions à la place de map, c'est un code différent qu'il faut effectuer car ça utilise des générateurs.
 * Exemple : https://bzhangusc.wordpress.com/2014/06/19/optimize-map-performamce-with-mappartitions/
 * Il y a toujours pleins d'erreurs
+* le mapPartitions je l'ai mis que pour la prediction, je devrait peut-être le faire pour l'entrainement aussi. Faut que j'y réflechisse. Peut-être qu'on peut faire les deux en même temps dans une seul partition, mais dans ce cas là, je devrait revoir la conception de ces éléments.
 
 Parfois les sockets se ferme apparemment, c'est vraiment étrange
 
