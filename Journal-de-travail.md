@@ -2,6 +2,9 @@
 
 ## 08.05.2015
 
+Discussion avec M. Ghorbel
+* Mettre un nom sur les métriques que l'on utilise.
+
 Le job lancé hier est mort après la première itération. Il a du avoir une classe vide quelque part.
 
 ## 06.05.2015
