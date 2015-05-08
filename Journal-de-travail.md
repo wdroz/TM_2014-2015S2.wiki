@@ -4,6 +4,7 @@
 
 Je test avec des mapPartitions
 * Dans la cross-validation, lors du test, je fais un mapPartition pour limiter l’envoie du modèle (modèle entrainé)
+* J'ai divisé par deux le dataset pour tester plus rapidement
 
 Parfois les sockets se ferme apparemment, c'est vraiment étrange
 
