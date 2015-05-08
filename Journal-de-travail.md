@@ -6,6 +6,7 @@ Je test avec des mapPartitions
 * Dans la cross-validation, lors du test, je fais un mapPartitions pour limiter l’envoie du modèle (modèle entrainé)
 * J'ai divisé par deux le dataset pour tester plus rapidement
 * On ne peut pas simplement mettre mapPartitions à la place de map, c'est un code différent qu'il faut effectuer car ça utilise des générateurs.
+* Exemple : https://bzhangusc.wordpress.com/2014/06/19/optimize-map-performamce-with-mappartitions/
 
 Parfois les sockets se ferme apparemment, c'est vraiment étrange
 
