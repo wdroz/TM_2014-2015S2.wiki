@@ -2,6 +2,8 @@
 
 ## 08.05.2015
 
+Je test avec des mapPartitions
+
 Discussion avec M. Ghorbel
 * Mettre un nom sur les métriques que l'on utilise.
 
