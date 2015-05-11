@@ -2,6 +2,9 @@
 
 ## 11.05.2015
 
+Rapport
+* Avancement
+
 Tentative d'amélioration des performances:
 * installation de https://github.com/fommil/netlib-java
 * J'arrive pas à lui faire utiliser ça. J'ai toujours le message `WARN BLAS: Failed to load implementation from: com.github.fommil.netlib.NativeSystemBLAS`
