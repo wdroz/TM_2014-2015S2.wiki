@@ -4,6 +4,7 @@
 
 Tentative d'amélioration des performances:
 * installation de https://github.com/fommil/netlib-java
+* J'arrive pas à lui faire utiliser ça
 
 Je vais essayer de changer des paramètres, retirer le "nio" pour le shuffle.
 
