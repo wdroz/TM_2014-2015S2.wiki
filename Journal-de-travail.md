@@ -1,5 +1,9 @@
 # Journal de travail
 
+## 11.05.2015
+
+Toujours autant d'erreurs avec Spark. J'ai l'impression que des données se perdent.
+
 ## 08.05.2015
 
 Je test avec des mapPartitions
