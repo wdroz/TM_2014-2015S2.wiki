@@ -9,6 +9,7 @@ Tentative d'amélioration des performances:
 
 Je vais essayer de changer des paramètres, retirer le "nio" pour le shuffle.
 * ça n'a pas l'air de changer grand chose.
+* en local, ça meurt systématiquement après une itération avec beaucoup de données.
 
 
 Toujours autant d'erreurs avec Spark. J'ai l'impression que des données se perdent.
