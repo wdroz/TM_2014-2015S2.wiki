@@ -4,7 +4,7 @@
 
 Tentative d'amélioration des performances:
 * installation de https://github.com/fommil/netlib-java
-* J'arrive pas à lui faire utiliser ça
+* J'arrive pas à lui faire utiliser ça. J'ai toujours le message `WARN BLAS: Failed to load implementation from: com.github.fommil.netlib.NativeSystemBLAS`
 
 Je vais essayer de changer des paramètres, retirer le "nio" pour le shuffle.
 
