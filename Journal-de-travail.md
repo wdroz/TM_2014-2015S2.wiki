@@ -8,6 +8,8 @@ Tentative d'amélioration des performances:
 * Je laisse tomber cette tentative...
 
 Je vais essayer de changer des paramètres, retirer le "nio" pour le shuffle.
+* ça n'a pas l'air de changer grand chose.
+
 
 Toujours autant d'erreurs avec Spark. J'ai l'impression que des données se perdent.
 
