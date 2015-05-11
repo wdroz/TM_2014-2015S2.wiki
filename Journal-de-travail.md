@@ -2,7 +2,7 @@
 
 ## 11.05.2015
 
-Je vais essayer de changer des paramètres
+Je vais essayer de changer des paramètres, retirer le "nio" pour le shuffle.
 
 Toujours autant d'erreurs avec Spark. J'ai l'impression que des données se perdent.
 
