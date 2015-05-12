@@ -2,6 +2,8 @@
 
 ## 12.05.2015
 
+Je vais essayer d'ajouter des .cache() par ci par là...
+
 résultats pour le grand dataset après 1 itérations (avec 50% pour l'entrainement et 50% pour le test)
 ```
         0       1       2       3                                                  
