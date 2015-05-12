@@ -14,7 +14,7 @@ résultats pour le grand dataset après 1 itérations (avec 50% pour l'entrainem
 
 ```
 
-Avec assez de classes dans chaque
+Avec assez d'éléments dans chaque classes les résultats ne sont pas mauvais
 
 ## 11.05.2015
 
