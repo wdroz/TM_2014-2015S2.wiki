@@ -1,5 +1,19 @@
 # Journal de travail
 
+## 12.05.2015
+
+résultats pour le grand dataset après 1 itérations (avec 50% pour l'entrainement et 50% pour le test)
+```
+        0       1       2       3                                                  
+0       1811    357     158     96      prec : 0.747729
+1       244     2449    314     102     prec : 0.787713
+2       139     432     1980    80      prec : 0.752566
+3       0       251     0       1142    prec : 0.819813
+
+```
+
+Avec assez de classes dans chaque
+
 ## 11.05.2015
 
 Rapport
