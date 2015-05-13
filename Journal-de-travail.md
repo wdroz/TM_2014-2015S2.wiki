@@ -2,7 +2,7 @@
 
 ## 13.05.2015
 
-ça n'a pas l'air d'aller mieux avec les `.cache()`. Je pense que c'est même pire... Cela fait une journée que le job tourne et il n'a pas encore réussi la première itération
+ça n'a pas l'air d'aller mieux avec les `.cache()`. Je pense que c'est même pire... Cela fait une journée que le job tourne et il n'a pas encore réussi la première itération. A moins que c'est tmux qui a bloqué le job ?
 
 ## 12.05.2015
 
