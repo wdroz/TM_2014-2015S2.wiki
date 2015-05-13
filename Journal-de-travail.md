@@ -2,6 +2,9 @@
 
 ## 13.05.2015
 
+Rapport
+* Avancement, partie état de l'art avec exemple pour la classification automatique.
+
 ça n'a pas l'air d'aller mieux avec les `.cache()`. Je pense que c'est même pire... Cela fait une journée que le job tourne et il n'a pas encore réussi la première itération. A moins que c'est tmux qui a bloqué le job ?
 
 Super, la seconde itération débute (pas de plantage)
