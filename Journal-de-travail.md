@@ -1,5 +1,9 @@
 # Journal de travail
 
+## 13.05.2015
+
+ça n'a pas l'air d'aller mieux avec les `.cache()`. Je pense que c'est même pire... Cela fait une journée que le job tourne et il n'a pas encore réussi la première itération
+
 ## 12.05.2015
 
 Rapport
