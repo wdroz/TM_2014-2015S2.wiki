@@ -2,15 +2,6 @@
 
 ## 15.05.2015
 
-le morceau de code pour compter le nombre de classes de fonctionne apparemment pas, ça fait une exception et du coup j'ai 4
-```python
-def _determineNbClasses(self, rdd):
-    try:
-        return rdd.map(lambda (a,b): a).distinct().count()
-    except:
-        return 4
-```
-
 Interface graphique
 * Je pense sérieusement à faire un site web avec Django pour les avantages suivants:
     * Possibilités à la partie sur le cluster d'envoyer des requêtes afin d'échanger des informations
