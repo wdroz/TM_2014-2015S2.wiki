@@ -39,6 +39,26 @@ matrix moyenne
 
 On va clairement que la moyenne est très différente des deux autres.
 
+En ressayant sur un mini-dataset, on peut voir que le nombre de prédictions pour la ligne '1' est plus grand que le nombre total de '1'.
+
+```
+nb news : 1488
+nbTot 1488
+nbVeryPos 441
+nbPos 164
+nbNeg 425
+nbVeryNeg 458
+
+        0       1       2       3
+0	186	14	0	30	prec : 0.808696
+1	17	198	6	8	prec : 0.864629
+2	13	9	47	10	prec : 0.594937
+3	34	5	2	165	prec : 0.800971
+
+
+```
+
+
 ## 13.05.2015
 
 Rapport
