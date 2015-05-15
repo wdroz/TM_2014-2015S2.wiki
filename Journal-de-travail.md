@@ -1,5 +1,35 @@
 # Journal de travail
 
+## 15.05.2015
+
+Choses étranges
+* Quand je somme ma matrice de confusion, j’obtiens 3324 alors que le testset est de 3891...
+```
+matrix iter 1
+        0       1       2       3
+0       717     121     53      25      prec : 0.782751
+1       86      1056    113     36      prec : 0.817971
+2       59      159     787     0       prec : 0.783085
+3       62      0       43      0       prec : 0.000000
+
+matrix iter 2
+        0       1       2       3
+0       746     110     76      29      prec : 0.776275
+1       77      1008    132     41      prec : 0.801272
+2       53      124     806     0       prec : 0.819939
+3       59      0       63      0       prec : 0.000000
+
+matrix moyenne
+        0       1       2       3
+0       732     123     58      29      prec : 0.775964
+1       78      1018    121     27      prec : 0.817598
+2       53      90      479     11      prec : 0.754248
+3       46      60      38      280     prec : 0.659465
+
+```
+
+On va clairement que la moyenne est très différente des deux autres.
+
 ## 13.05.2015
 
 Rapport
