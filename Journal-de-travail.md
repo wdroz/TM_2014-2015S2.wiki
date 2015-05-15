@@ -2,6 +2,11 @@
 
 ## 15.05.2015
 
+Interface graphique
+* Je pense sérieusement à faire un site web avec Django pour les avantages suivants:
+    * Possibilités à la partie sur le cluster d'envoyer des requêtes afin d'échanger des informations
+    * Permet à l'utilisateur d'ajouter/supprimer des paramètres
+
 Proposition
 * au lieu d'essayer de faire un learning avec feedback la semaine prochaine, je préférerais effectuer une nouvelle conception et ajouter des données de Google Finance.
 * Actuellement, le streaming reçois depuis Google Finance, mais ces données ne sont que l'introduction à la news. Je souhaite donc essayer d'entrainer sur ces données à la place / en plus des données de Reuters.
