@@ -39,22 +39,6 @@ matrix moyenne
 
 On va clairement que la moyenne est très différente des deux autres.
 
-J'ai fait de la m*** ici
-```python
-if(real == predict):
-    nbTrue += matrix[real][predict]
-else:
-    nbFalse += matrix[real][predict]
-```
-
-je vais remplacer par 
-```python
-if(real == predict):
-    nbTrue += 1
-else:
-    nbFalse += 1
-```
-
 ## 13.05.2015
 
 Rapport
