@@ -57,7 +57,7 @@ nbVeryNeg 458
 
 ```
 
-**Le problème était l'affiche des classes des news, 0 -> nbVeryNeg et 3 -> nbVeryPos**
+**Le problème était l'affichage des classes des news, 0 -> nbVeryNeg et 3 -> nbVeryPos**
 
 ## 13.05.2015
 
