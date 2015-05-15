@@ -2,6 +2,10 @@
 
 ## 15.05.2015
 
+Proposition
+* au lieu d'essayer de faire un learning avec feedback la semaine prochaine, je préférerais effectuer une nouvelle conception et ajouter des données de Google Finance.
+* Actuellement, le streaming reçois depuis Google Finance, mais ces données ne sont que l'introduction à la news. Je souhaite donc essayer d'entrainer sur ces données à la place / en plus des données de Reuters.
+
 Choses étranges
 * Quand je somme ma matrice de confusion, j’obtiens 3324 alors que le testset est de 3891...
 ```
