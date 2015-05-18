@@ -2,6 +2,10 @@
 
 ## 18.05.2015
 
+Lecture du Rapport de M. Jacot
+
+Documentation/Tutoriel Django
+
 Discussion du rapport
 * Enlever des tâches optionnelles (cahier des charges)
 * Évaluer la performance du système à la place de précision (cahier des charges)
