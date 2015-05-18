@@ -6,6 +6,8 @@ Discussion du rapport
 * Enlever des tâches optionnelles (cahier des charges)
 * Évaluer la performance du système à la place de précision (cahier des charges)
 * Regarder le rapport de M. Jacot pour l'état de l'art
+
+Discussion général
 * Regarder http://doc.scrapy.org/en/latest/intro/overview.html pour l'extraction de contenu web.
 * Regarder pour avoir un serveur interne he-arc.
 
