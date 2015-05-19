@@ -2,6 +2,15 @@
 
 ## 19.05.2015
 
+Rapport
+* Modification du cahier des charges
+    * Évaluer la performance du système à la place de précision.
+    * Suppression de tâches optionnelles (car trop nombreuses).
+
+Début de création du site web
+* Création des models
+* Création de la partie administration
+
 Installation de Django (dernière version : 1.9.dev20150518164037)
 
 UseCase pour l'interface graphique
