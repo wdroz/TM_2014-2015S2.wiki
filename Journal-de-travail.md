@@ -1,5 +1,10 @@
 # Journal de travail
 
+## 19.05.2015
+
+UseCase pour l'interface graphique
+![UseCase Django](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/Django%20UseCase.png)
+
 ## 18.05.2015
 
 Lecture du Rapport de M. Jacot
