@@ -2,6 +2,8 @@
 
 ## 19.05.2015
 
+Job Spark toujours pas terminé (bientôt deux jours).
+
 Rapport
 * Modification du cahier des charges
     * Évaluer la performance du système à la place de précision.
