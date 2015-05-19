@@ -2,6 +2,8 @@
 
 ## 19.05.2015
 
+Installation de Django (dernière version : 1.8)
+
 UseCase pour l'interface graphique
 ![UseCase Django](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/Django%20UseCase.png)
 
