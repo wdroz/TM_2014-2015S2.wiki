@@ -2,6 +2,12 @@
 
 ## 20.05.2015
 
+Rapport
+
+Django
+* Ajout des models pour les graphes
+* Utilisation de templates
+
 Le job Spark a encore planter.
 
 ## 19.05.2015
