@@ -2,6 +2,9 @@
 
 ## 21.05.2015
 
+Pour l'instant le site est simple : 
+![site basic](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/base_site.png)
+
 Django
 * Création des templates avec hiérarchies
 * Affichage des modèles
