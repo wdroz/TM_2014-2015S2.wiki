@@ -2,6 +2,9 @@
 
 ## 21.05.2015
 
+Tentative d'afficher des graphes avec pygal
+* problème avec l'axe X, si demain je n'y arrive pas, je désinstalle pygal
+
 Pour l'instant le site est simple : 
 ![site basic](https://github.com/wdroz/TM_2014-2015S2/blob/master/images/base_site.png)
 
