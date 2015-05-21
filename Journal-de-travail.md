@@ -1,8 +1,17 @@
 # Journal de travail
 
+## 21.05.2015
+
+Django
+* Création des templates avec hiérarchies
+* Affichage des modèles
+* Simulation de prédictions
+    * je pensais utiliser ça : http://bl.ocks.org/mbostock/3887118
+
 ## 20.05.2015
 
 Rapport
+* Features
 
 Django
 * Ajout des models pour les graphes
