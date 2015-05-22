@@ -2,6 +2,9 @@
 
 ## 22.05.2015
 
+Rapport
+* chapitre features terminé
+
 Le graphe s'affiche maintenant correctement (le temps)
 * Il fallait mettre plus de valeurs
 * J'utilise un autre type de graphe qui permet un meilleur affichage (image is coming)
