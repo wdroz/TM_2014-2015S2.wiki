@@ -1,5 +1,10 @@
 # Journal de travail
 
+## 22.05.2015
+
+Le graphe s'affiche maintenant correctement (le temps)
+* Il fallait mettre plus de valeurs
+
 ## 21.05.2015
 
 Tentative d'afficher des graphes avec pygal
