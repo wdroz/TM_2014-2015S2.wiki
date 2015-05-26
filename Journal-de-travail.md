@@ -4,6 +4,7 @@
 
 Faire un effort sur la communication
 * Vendre le travail
+* Envoyer le rapport jeudi soir
 
 
 Analyse pour les communications entre Django et le driver Spark
