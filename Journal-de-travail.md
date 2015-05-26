@@ -3,6 +3,7 @@
 ## 26.05.2015
 
 Rapport
+* Choix des technologies
 
 Création d'un fichier de configuration `config.py`
 
