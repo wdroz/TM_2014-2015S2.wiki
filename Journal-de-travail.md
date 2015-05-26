@@ -2,6 +2,11 @@
 
 ## 26.05.2015
 
+Analyse pour les communications entre Django et le driver Spark
+* Ce n'est pas simple, nous allons surement devoir faire des requêtes pour savoir l'état d'une tâche
+    * En cours
+    * Terminé
+
 Correction d'un bug dans l'affichage de la prédiction
 
 ## 22.05.2015
