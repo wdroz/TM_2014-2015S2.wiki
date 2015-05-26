@@ -2,6 +2,10 @@
 
 ## 26.05.2015
 
+Rapport
+
+Création d'un fichier de configuration `config.py`
+
 Limitation Spark
 * On ne peut pas faire plusieurs SparkContext dans la même "instance".
 
