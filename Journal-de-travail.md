@@ -1,5 +1,9 @@
 # Journal de travail
 
+## 26.05.2015
+
+Correction d'un bug dans l'affichage de la prédiction
+
 ## 22.05.2015
 
 Rapport
