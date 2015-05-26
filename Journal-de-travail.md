@@ -7,6 +7,10 @@ Analyse pour les communications entre Django et le driver Spark
     * En cours
     * Terminé
 * Le client n'a pas accès directement au driver
+* Le flux devrait ressembler à ça
+    1. Demander un stream à Spark
+    2. Spark charge le model. S'il n'existe pas, il le crée
+    3. Spark stream les news et envoi les nouvelles prédictions à Django
 
 Correction d'un bug dans l'affichage de la prédiction
 
