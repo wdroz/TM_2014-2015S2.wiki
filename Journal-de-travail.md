@@ -2,10 +2,13 @@
 
 ## 26.05.2015
 
-Faire un effort sur la communication
-* Vendre le travail
-* Envoyer le rapport jeudi soir
+Limitation Spark
+* On ne peut pas faire plusieurs SparkContext dans la même "instance".
 
+Réunion avec M. Ghorbel
+* Faire un effort sur la communication
+    * Vendre le travail
+    * Envoyer le rapport jeudi soir
 
 Analyse pour les communications entre Django et le driver Spark
 * Ce n'est pas simple, nous allons surement devoir faire des requêtes pour savoir l'état d'une tâche
