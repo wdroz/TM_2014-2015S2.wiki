@@ -2,9 +2,9 @@
 
 ## 27.05.2015
 
-La communication du driver à Django fonctionne bien.
+Problème de d'heure -> les heures sont mises à minuit
 
-Petit problème de pickle, je vais utiliser `pickle.HIGHEST_PROTOCOL` pour éviter des erreurs.
+La communication du driver à Django fonctionne bien.
 
 ## 26.05.2015
 
