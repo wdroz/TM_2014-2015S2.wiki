@@ -1,5 +1,11 @@
 # Journal de travail
 
+## 27.05.2015
+
+La communication du driver à Django fonctionne bien.
+
+Petit problème de pickle, je vais utiliser `pickle.HIGHEST_PROTOCOL` pour éviter des erreurs.
+
 ## 26.05.2015
 
 Rapport
