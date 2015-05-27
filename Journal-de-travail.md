@@ -2,6 +2,8 @@
 
 ## 27.05.2015
 
+Je souhaiterai ajouter des status aux models, mais je ne sais pas si je dois en faire quelque chose de persistant.
+
 Pour les `timezone` de Django, j'ai cheat en faisant + 2 heures. Apparemment mettre le bon fuseau horaire dans settings.py ne suffit pas.
 
 Problème de d'heure -> les heures sont mises à minuit
