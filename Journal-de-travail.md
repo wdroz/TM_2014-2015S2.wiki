@@ -1,5 +1,10 @@
 # Journal de travail
 
+## 28.05.2015
+
+Rapport
+* Les coûts avec et sans applications distribuées
+
 ## 27.05.2015
 
 Je souhaiterai ajouter des status aux models, mais je ne sais pas si je dois en faire quelque chose de persistant.
