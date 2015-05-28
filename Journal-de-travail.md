@@ -4,6 +4,7 @@
 
 Rapport
 * Les coûts avec et sans applications distribuées
+* Combien de classes
 
 ## 27.05.2015
 
