@@ -2,6 +2,9 @@
 
 ## 29.05.2015
 
+**problème**
+* Apparemment, on ne peut pas lancer plusieurs jobs Spark en même temps...
+
 En local, les prédictions fonctionne. Il me faut encore un manager qui va lancer plusieurs fois les jobs, pour chaque modèle et chaque graphe.
 
 TODO parler des problèmes de contexte pour les messages, par exemple une news qui contient à la fois Oracle et Google peut-être positif pour Google mais négatif pour Oracle.
