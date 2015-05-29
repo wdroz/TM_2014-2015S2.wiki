@@ -2,6 +2,9 @@
 
 ## 29.05.2015
 
+Lecture du document "Further Experiments in Sentiment Analysis of
+French Movie Reviews" par Hatem Ghorbel et David Jacot.
+
 TODO faire un chapitre expérimentation
 
 La solution tourne sur le cluster et le site est déployé sur le serveur web de l'école.
