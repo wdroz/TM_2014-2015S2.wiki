@@ -2,6 +2,8 @@
 
 ## 29.05.2015
 
+La solution tourne sur le cluster et le site est déployé sur le serveur web de l'école.
+
 Feedback du rapport
 * Ajouter tous les travaux dans le domaine.
 
