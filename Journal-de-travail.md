@@ -2,6 +2,9 @@
 
 ## 29.05.2015
 
+Feedback du rapport
+* Ajouter tous les travaux dans le domaine.
+
 **problème**
 * Apparemment, on ne peut pas lancer plusieurs jobs Spark en même temps...
 
