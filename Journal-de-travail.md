@@ -6,6 +6,7 @@ Rapport
 * J’essaie d'utiliser Mendeley pour gérer les références
 * ça marche plutôt bien
 * Ajout de références
+* Refactoring de sections
 
 Lecture du document "Further Experiments in Sentiment Analysis of
 French Movie Reviews" par Hatem Ghorbel et David Jacot.
