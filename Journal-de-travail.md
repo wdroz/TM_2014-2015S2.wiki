@@ -5,7 +5,7 @@
 Rapport
 * J’essaie d'utiliser Mendeley pour gérer les références
 * ça marche plutôt bien
-* Ajout de références
+* Ajout de références (4 pour l’instant)
 * Refactoring de sections
 * TODO
     * Discuter des travaux sur la poliarité des phrases/mots
