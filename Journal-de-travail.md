@@ -1,5 +1,9 @@
 # Journal de travail
 
+## 29.05.2015
+
+TODO parler des problèmes de contexte pour les messages
+
 ## 28.05.2015
 
 Rapport
