@@ -2,6 +2,9 @@
 
 ## 29.05.2015
 
+Rapport
+* J’essaie d'utiliser Mendeley pour gérer les références
+
 Lecture du document "Further Experiments in Sentiment Analysis of
 French Movie Reviews" par Hatem Ghorbel et David Jacot.
 
