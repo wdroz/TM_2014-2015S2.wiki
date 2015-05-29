@@ -7,6 +7,11 @@ Rapport
 * ça marche plutôt bien
 * Ajout de références
 * Refactoring de sections
+* TODO
+    * Discuter des travaux sur la poliarité des phrases/mots
+    * Discuter des travaux sur la classification des textes
+    * Discuter des travaux sur les aspects de machines learning
+    * Discuter des travaux sur les aspect d'extraction de features
 
 Lecture du document "Further Experiments in Sentiment Analysis of
 French Movie Reviews" par Hatem Ghorbel et David Jacot.
