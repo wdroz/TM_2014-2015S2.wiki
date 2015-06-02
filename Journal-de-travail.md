@@ -5,6 +5,7 @@
 Lancement de l'application.
 * J'ai actuellement plusieurs choix
     * Lancement sur le serveur web et c'est celui-ci qui va déployer les jobs sur demande
+        * Problème avec cette solution : les jobs ne s'arrête jamais car ça "bug" avec `Expect`
     * Lancement sur le driver YARN, celui-ci se change de lancer les sous-process en fonction de la demande.
 
 Projet
