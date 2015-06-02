@@ -2,6 +2,8 @@
 
 ## 02.06.2015
 
+Faire attentions à ne pas mettre trop de modèles et de graphes. Car sinon on risque d'être bloqué par Google Finance (car trop de requêtes)
+
 Lancement de l'application.
 * J'ai actuellement plusieurs choix
     * Lancement sur le serveur web et c'est celui-ci qui va déployer les jobs sur demande
