@@ -2,7 +2,7 @@
 
 ## 02.06.2015
 
-`SubProcess.call` n'aime pas les commandes à rallonge
+`SubProcess.call` n'aime pas les commandes à rallonge, faut tout mettre dans une liste proprement pour que ça marche.
 
 Faire attentions à ne pas mettre trop de modèles et de graphes. Car sinon on risque d'être bloqué par Google Finance (car trop de requêtes)
 
