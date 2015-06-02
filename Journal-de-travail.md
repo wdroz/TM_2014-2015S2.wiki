@@ -2,6 +2,8 @@
 
 ## 02.06.2015
 
+Je vais laisser tourner toutes la journée pour voir si on se fait embêté par Google Finance ou pas
+
 J'ai désormais une application qui va chercher les modèles sur le serveur pour faire le streaming. ça marche !
 
 `SubProcess.call` n'aime pas les commandes à rallonge, faut tout mettre dans une liste proprement pour que ça marche.
