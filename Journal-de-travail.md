@@ -2,6 +2,9 @@
 
 ## 02.06.2015
 
+Projet
+* Problème avec les jobs. Je ne peux pas en lancer plusieurs à la fois, je vais devoir soit revoir ma conception ou trouver une combine...
+
 Ajout de références
 * je connaissais pas scholar.google.com... c'est très pratique
 
