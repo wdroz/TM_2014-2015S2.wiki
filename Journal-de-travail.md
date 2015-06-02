@@ -1,5 +1,10 @@
 # Journal de travail
 
+## 02.06.2015
+
+Ajout de références
+* je connaissais pas scholar.google.com... c'est très pratique
+
 ## 01.06.2015
 
 Rapport
