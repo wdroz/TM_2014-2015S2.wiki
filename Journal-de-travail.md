@@ -2,6 +2,8 @@
 
 ## 02.06.2015
 
+`SubProcess.call` n'aime pas les commandes à rallonge
+
 Faire attentions à ne pas mettre trop de modèles et de graphes. Car sinon on risque d'être bloqué par Google Finance (car trop de requêtes)
 
 Lancement de l'application.
