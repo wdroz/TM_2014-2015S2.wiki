@@ -4,6 +4,8 @@
 
 Projet
 * Problème avec les jobs. Je ne peux pas en lancer plusieurs à la fois, je vais devoir soit revoir ma conception ou trouver une combine...
+* Apparemment c'est possible, je viens d'essayer. Même si cela fait une exception.
+    * http://stackoverflow.com/questions/26418322/spark-2-application-on-the-same-time
 
 Ajout de références
 * je connaissais pas scholar.google.com... c'est très pratique
