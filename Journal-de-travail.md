@@ -2,6 +2,11 @@
 
 ## 02.06.2015
 
+Lancement de l'application.
+* J'ai actuellement plusieurs choix
+    * Lancement sur le serveur web et c'est celui-ci qui va déployer les jobs sur demande
+    * Lancement sur le driver YARN, celui-ci se change de lancer les sous-process en fonction de la demande.
+
 Projet
 * Problème avec les jobs. Je ne peux pas en lancer plusieurs à la fois, je vais devoir soit revoir ma conception ou trouver une combine...
 * Apparemment c'est possible, je viens d'essayer. Même si cela fait une exception.
