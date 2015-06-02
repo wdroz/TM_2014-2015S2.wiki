@@ -3,6 +3,7 @@
 ## 02.06.2015
 
 Je vais laisser tourner toutes la journée pour voir si on se fait embêté par Google Finance ou pas
+    * Les fichiers sont également bien sauvegardé dans l'HDFS
 
 J'ai désormais une application qui va chercher les modèles sur le serveur pour faire le streaming. ça marche !
 
