@@ -4,6 +4,7 @@
 
 Rapport
 * Avancement dans divers chapitres
+* Spark vs Hadoop pour le Word count
 * Ajouts de références
 
 Résultats pour l'application
