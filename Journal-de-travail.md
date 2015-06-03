@@ -3,7 +3,7 @@
 ## 03.06.2015
 
 Résultats pour l'application
-* ça fonctionne, mais il y a quand même un petit soucis au niveau des heures. Sur le cluster les heures sont fausses.
+* ça fonctionne, mais il y a quand même un petit soucis au niveau des heures.
 
 ## 02.06.2015
 
