@@ -2,6 +2,10 @@
 
 ## 03.06.2015
 
+Rapport
+* Avancement dans divers chapitres
+* Ajouts de références
+
 Résultats pour l'application
 * ça fonctionne, mais il y a quand même un petit soucis au niveau des heures.
 
