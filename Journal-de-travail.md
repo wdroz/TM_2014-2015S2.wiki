@@ -2,6 +2,8 @@
 
 ## 03.06.2015
 
+Apparemment l'interface de cloudera fonctionne mal. Si on tente de classer les dates, celles ne sont pas bien classées.
+
 Rapport
 * Avancement dans divers chapitres
 * Spark vs Hadoop pour le Word count
