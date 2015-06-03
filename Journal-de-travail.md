@@ -1,5 +1,10 @@
 # Journal de travail
 
+## 03.06.2015
+
+Résultats pour l'application
+* ça fonctionne, mais il y a quand même un petit soucis au niveau des heures. Sur le cluster les heures sont fausses.
+
 ## 02.06.2015
 
 Je vais laisser tourner toutes la journée pour voir si on se fait embêté par Google Finance ou pas
