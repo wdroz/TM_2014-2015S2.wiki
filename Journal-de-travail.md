@@ -10,6 +10,7 @@ Rapport
 * One vs One
 * One vs Rest
 * Ajouts de références
+* Le rapport fait actuellement 50 pages
 
 Résultats pour l'application
 * ça fonctionne, mais il y a quand même un petit soucis au niveau des heures.
