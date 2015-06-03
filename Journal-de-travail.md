@@ -7,6 +7,8 @@ Apparemment l'interface de cloudera fonctionne mal. Si on tente de classer les d
 Rapport
 * Avancement dans divers chapitres
 * Spark vs Hadoop pour le Word count
+* One vs One
+* One vs Rest
 * Ajouts de références
 
 Résultats pour l'application
