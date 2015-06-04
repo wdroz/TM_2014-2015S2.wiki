@@ -3,6 +3,7 @@
 ## 04.06.2015
 
 Apparemment, l'application qui stream ne fonctionne pas
+* Si je fais des requêtes avec `curl` cela n'est pas bloqué par Google.
 
 ## 03.06.2015
 
