@@ -2,6 +2,9 @@
 
 ## 04.06.2015
 
+Exceptions `recentNews.append(News(pubDate=datetime.datetime.now(), symbole=symbole, publication=quotes[cpt], pubSource=sources[cpt], resetTime=False))`
+* Je vais voir ça
+
 Apparemment, l'application qui stream ne fonctionne pas
 * Si je fais des requêtes avec `curl` cela n'est pas bloqué par Google.
 
