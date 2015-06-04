@@ -2,6 +2,9 @@
 
 ## 04.06.2015
 
+idée pour améliorer l'interface graphiques
+* Utiliser angulasJS pour afficher des les news dans des tableaux
+
 Exceptions `recentNews.append(News(pubDate=datetime.datetime.now(), symbole=symbole, publication=quotes[cpt], pubSource=sources[cpt], resetTime=False))`
 * Je vais voir ça
 * Apparemment, parfois la source n'est pas trouvé, dans ce cas je vais mettre `inconnu`
