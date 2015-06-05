@@ -2,8 +2,12 @@
 
 ## 05.06.2015
 
+Amélioration de la GUI
+* Si je veux faire un tableau avec tri dynamique, c'est plus difficile que je pensais...
+
 Apparemment l'ajout de News n'a pas marché
 * Google Finance n'a toujours pas bloqué les requêtes
+
 
 ## 04.06.2015
 
