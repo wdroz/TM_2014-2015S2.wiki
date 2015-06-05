@@ -1,5 +1,9 @@
 # Journal de travail
 
+## 05.06.2015
+
+Apparemment l'ajout de News n'a pas marché.
+
 ## 04.06.2015
 
 idée pour améliorer l'interface graphiques
