@@ -4,6 +4,7 @@
 
 Amélioration de la GUI
 * Si je veux faire un tableau avec tri dynamique, c'est plus difficile que je pensais...
+* Je pense qu'un projet tel que https://github.com/christianbach/tablesorter serait plus adapté, je vais essayer
 
 Apparemment l'ajout de News n'a pas marché
 * Google Finance n'a toujours pas bloqué les requêtes
