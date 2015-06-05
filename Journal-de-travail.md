@@ -2,7 +2,8 @@
 
 ## 05.06.2015
 
-Apparemment l'ajout de News n'a pas marché.
+Apparemment l'ajout de News n'a pas marché
+* Google Finance n'a toujours pas bloqué les requêtes
 
 ## 04.06.2015
 
