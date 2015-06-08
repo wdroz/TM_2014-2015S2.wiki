@@ -2,6 +2,8 @@
 
 ## 06.06.2015
 
+Apparemment le driver est mort
+
 Entretient avec M. Ghorbel
 * Rapport, multiplier par la probabilité d'avoir une voiture dans l'explication probabiliste des erreurs du système de vote.
 
