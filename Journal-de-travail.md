@@ -2,7 +2,8 @@
 
 ## 06.06.2015
 
-Apparemment le driver est mort
+Apparemment le driver est mort, on ne peut même plus utiliser cloudera
+* J'essayerai de résoudre demain du coup...
 
 Entretient avec M. Ghorbel
 * Rapport, multiplier par la probabilité d'avoir une voiture dans l'explication probabiliste des erreurs du système de vote.
