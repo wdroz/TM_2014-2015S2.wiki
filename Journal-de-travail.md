@@ -1,5 +1,11 @@
 # Journal de travail
 
+## 06.06.2015
+
+Performance
+* Les `DataFrames` peuvent améliorer sensiblement les performances : http://databricks.com/blog/2015/02/17/introducing-dataframes-in-spark-for-large-scale-data-science.html
+* https://ogirardot.wordpress.com/2015/05/29/rdds-are-the-new-bytecode-of-apache-spark/
+
 ## 05.06.2015
 
 Rapport
