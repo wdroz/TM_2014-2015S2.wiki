@@ -12,6 +12,7 @@ Streaming des news
 * J'ai compris mon erreur, je faisais une intersection entre l'ancienne les anciennes news et les nouvelles. Maintenant je vais essayer de faire une soustraction.
 * J'ai mis à jour la fonction de `__hash__` des news pour prendre en compte uniquement la publication textuelle, mais apparemment, ça ne suffit pas. Je vais essayer la méthode `__eq__` également.
     * j'avais mis `substract` à la place de `subtract`...
+* Dans 10 minutes, on aura les résultats
 
 Performance
 * Les `DataFrames` peuvent améliorer sensiblement les performances : http://databricks.com/blog/2015/02/17/introducing-dataframes-in-spark-for-large-scale-data-science.html
