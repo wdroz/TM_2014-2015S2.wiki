@@ -2,6 +2,9 @@
 
 ## 06.06.2015
 
+Entretient avec M. Ghorbel
+* Rapport, multiplier par la probabilité d'avoir une voiture dans l'explication probabiliste des erreurs du système de vote.
+
 Streaming des news
 * Toujours le même problème que ça n'ajoute plus rien
 * J'ai l'impression que les dates ne se mettent pas à jours
