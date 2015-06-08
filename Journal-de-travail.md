@@ -13,6 +13,7 @@ Streaming des news
 * J'ai mis à jour la fonction de `__hash__` des news pour prendre en compte uniquement la publication textuelle, mais apparemment, ça ne suffit pas. Je vais essayer la méthode `__eq__` également.
     * j'avais mis `substract` à la place de `subtract`...
 * Dans 10 minutes, on aura les résultats
+    * ça à l'air OK
 
 Performance
 * Les `DataFrames` peuvent améliorer sensiblement les performances : http://databricks.com/blog/2015/02/17/introducing-dataframes-in-spark-for-large-scale-data-science.html
