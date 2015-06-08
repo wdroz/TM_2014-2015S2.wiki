@@ -9,6 +9,7 @@ Streaming des news
 * Toujours le même problème que ça n'ajoute plus rien
 * J'ai l'impression que les dates ne se mettent pas à jours quand elles sont passées en paramètres de la lambda
 * Les nouvelles news sont bien pris en compte dans l'application côté Spark, mais elles ne sont pas envoyé
+* J'ai compris mon erreur, je faisais une intersection entre l'ancienne les anciennes news et les nouvelles. Maintenant je vais essayer de faire une soustraction.
 
 Performance
 * Les `DataFrames` peuvent améliorer sensiblement les performances : http://databricks.com/blog/2015/02/17/introducing-dataframes-in-spark-for-large-scale-data-science.html
