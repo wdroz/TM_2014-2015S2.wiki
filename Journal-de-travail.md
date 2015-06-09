@@ -3,12 +3,13 @@
 ## 09.06.2015
 
 Le cluster n'étant plus opérationnel jusqu’à jeudi, je fais du rapport
+* 57 pages pour l'instant
 
 TODO pour avoir des beaux résultats dans le rapport
-
-Matrice de confusion avec plusieurs "split".
-* Google uniquement
-* Multiples
+* Matrice de confusion avec plusieurs "split".
+    * Google uniquement
+    * Multiples
+* Prédiction pour plusieurs jours avec graphe pour voir la corrélation.
 
 
 
