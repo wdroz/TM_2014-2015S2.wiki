@@ -1,6 +1,10 @@
 # Journal de travail
 
-## 06.06.2015
+## 09.06.2015
+
+Le cluster n'étant plus opérationnel jusqu’à jeudi, je fais du rapport
+
+## 08.06.2015
 
 Apparemment le driver est mort, on ne peut même plus utiliser cloudera
 * J'essayerai de résoudre demain du coup...
