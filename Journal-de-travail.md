@@ -4,6 +4,14 @@
 
 Le cluster n'étant plus opérationnel jusqu’à jeudi, je fais du rapport
 
+TODO pour avoir des beaux résultats dans le rapport
+
+Matrice de confusion avec plusieurs "split".
+* Google uniquement
+* Multiples
+
+
+
 ## 08.06.2015
 
 Apparemment le driver est mort, on ne peut même plus utiliser cloudera
