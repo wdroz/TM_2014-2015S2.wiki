@@ -7,7 +7,7 @@ Rendu des rapports
 
 Je fais des tests en local pour nourrir le rapport avec des résultats graphiques (changement du nombre de "split". changement de classifier et de combinaison. Matrice de confusions)
 * Sur le mini-dataset (10% du total), c'est bon
-* Sur le dataset complet, c'est en cours
+* Sur le dataset complet, c'est en cours (et c'est looooong)
 
 ## 09.06.2015
 
