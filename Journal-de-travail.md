@@ -1,5 +1,9 @@
 # Journal de travail
 
+## 10.06.2015
+
+Je fais des tests en local pour nourrir le rapport avec des résultats graphiques
+
 ## 09.06.2015
 
 Le cluster n'étant plus opérationnel jusqu’à jeudi, je fais du rapport
