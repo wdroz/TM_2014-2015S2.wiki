@@ -6,6 +6,8 @@ Rendu des rapports
 * Les versions électroniques suffisent !
 
 Je fais des tests en local pour nourrir le rapport avec des résultats graphiques
+* Sur le mini-dataset (10% du total), c'est bon
+* Sur le dataset complet, c'est en cours
 
 ## 09.06.2015
 
