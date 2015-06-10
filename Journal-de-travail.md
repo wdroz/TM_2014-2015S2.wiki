@@ -2,6 +2,9 @@
 
 ## 10.06.2015
 
+Rendu des rapports
+* Les versions électroniques suffisent !
+
 Je fais des tests en local pour nourrir le rapport avec des résultats graphiques
 
 ## 09.06.2015
