@@ -1,8 +1,12 @@
 # Journal de travail
 
+## 11.06.2015
+
+En laissant tourner une partie de la nuit en local, j'ai pu faire une évaluation d'un classificateur avec système de vote. Par contre la machine virtuelle a souffert...
+
 ## 10.06.2015
 
-Rendu des rapports
+Pour le rendu des rapports
 * Les versions électroniques suffisent !
 
 Je fais des tests en local pour nourrir le rapport avec des résultats graphiques (changement du nombre de "split". changement de classifier et de combinaison. Matrice de confusions)
