@@ -5,6 +5,7 @@
 Pour l'entrainement, naïves bayes sans passer par one vs one ou one vs rest est assez rapide. Du coup pour une classification binaire cela est également beaucoup plus rapide
 
 En laissant tourner une partie de la nuit en local, j'ai pu faire une évaluation d'un classificateur avec système de vote. Par contre la machine virtuelle a souffert...
+* Erf, j'ai pas mis les poids correctement, je vais devoir recommencer ce soir...
 
 ## 10.06.2015
 
