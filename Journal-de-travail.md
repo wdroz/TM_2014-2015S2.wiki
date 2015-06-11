@@ -4,6 +4,7 @@
 
 Rapport
 * Section résultats
+* TODO ajouter plus de choses pour l'application
 
 Pour l'entrainement, naïves bayes sans passer par one vs one ou one vs rest est assez rapide. Du coup pour une classification binaire cela est également beaucoup plus rapide
 
