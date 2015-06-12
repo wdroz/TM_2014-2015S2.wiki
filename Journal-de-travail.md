@@ -4,7 +4,7 @@
 
 Les jobs locaux spark ont planté les trois fois que j'ai lancé hier, pas de résultat pour l'instant.
 
-Suite au crash du cluster, je dois reconfigurer et installer les choses...
+Suite au crash du cluster, je dois reconfigurer et installer les choses... n'étant pas admin, je dois attendre "le courant de la semaine prochaine" pour retester...
 
 ## 11.06.2015
 
