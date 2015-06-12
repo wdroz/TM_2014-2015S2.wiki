@@ -1,5 +1,9 @@
 # Journal de travail
 
+## 12.06.2015
+
+Les jobs locaux spark ont planté les trois fois que j'ai lancé hier, pas de résultat pour l'instant.
+
 ## 11.06.2015
 
 Rapport
