@@ -2,6 +2,8 @@
 
 ## 12.06.2015
 
+La version 1.4.0 de Spark est disponible, je vais voir si règle les plantages interne à Spark.
+
 Les jobs locaux spark ont planté les trois fois que j'ai lancé hier, pas de résultat pour l'instant.
 
 Suite au crash du cluster, je dois reconfigurer et installer les choses... n'étant pas admin, je dois attendre "le courant de la semaine prochaine" pour retester...
