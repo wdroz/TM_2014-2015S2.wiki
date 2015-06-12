@@ -4,6 +4,7 @@
 
 La version 1.4.0 de Spark est disponible, je vais voir si règle les plantages interne à Spark.
 * Pour l'instant par d'erreurs, si ça continue, je vais enfin pouvoir faire mes tests :)
+* ça a marché et la VM va très bien après le job.
 
 * On peut faire des cross-validation en python maintenant : https://github.com/apache/spark/blob/master/examples/src/main/python/ml/cross_validator.py
 * doc ici : https://spark.apache.org/docs/latest/api/python/pyspark.ml.html?highlight=crossvalidator#pyspark.ml.tuning.CrossValidator
