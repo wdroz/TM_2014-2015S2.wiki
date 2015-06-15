@@ -2,6 +2,8 @@
 
 ## 15.06.2015
 
+Les installations sur le cluster ont été effectué.
+
 Il y a quand même eu un crash en utilisant les 4 modèles de ML en même temps.
 
 ## 12.06.2015
