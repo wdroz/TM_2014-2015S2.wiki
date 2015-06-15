@@ -2,6 +2,8 @@
 
 ## 15.06.2015
 
+l'intersection fonctionne, mais le `subtract` lui ne marche pas
+
 Le delta entre chaque streaming ne fonctionne toujours pas...
 
 J'ai du refaire les modèles car depuis la 1.4.0 les Models ont un attribut numClasses.
