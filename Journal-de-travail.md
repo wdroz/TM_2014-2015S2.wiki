@@ -1,5 +1,9 @@
 # Journal de travail
 
+## 15.06.2015
+
+Il y a quand même eu un crash en utilisant les 4 modèles de ML en même temps.
+
 ## 12.06.2015
 
 La version 1.4.0 de Spark est disponible, je vais voir si règle les plantages interne à Spark.
