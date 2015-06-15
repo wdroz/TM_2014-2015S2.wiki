@@ -2,6 +2,8 @@
 
 ## 15.06.2015
 
+Il y a quand même toujours des plantages internes à Spark durant son shuffle avec la version 1.4.0.
+
 Copie des Corpus sur l'HDFS
 
 Les installations sur le cluster ont été effectué.
