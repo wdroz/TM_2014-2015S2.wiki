@@ -2,6 +2,8 @@
 
 ## 15.06.2015
 
+Je fais le "tri" en local pour localiser les news qui sont récentes
+
 l'intersection fonctionne, mais le `subtract` lui ne marche pas
 
 Le delta entre chaque streaming ne fonctionne toujours pas...
