@@ -3,7 +3,7 @@
 ## 16.06.2015
 
 TODO
-* Demander s'il faut un guide utilisateur
+* Demander s'il faut un guide utilisateur -> fait
 
 Rapport
 * Les matrices de confusions pour les 4 classes -> OK
