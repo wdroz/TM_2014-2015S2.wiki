@@ -2,6 +2,8 @@
 
 ## 16.06.2015
 
+Les news sont bien sauvegardées dans l'HDFS.
+
 Le streaming me parait douteux, il ne trouve que 9 news depuis quelques temps
 
 TODO
