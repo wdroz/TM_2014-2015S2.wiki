@@ -2,6 +2,8 @@
 
 ## 16.06.2015
 
+Le streaming me parait douteux, il ne trouve que 9 news depuis quelques temps
+
 TODO
 * Demander s'il faut un guide utilisateur -> fait
 
