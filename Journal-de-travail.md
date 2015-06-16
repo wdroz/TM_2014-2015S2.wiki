@@ -1,5 +1,9 @@
 # Journal de travail
 
+## 16.06.2015
+
+Le streaming à l'air OK maintenant. Reste encore à mettre les vrai dates des news et non pas la date d'envoi de celle-ci
+
 ## 15.06.2015
 
 Je fais le "tri" en local pour localiser les news qui sont récentes
