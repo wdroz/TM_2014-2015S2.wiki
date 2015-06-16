@@ -3,6 +3,12 @@
 ## 16.06.2015
 
 Rapport
+* Les matrices de confusions pour les 4 classes -> OK
+* Report des résultats -> OK
+    * Si le temps, faire avec plus de symboles
+* Streaming
+    * Il me faut plus de temps pour voir si ça marche. Peut-être d'ici la fin de la semaine.
+* 73 pages pour l'instant.
 
 Le streaming à l'air OK maintenant. Reste encore à mettre les vrai dates des news et non pas la date d'envoi de celle-ci
 
