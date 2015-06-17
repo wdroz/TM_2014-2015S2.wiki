@@ -2,6 +2,8 @@
 
 ## 17.06.2015
 
+Pour les références, il serait bien de remplir manuellement les champs dans Mendeley afin d'afficher des informations pertinentes dans le rapport (car automatiquement, il affiche parfois des choses étranges).
+
 Pour les tests, je vais quand même essayé d'en refaire avec les ~20'000 News multi-symboles, même si ça prend du temps...
 
 
