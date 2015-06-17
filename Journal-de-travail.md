@@ -2,6 +2,8 @@
 
 ## 17.06.2015
 
+Apparemment, le streaming est toujours boiteux.
+
 Rapport
 * Discussion
 * Problèmes rencontrés
