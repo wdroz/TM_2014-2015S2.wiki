@@ -2,7 +2,7 @@
 
 ## 17.06.2015
 
-Apparemment, le streaming est toujours boiteux.
+Apparemment, le streaming est toujours boiteux. Je pense que je vais finalement régler le problèmes au niveau du serveur web afin de ne pas sauvegarder les News déjà existante...
 
 Rapport
 * Discussion
