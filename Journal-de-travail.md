@@ -2,6 +2,9 @@
 
 ## 17.06.2015
 
+TODO
+* les poids plus fort en premier
+
 Le streaming de news à l'air d'aller, mais il reste des choses étranges comme un burst de news vers minuit...
 
 Pour les références, il serait bien de remplir manuellement les champs dans Mendeley afin d'afficher des informations pertinentes dans le rapport (car automatiquement, il affiche parfois des choses étranges).
