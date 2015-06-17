@@ -1,5 +1,10 @@
 # Journal de travail
 
+## 17.06.2015
+
+Pour les tests, je vais quand même essayé d'en refaire avec les ~20'000 News multi-symboles, même si ça prend du temps...
+
+
 ## 16.06.2015
 
 Les news sont bien sauvegardées dans l'HDFS.
