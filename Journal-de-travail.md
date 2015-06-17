@@ -2,8 +2,12 @@
 
 ## 17.06.2015
 
+Rapport
+* Discussion
+* Problèmes rencontrés
+
 TODO
-* les poids plus fort en premier
+* les poids plus fort en premier -> fait
 
 Le streaming de news à l'air d'aller, mais il reste des choses étranges comme un burst de news vers minuit...
 
