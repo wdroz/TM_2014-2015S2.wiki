@@ -3,6 +3,7 @@
 ## 18.06.2015
 
 Pour les news, j'en ai quand même reçu de nouvelles
+* C'est toujours après minuit.
 
 ## 17.06.2015
 
