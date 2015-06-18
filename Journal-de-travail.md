@@ -2,6 +2,9 @@
 
 ## 18.06.2015
 
+Rapport
+* Déviation
+
 TODO
 * Se serait bien que je fasse un manuel d'utilisation
 * mettre les requirements
