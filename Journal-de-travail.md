@@ -2,6 +2,10 @@
 
 ## 18.06.2015
 
+TODO
+* Se serait bien que je fasse un manuel d'utilisation
+* mettre les requirements
+
 Pour les news, j'en ai quand même reçu de nouvelles
 * C'est toujours après minuit.
 
