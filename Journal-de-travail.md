@@ -3,7 +3,8 @@
 ## 18.06.2015
 
 Rapport
-* Déviation
+* Déviations
+* Résumé
 
 TODO
 * Se serait bien que je fasse un manuel d'utilisation
