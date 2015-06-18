@@ -1,5 +1,9 @@
 # Journal de travail
 
+## 18.06.2015
+
+Pour les news, j'en ai quand même reçu de nouvelles
+
 ## 17.06.2015
 
 Je fais des tests dans le cluster en mode single node pour la cross-validation sur plus de symboles en même temps.
