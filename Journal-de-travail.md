@@ -5,10 +5,13 @@
 Rapport
 * Déviations
 * Résumé
+* Introduction
 
 TODO
 * Se serait bien que je fasse un manuel d'utilisation
 * mettre les requirements
+* Reporter les résultats pour le gros corpus
+* Nettoyer le code
 
 Pour les news, j'en ai quand même reçu de nouvelles
 * C'est toujours après minuit.
