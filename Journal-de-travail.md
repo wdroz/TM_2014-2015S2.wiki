@@ -11,6 +11,7 @@ TODO
 * Se serait bien que je fasse un manuel d'utilisation
 * mettre les requirements
 * Reporter les résultats pour le gros corpus
+* finir le site
 * Nettoyer le code
 
 Pour les news, j'en ai quand même reçu de nouvelles
