@@ -11,6 +11,7 @@ Guide d'utilisation
 
 Rapport
 * Report des résultats pour le corpus multi-symboles -> OK
+* Début de la relecture...
 
 ## 18.06.2015
 
