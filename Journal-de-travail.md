@@ -1,5 +1,10 @@
 # Journal de travail
 
+## 10.06.2015
+
+Rapport
+* Report des résultats pour le corpus multi-symboles -> OK
+
 ## 18.06.2015
 
 Rapport
