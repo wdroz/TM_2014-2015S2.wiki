@@ -2,6 +2,8 @@
 
 ## 10.06.2015
 
+Ajout de commentaires
+
 Guide d'utilisation
 * Un peu court, mais au moins j'en ai un.
 
