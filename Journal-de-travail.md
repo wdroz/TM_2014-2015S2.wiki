@@ -2,6 +2,8 @@
 
 ## 10.06.2015
 
+Mise à jours du graphe pour les prédictions (vu que ce n'est plus des pourcentages)
+
 Ajout de commentaires
 
 Guide d'utilisation
