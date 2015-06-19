@@ -3,7 +3,7 @@
 ## 10.06.2015
 
 Guide d'utilisation
-* En cours
+* Un peu court, mais au moins j'en ai un.
 
 Rapport
 * Report des résultats pour le corpus multi-symboles -> OK
