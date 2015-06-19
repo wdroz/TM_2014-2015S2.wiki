@@ -2,6 +2,9 @@
 
 ## 10.06.2015
 
+Guide d'utilisation
+* En cours
+
 Rapport
 * Report des résultats pour le corpus multi-symboles -> OK
 
