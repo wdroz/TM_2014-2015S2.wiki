@@ -2,6 +2,9 @@
 
 ## 22.06.2015
 
+TODO
+* Parler des scripts
+
 Rapport
 * Relecture
 
