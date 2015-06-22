@@ -4,6 +4,7 @@
 
 TODO
 * Parler des scripts
+* Faire le poster (je vais faire ça demain matin).
 
 Rapport
 * Relecture
