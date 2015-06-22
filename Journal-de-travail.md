@@ -8,6 +8,7 @@ TODO
 Rapport
 * Relecture
 * Discussion - Corrélation entre publications et état des marchés
+* Conclusion
 
 ## 10.06.2015
 
