@@ -1,5 +1,10 @@
 # Journal de travail
 
+## 22.06.2015
+
+Rapport
+* Relecture
+
 ## 10.06.2015
 
 Mise à jours du graphe pour les prédictions (vu que ce n'est plus des pourcentages)
