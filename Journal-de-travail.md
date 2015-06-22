@@ -9,6 +9,7 @@ TODO
 Rapport
 * Relecture
     * L'analyse de sentiments ou de sentiment ?... 
+    * 52/82
 * Discussion - Corrélation entre publications et état des marchés
 * Conclusion
 
