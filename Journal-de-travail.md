@@ -4,6 +4,7 @@
 
 Rapport
 * Première itération de relecture OK
+* Deuxième itération en cours :'(
 
 Poster OK
 
