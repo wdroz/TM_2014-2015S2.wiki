@@ -2,9 +2,14 @@
 
 ## 23.06.2015
 
+Envois des documents pour avoir un feedback.
+
+Guide d’utilisation
+* Relecture rapide
+
 Rapport
 * Première itération de relecture OK
-* Deuxième itération en cours :'(
+* Deuxième itération de relecture OK
 
 Poster OK
 
