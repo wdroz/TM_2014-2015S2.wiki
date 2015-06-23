@@ -1,5 +1,9 @@
 # Journal de travail
 
+## 23.06.2015
+
+Poster OK
+
 ## 22.06.2015
 
 TODO
