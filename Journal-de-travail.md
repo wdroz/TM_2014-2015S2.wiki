@@ -2,6 +2,8 @@
 
 ## 24.06.2015
 
+Il n'y a plus de "nous allons" dans le rapport.
+
 Maintenant que les News ont des dates plus fines, nous pouvons mettre des périodes moins grandes et avec "bins" plus petit.
 
 Création du dossier de rendu
