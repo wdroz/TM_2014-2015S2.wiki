@@ -3,6 +3,7 @@
 ## 24.06.2015
 
 J’essaie de corriger ce dernier bug sur streaming
+* Le plus simple, c'est que j'envoie tout au serveur Django et c'est lui qui regarde si ça existe déjà avant d’insérer.
 
 En attente du feedback
 
