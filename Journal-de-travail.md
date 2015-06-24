@@ -2,6 +2,8 @@
 
 ## 24.06.2015
 
+Création du dossier de rendu
+
 Feedback pour les 36 premières pages du rapport
 * Corrections par rapports aux feedbacks
 
