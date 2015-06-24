@@ -2,9 +2,12 @@
 
 ## 24.06.2015
 
+Feedback pour les 36 premières pages du rapport
+* Corrections par rapports aux feedbacks
+
 TODO
 * trop de "nous allons". faire du présent
-* un entité
+* remplacer "une entité"
 * conclusion les 90% dire qu'est-ce que c'est.
 * faire une mini-conclusion à la fin de chaque section
 
