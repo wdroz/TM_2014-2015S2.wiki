@@ -2,6 +2,8 @@
 
 ## 24.06.2015
 
+Maintenant que les News ont des dates plus fines, nous pouvons mettre des périodes moins grandes et avec "bins" plus petit.
+
 Création du dossier de rendu
 
 Feedback pour les 36 premières pages du rapport
