@@ -2,6 +2,13 @@
 
 ## 24.06.2015
 
+TODO
+* trop de "nous allons". faire du présent
+* un entité
+* conclusion les 90% dire qu'est-ce que c'est.
+* faire une mini-conclusion à la fin de chaque section
+
+
 Est-ce que ça vaut la peine que je passe un petit peu d'ajax pour automatiser le rafraichissement de la page ?
 
 J’essaie de corriger ce dernier bug sur streaming
