@@ -1,5 +1,11 @@
 # Journal de travail
 
+## 24.06.2015
+
+J’essaie de corriger ce dernier bug sur streaming
+
+En attente du feedback
+
 ## 23.06.2015
 
 Envois des documents pour avoir un feedback.
