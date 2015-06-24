@@ -2,6 +2,8 @@
 
 ## 24.06.2015
 
+Est-ce que ça vaut la peine que je passe un petit peu d'ajax pour automatiser le rafraichissement de la page ?
+
 J’essaie de corriger ce dernier bug sur streaming
 * Le plus simple, c'est que j'envoie tout au serveur Django et c'est lui qui regarde si ça existe déjà avant d’insérer.
 
