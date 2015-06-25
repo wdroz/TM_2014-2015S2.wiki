@@ -4,7 +4,7 @@
 
 Rapport
 * Corrections par rapport aux feedbacks
-* Je dois faire le chapitre pour la régression logistique (c'est du chinois sur wikipedia...)
+* Je dois faire le chapitre pour la régression logistique (c'est du chinois sur wikipedia...) mais il y a la version "simple" ici : https://simple.wikipedia.org/wiki/Logistic_Regression
 
 ## 24.06.2015
 
