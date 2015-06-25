@@ -1,5 +1,11 @@
 # Journal de travail
 
+## 25.06.2015
+
+Rapport
+* Corrections par rapport aux feedbacks
+* Je dois faire le chapitre pour la régression logistique (c'est du chinois sur wikipedia...)
+
 ## 24.06.2015
 
 Il n'y a plus de "nous allons" dans le rapport.
