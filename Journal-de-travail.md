@@ -2,8 +2,10 @@
 
 ## 25.06.2015
 
+Je regarde si je peux rendre le site plus "beau"...
+
 Rapport
-* Corrections par rapport aux feedbacks
+* Corrections par rapport aux feedbacks -> OK, mais reste l'autre moitié du rapport, je vais avoir le feedback demain.
 * Je dois faire le chapitre pour la régression logistique (c'est du chinois sur wikipedia...) mais il y a la version "simple" ici : https://simple.wikipedia.org/wiki/Logistic_Regression
 
 ## 24.06.2015
