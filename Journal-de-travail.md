@@ -2,6 +2,9 @@
 
 ## 25.06.2015
 
+Rapport
+* J'ai reçu encore des feedbacks, il y a pas mal d'amélioration à faire d'ici demain soir :p
+
 Je regarde si je peux rendre le site plus "beau"...
 
 Rapport
