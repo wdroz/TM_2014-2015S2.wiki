@@ -4,6 +4,8 @@
 
 Rapport
 * Corrections
+* J'ai presque terminé d'apporter les corrections pour avec les feedbacks.
+    * Il reste à faire : Mettre plus de texte là où il y a des figures et ajouter des mini-conclusions
 
 **Dernier jour pour rendre le projet**
 
