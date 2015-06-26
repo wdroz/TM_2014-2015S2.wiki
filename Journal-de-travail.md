@@ -1,5 +1,12 @@
 # Journal de travail
 
+## 26.06.2015
+
+Rapport
+* Corrections
+
+**Dernier jour pour rendre le projet**
+
 ## 25.06.2015
 
 Rapport
