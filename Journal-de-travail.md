@@ -1,5 +1,9 @@
 # Journal de travail
 
+## 03.07.2015
+
+copie des fichiers qui sont déployés sur le cluster car celui-ci va être mis à jour
+
 ## 26.06.2015
 
 Rapport
