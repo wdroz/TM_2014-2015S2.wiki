@@ -1,5 +1,9 @@
 # Journal de travail
 
+## 09.07.2015
+
+Redémarrage de l'application sur le cluster car celui-ci a été mis à jour.
+
 ## 03.07.2015
 
 copie des fichiers qui sont déployés sur le cluster car celui-ci va être mis à jour
