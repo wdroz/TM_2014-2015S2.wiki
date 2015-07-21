@@ -1,5 +1,9 @@
 # Journal de travail
 
+## 21.07.2015
+
+Redémarrage de l'application car le `SparkContext` a été fermé...
+
 ## 09.07.2015
 
 Redémarrage de l'application sur le cluster car celui-ci a été mis à jour.
