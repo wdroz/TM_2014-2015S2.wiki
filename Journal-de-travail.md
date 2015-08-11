@@ -1,5 +1,9 @@
 # Journal de travail
 
+## 11.08.2015
+
+Redémarrage de l'application car le `SparkContext` a été fermé...
+
 ## 21.07.2015
 
 Redémarrage de l'application car le `SparkContext` a été fermé...
