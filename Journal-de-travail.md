@@ -4,6 +4,8 @@
 
 Redémarrage de l'application car le `SparkContext` a été fermé...
 
+Début de création de la présentation pour la défense
+
 ## 21.07.2015
 
 Redémarrage de l'application car le `SparkContext` a été fermé...
