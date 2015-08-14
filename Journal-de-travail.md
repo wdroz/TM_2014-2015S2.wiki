@@ -1,5 +1,11 @@
 # Journal de travail
 
+## 14.08.2015
+
+Cette semaine le `SparkContext` semble tenir.
+
+Avancement dans la présentation
+
 ## 11.08.2015
 
 Redémarrage de l'application car le `SparkContext` a été fermé...
